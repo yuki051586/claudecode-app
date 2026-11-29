@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T08:27:54.285Z",
-  "rawCount": 687,
+  "generatedAt": "2026-11-29T17:31:45.559Z",
+  "rawCount": 576,
   "articles": [
     {
       "title": "Amazon delivery drone crashes into Huntington Woods garage, FAA investigating",
@@ -183,7 +183,7 @@
       "_feedRegion": "us",
       "_feedName": "FAA",
       "_scoring": {
-        "score": 82,
+        "score": 79,
         "categories": [
           "規制・政策",
           "事故・事件",
@@ -207,7 +207,84 @@
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 5,
+          "freshness": 2,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "Paterson P-TECH Students Earn FAA Drone Safety Certificates, Explore Aviation Careers",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRUcxb3h3U0VMR3RwbEJjbGpaaHdsdC12NGViWm5yYmh3X2FHYUpvNWJJMGZvRmc3cEd5Rmlic1phaVlKcTRwbWN3MklwbVNhMy1XUm9kQTE4Yjk1Rk1MTExoaFpPVEdxN0F3a2o1bW1JbXRId1lmWnpBdDJFVURxaFZwbDFkUXFqSEp3emhETFpWM1ZFdjdCUDQwczNWeVhxME1FOGJzcU9aS0RVdDZrd2t5Y2gtbGFNTjNHZEk3cUg5THFOTXEyclRNZE9NNklYZnhkSWpzOHQxNUViRmtIakVubUpGZw?oc=5\" target=\"_blank\">Paterson P-TECH Students Earn FAA Drone Safety Certificates, Explore Aviation Careers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TAPinto</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRUcxb3h3U0VMR3RwbEJjbGpaaHdsdC12NGViWm5yYmh3X2FHYUpvNWJJMGZvRmc3cEd5Rmlic1phaVlKcTRwbWN3MklwbVNhMy1XUm9kQTE4Yjk1Rk1MTExoaFpPVEdxN0F3a2o1bW1JbXRId1lmWnpBdDJFVURxaFZwbDFkUXFqSEp3emhETFpWM1ZFdjdCUDQwczNWeVhxME1FOGJzcU9aS0RVdDZrd2t5Y2gtbGFNTjNHZEk3cUg5THFOTXEyclRNZE9NNklYZnhkSWpzOHQxNUViRmtIakVubUpGZw?oc=5\" target=\"_blank\">Paterson P-TECH Students Earn FAA Drone Safety Certificates, Explore Aviation Careers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TAPinto</font>",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRUcxb3h3U0VMR3RwbEJjbGpaaHdsdC12NGViWm5yYmh3X2FHYUpvNWJJMGZvRmc3cEd5Rmlic1phaVlKcTRwbWN3MklwbVNhMy1XUm9kQTE4Yjk1Rk1MTExoaFpPVEdxN0F3a2o1bW1JbXRId1lmWnpBdDJFVURxaFZwbDFkUXFqSEp3emhETFpWM1ZFdjdCUDQwczNWeVhxME1FOGJzcU9aS0RVdDZrd2t5Y2gtbGFNTjNHZEk3cUg5THFOTXEyclRNZE9NNklYZnhkSWpzOHQxNUViRmtIakVubUpGZw?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRUcxb3h3U0VMR3RwbEJjbGpaaHdsdC12NGViWm5yYmh3X2FHYUpvNWJJMGZvRmc3cEd5Rmlic1phaVlKcTRwbWN3MklwbVNhMy1XUm9kQTE4Yjk1Rk1MTExoaFpPVEdxN0F3a2o1bW1JbXRId1lmWnpBdDJFVURxaFZwbDFkUXFqSEp3emhETFpWM1ZFdjdCUDQwczNWeVhxME1FOGJzcU9aS0RVdDZrd2t5Y2gtbGFNTjNHZEk3cUg5THFOTXEyclRNZE9NNklYZnhkSWpzOHQxNUViRmtIakVubUpGZw?oc=5",
+      "publishedAt": "2026-11-29T14:56:00.000Z",
+      "source": "TAPinto",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 78,
+        "categories": [
+          "規制・政策",
+          "事故・事件"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "incident": {
+            "matches": 1,
+            "catScore": 28
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 20,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "FAA investigates Amazon drone crash during Detroit area delivery",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnhubWpScUhpTVV2eVF2NTdncmdidGdfU29jWHk4d0hpVWNjSWZvTXV1alYySHZiajFBajI3SHhaNTc2QVBkY3hobWk3RFF4VV90eGJnWi16UlV4T0JaVHFrZWlKVk9hZDAxaThGUXlTM3ZoZmo0WWV4dkMwUFdTcVRIYnBQb042SkEyWnNqcHlqOU9T?oc=5\" target=\"_blank\">FAA investigates Amazon drone crash during Detroit area delivery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chain Store Age</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnhubWpScUhpTVV2eVF2NTdncmdidGdfU29jWHk4d0hpVWNjSWZvTXV1alYySHZiajFBajI3SHhaNTc2QVBkY3hobWk3RFF4VV90eGJnWi16UlV4T0JaVHFrZWlKVk9hZDAxaThGUXlTM3ZoZmo0WWV4dkMwUFdTcVRIYnBQb042SkEyWnNqcHlqOU9T?oc=5\" target=\"_blank\">FAA investigates Amazon drone crash during Detroit area delivery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chain Store Age</font>",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnhubWpScUhpTVV2eVF2NTdncmdidGdfU29jWHk4d0hpVWNjSWZvTXV1alYySHZiajFBajI3SHhaNTc2QVBkY3hobWk3RFF4VV90eGJnWi16UlV4T0JaVHFrZWlKVk9hZDAxaThGUXlTM3ZoZmo0WWV4dkMwUFdTcVRIYnBQb042SkEyWnNqcHlqOU9T?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnhubWpScUhpTVV2eVF2NTdncmdidGdfU29jWHk4d0hpVWNjSWZvTXV1alYySHZiajFBajI3SHhaNTc2QVBkY3hobWk3RFF4VV90eGJnWi16UlV4T0JaVHFrZWlKVk9hZDAxaThGUXlTM3ZoZmo0WWV4dkMwUFdTcVRIYnBQb042SkEyWnNqcHlqOU9T?oc=5",
+      "publishedAt": "2026-11-24T16:16:45.000Z",
+      "source": "Chain Store Age",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 77,
+        "categories": [
+          "規制・政策",
+          "事故・事件",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "incident": {
+            "matches": 1,
+            "catScore": 28
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
           "titleBonus": 10
         },
         "pass": true
@@ -296,47 +373,6 @@
       }
     },
     {
-      "title": "FAA investigates Amazon drone crash during Detroit area delivery",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnhubWpScUhpTVV2eVF2NTdncmdidGdfU29jWHk4d0hpVWNjSWZvTXV1alYySHZiajFBajI3SHhaNTc2QVBkY3hobWk3RFF4VV90eGJnWi16UlV4T0JaVHFrZWlKVk9hZDAxaThGUXlTM3ZoZmo0WWV4dkMwUFdTcVRIYnBQb042SkEyWnNqcHlqOU9T?oc=5\" target=\"_blank\">FAA investigates Amazon drone crash during Detroit area delivery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chain Store Age</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnhubWpScUhpTVV2eVF2NTdncmdidGdfU29jWHk4d0hpVWNjSWZvTXV1alYySHZiajFBajI3SHhaNTc2QVBkY3hobWk3RFF4VV90eGJnWi16UlV4T0JaVHFrZWlKVk9hZDAxaThGUXlTM3ZoZmo0WWV4dkMwUFdTcVRIYnBQb042SkEyWnNqcHlqOU9T?oc=5\" target=\"_blank\">FAA investigates Amazon drone crash during Detroit area delivery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chain Store Age</font>",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnhubWpScUhpTVV2eVF2NTdncmdidGdfU29jWHk4d0hpVWNjSWZvTXV1alYySHZiajFBajI3SHhaNTc2QVBkY3hobWk3RFF4VV90eGJnWi16UlV4T0JaVHFrZWlKVk9hZDAxaThGUXlTM3ZoZmo0WWV4dkMwUFdTcVRIYnBQb042SkEyWnNqcHlqOU9T?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnhubWpScUhpTVV2eVF2NTdncmdidGdfU29jWHk4d0hpVWNjSWZvTXV1alYySHZiajFBajI3SHhaNTc2QVBkY3hobWk3RFF4VV90eGJnWi16UlV4T0JaVHFrZWlKVk9hZDAxaThGUXlTM3ZoZmo0WWV4dkMwUFdTcVRIYnBQb042SkEyWnNqcHlqOU9T?oc=5",
-      "publishedAt": "2026-11-24T16:16:45.000Z",
-      "source": "Chain Store Age",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 77,
-        "categories": [
-          "規制・政策",
-          "事故・事件",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "incident": {
-            "matches": 1,
-            "catScore": 28
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 0,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
       "title": "FAA investigating Amazon delivery drone crash",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNaWs0YzJ0WGNERTJVS1k5R3VGNHQzQzdLVy1iRl9iNmZ4RndFMGgtTjM1SGNnd1ItNUNLTGgwa3dmZi0xLUY4OWVrbmdNa1pud2N1eEZLN1BEamRqTGQ3aE52LU56enI4Q0JrQnFrcU5HcTZhNENJZXIyV1RGVThhVHJhUDhPTnpaRDFLcWg3QnVHRzFQNkppOEhMUmFHU3h0S01ZYW5HREdjUkxjUEtXZHlrR2NKYmJ3dGZjTXd5dGFWZXkyZG1aN1h5d0t0QQ?oc=5\" target=\"_blank\">FAA investigating Amazon delivery drone crash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WHAS11</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNaWs0YzJ0WGNERTJVS1k5R3VGNHQzQzdLVy1iRl9iNmZ4RndFMGgtTjM1SGNnd1ItNUNLTGgwa3dmZi0xLUY4OWVrbmdNa1pud2N1eEZLN1BEamRqTGQ3aE52LU56enI4Q0JrQnFrcU5HcTZhNENJZXIyV1RGVThhVHJhUDhPTnpaRDFLcWg3QnVHRzFQNkppOEhMUmFHU3h0S01ZYW5HREdjUkxjUEtXZHlrR2NKYmJ3dGZjTXd5dGFWZXkyZG1aN1h5d0t0QQ?oc=5\" target=\"_blank\">FAA investigating Amazon delivery drone crash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WHAS11</font>",
@@ -384,47 +420,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Lb3ViMWd3Y3ZXTDNEOG1IWEtwLTh3MVh5YV9SQklFRlFpWm5qemlERXBKdVhsSVp1cjEtbEhyR2dMUG1CSUc0blhXNUJRSW1GR3Itc2pDUkhwV19lUEptOWVETFNvczNOdWtORWkxYzJJdjA?oc=5",
       "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Lb3ViMWd3Y3ZXTDNEOG1IWEtwLTh3MVh5YV9SQklFRlFpWm5qemlERXBKdVhsSVp1cjEtbEhyR2dMUG1CSUc0blhXNUJRSW1GR3Itc2pDUkhwV19lUEptOWVETFNvczNOdWtORWkxYzJJdjA?oc=5",
       "publishedAt": "2026-11-20T10:50:04.000Z",
-      "source": "Avi-Go",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 77,
-        "categories": [
-          "規制・政策",
-          "市場・資金",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 2,
-            "catScore": 40
-          },
-          "market": {
-            "matches": 1,
-            "catScore": 20
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 0,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "U.S. Transportation Secretary Duffy Flies Jetson ONE Personal eVTOL at NASA's Kennedy Space Center; Aircraft Stays Under FAA Part 103 Ultralight Rule - Avi-Go",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE0wQlJ4NlFydjRfQmdWaDhFWXFtaEY0QXQtaUZwR0dkQk1OdGlSR05aUUNFQ255WjlnemE0QWRzcnNsZG1kN1F5b3VqWnQyR0FVcDNSaE5fWUdYQ05Vd1lrQlE5cVJJWVRqTE0xZkRfNFFhaTA?oc=5\" target=\"_blank\">U.S. Transportation Secretary Duffy Flies Jetson ONE Personal eVTOL at NASA's Kennedy Space Center; Aircraft Stays Under FAA Part 103 Ultralight Rule</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE0wQlJ4NlFydjRfQmdWaDhFWXFtaEY0QXQtaUZwR0dkQk1OdGlSR05aUUNFQ255WjlnemE0QWRzcnNsZG1kN1F5b3VqWnQyR0FVcDNSaE5fWUdYQ05Vd1lrQlE5cVJJWVRqTE0xZkRfNFFhaTA?oc=5\" target=\"_blank\">U.S. Transportation Secretary Duffy Flies Jetson ONE Personal eVTOL at NASA's Kennedy Space Center; Aircraft Stays Under FAA Part 103 Ultralight Rule</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wQlJ4NlFydjRfQmdWaDhFWXFtaEY0QXQtaUZwR0dkQk1OdGlSR05aUUNFQ255WjlnemE0QWRzcnNsZG1kN1F5b3VqWnQyR0FVcDNSaE5fWUdYQ05Vd1lrQlE5cVJJWVRqTE0xZkRfNFFhaTA?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wQlJ4NlFydjRfQmdWaDhFWXFtaEY0QXQtaUZwR0dkQk1OdGlSR05aUUNFQ255WjlnemE0QWRzcnNsZG1kN1F5b3VqWnQyR0FVcDNSaE5fWUdYQ05Vd1lrQlE5cVJJWVRqTE0xZkRfNFFhaTA?oc=5",
-      "publishedAt": "2026-11-17T08:00:00.000Z",
       "source": "Avi-Go",
       "_feedRegion": "us",
       "_feedName": "FAA",
@@ -784,21 +779,20 @@
       }
     },
     {
-      "title": "FAA launches probe after Amazon delivery drone strikes Michigan home garage, fiber-optic cable",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRVhVaTZDYWhiTHQ4b2x5R2hDWmRQbldHRGFyOWc2eW12dGZhZEQ3eUVCbVZqNm55LXFzTUxBT2xEbEltMDlJY3FHYXVzcHd5N2lYRUt3b1VxLWZqOUlhWERpZTJVS2x2b2pzQmlyVXdIWFR0NEp2aEJ6aVF4QzZJaU9hTzdtR0lQc0FJUlhLUEZ0Ukx6aVpLQTFjMTBzSS1LN0VSd2M0cWw4NTlKOG5qMm12WTJMWDBsZFdjQkhsQ04wTVVCMmw0VU53cXpvcUVhUlRNSTFZUGlVbWJkeEd3d2tFY3hSQVNf0gHuAUFVX3lxTFA2UEFNTzdxckl4bl9BbmRCTXJfV1ZyLWZkTXlDalpXN01XZ1praXMzSExCbFdXLXZnQjJUdDlWclM5RXdBbDg3MVphYzQyVXY2QWZfQ2pyc1EzMGRjU1B4NERyS29TQnFPTUpoeWYyd1FjQ0ZLdnZySkJrUkRSN2NLbFRmdXEyS1piSjZfSURUTW02OExBTGV4S2xVazBPUV9pajR1MmtJTF92ZlphVzZiN0VsNEhBa2gxNW83aWtvcjN0b2tMdDhIeEVLTVMyWG4tQjEwSGFjNERrdDdGV2dNUy1WejZSdDRaTkpWSEE?oc=5\" target=\"_blank\">FAA launches probe after Amazon delivery drone strikes Michigan home garage, fiber-optic cable</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Livemint</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRVhVaTZDYWhiTHQ4b2x5R2hDWmRQbldHRGFyOWc2eW12dGZhZEQ3eUVCbVZqNm55LXFzTUxBT2xEbEltMDlJY3FHYXVzcHd5N2lYRUt3b1VxLWZqOUlhWERpZTJVS2x2b2pzQmlyVXdIWFR0NEp2aEJ6aVF4QzZJaU9hTzdtR0lQc0FJUlhLUEZ0Ukx6aVpLQTFjMTBzSS1LN0VSd2M0cWw4NTlKOG5qMm12WTJMWDBsZFdjQkhsQ04wTVVCMmw0VU53cXpvcUVhUlRNSTFZUGlVbWJkeEd3d2tFY3hSQVNf0gHuAUFVX3lxTFA2UEFNTzdxckl4bl9BbmRCTXJfV1ZyLWZkTXlDalpXN01XZ1praXMzSExCbFdXLXZnQjJUdDlWclM5RXdBbDg3MVphYzQyVXY2QWZfQ2pyc1EzMGRjU1B4NERyS29TQnFPTUpoeWYyd1FjQ0ZLdnZySkJrUkRSN2NLbFRmdXEyS1piSjZfSURUTW02OExBTGV4S2xVazBPUV9pajR1MmtJTF92ZlphVzZiN0VsNEhBa2gxNW83aWtvcjN0b2tMdDhIeEVLTVMyWG4tQjEwSGFjNERrdDdGV2dNUy1WejZSdDRaTkpWSEE?oc=5\" target=\"_blank\">FAA launches probe after Amazon delivery drone strikes Michigan home garage, fiber-optic cable</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Livemint</font>",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRVhVaTZDYWhiTHQ4b2x5R2hDWmRQbldHRGFyOWc2eW12dGZhZEQ3eUVCbVZqNm55LXFzTUxBT2xEbEltMDlJY3FHYXVzcHd5N2lYRUt3b1VxLWZqOUlhWERpZTJVS2x2b2pzQmlyVXdIWFR0NEp2aEJ6aVF4QzZJaU9hTzdtR0lQc0FJUlhLUEZ0Ukx6aVpLQTFjMTBzSS1LN0VSd2M0cWw4NTlKOG5qMm12WTJMWDBsZFdjQkhsQ04wTVVCMmw0VU53cXpvcUVhUlRNSTFZUGlVbWJkeEd3d2tFY3hSQVNf0gHuAUFVX3lxTFA2UEFNTzdxckl4bl9BbmRCTXJfV1ZyLWZkTXlDalpXN01XZ1praXMzSExCbFdXLXZnQjJUdDlWclM5RXdBbDg3MVphYzQyVXY2QWZfQ2pyc1EzMGRjU1B4NERyS29TQnFPTUpoeWYyd1FjQ0ZLdnZySkJrUkRSN2NLbFRmdXEyS1piSjZfSURUTW02OExBTGV4S2xVazBPUV9pajR1MmtJTF92ZlphVzZiN0VsNEhBa2gxNW83aWtvcjN0b2tMdDhIeEVLTVMyWG4tQjEwSGFjNERrdDdGV2dNUy1WejZSdDRaTkpWSEE?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRVhVaTZDYWhiTHQ4b2x5R2hDWmRQbldHRGFyOWc2eW12dGZhZEQ3eUVCbVZqNm55LXFzTUxBT2xEbEltMDlJY3FHYXVzcHd5N2lYRUt3b1VxLWZqOUlhWERpZTJVS2x2b2pzQmlyVXdIWFR0NEp2aEJ6aVF4QzZJaU9hTzdtR0lQc0FJUlhLUEZ0Ukx6aVpLQTFjMTBzSS1LN0VSd2M0cWw4NTlKOG5qMm12WTJMWDBsZFdjQkhsQ04wTVVCMmw0VU53cXpvcUVhUlRNSTFZUGlVbWJkeEd3d2tFY3hSQVNf0gHuAUFVX3lxTFA2UEFNTzdxckl4bl9BbmRCTXJfV1ZyLWZkTXlDalpXN01XZ1praXMzSExCbFdXLXZnQjJUdDlWclM5RXdBbDg3MVphYzQyVXY2QWZfQ2pyc1EzMGRjU1B4NERyS29TQnFPTUpoeWYyd1FjQ0ZLdnZySkJrUkRSN2NLbFRmdXEyS1piSjZfSURUTW02OExBTGV4S2xVazBPUV9pajR1MmtJTF92ZlphVzZiN0VsNEhBa2gxNW83aWtvcjN0b2tMdDhIeEVLTVMyWG4tQjEwSGFjNERrdDdGV2dNUy1WejZSdDRaTkpWSEE?oc=5",
-      "publishedAt": "2026-11-24T03:28:30.000Z",
-      "source": "Livemint",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
+      "title": "遠隔で基地からドローン 広域災害の調査効率化実験で国交省、和歌山（紀伊民報）",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5OME01cG5kR2dQRE1Da3p5QXhIazQzSEZGbzBwM0NEVC1tcUxMemhCU1ZUYXBtdmtiSGluS0V3MkVBN2QwT2swalptRk5lMzZqNFpZeTc5Z2VkeC1BYndaREZ3bGJhTFl1UDNzM1lUQThWY0drU1V5ZFh3YXpwZjQ?oc=5\" target=\"_blank\">遠隔で基地からドローン 広域災害の調査効率化実験で国交省、和歌山（紀伊民報）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5OME01cG5kR2dQRE1Da3p5QXhIazQzSEZGbzBwM0NEVC1tcUxMemhCU1ZUYXBtdmtiSGluS0V3MkVBN2QwT2swalptRk5lMzZqNFpZeTc5Z2VkeC1BYndaREZ3bGJhTFl1UDNzM1lUQThWY0drU1V5ZFh3YXpwZjQ?oc=5\" target=\"_blank\">遠隔で基地からドローン 広域災害の調査効率化実験で国交省、和歌山（紀伊民報）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OME01cG5kR2dQRE1Da3p5QXhIazQzSEZGbzBwM0NEVC1tcUxMemhCU1ZUYXBtdmtiSGluS0V3MkVBN2QwT2swalptRk5lMzZqNFpZeTc5Z2VkeC1BYndaREZ3bGJhTFl1UDNzM1lUQThWY0drU1V5ZFh3YXpwZjQ?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OME01cG5kR2dQRE1Da3p5QXhIazQzSEZGbzBwM0NEVC1tcUxMemhCU1ZUYXBtdmtiSGluS0V3MkVBN2QwT2swalptRk5lMzZqNFpZeTc5Z2VkeC1BYndaREZ3bGJhTFl1UDNzM1lUQThWY0drU1V5ZFh3YXpwZjQ?oc=5",
+      "publishedAt": "2026-11-06T08:00:00.000Z",
+      "source": "Yahoo!ニュース",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
       "_scoring": {
-        "score": 74,
+        "score": 73,
         "categories": [
           "規制・政策",
-          "技術・製品",
-          "政策・インフラ"
+          "事故・事件"
         ],
         "breakdown": {
           "required": true,
@@ -806,40 +800,36 @@
             "matches": 1,
             "catScore": 32
           },
-          "technology": {
+          "incident": {
             "matches": 1,
-            "catScore": 24
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
+            "catScore": 28
           },
           "sourceTrust": {
             "domain": "news.google.com",
             "multiplier": 0.8
           },
           "freshness": 0,
-          "titleBonus": 10
+          "titleBonus": 10,
+          "jpRegionBonus": 15
         },
         "pass": true
       }
     },
     {
-      "title": "FAA Posts Draft AC 150/5390-4 Vertiport Design Standard; Comments Open Until January 11, 2027 - Avi-Go",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE54c20wUjNMR2dkMGM0V0E2eWRLTDFwYWZ0aG4yaC16MXlRNE94MzJUS1BCSUVCZXBzSGFUV3cycUhIODhOTDdPdEJEc2FkcC0tWXptd2I1RnN1bTloRldVQ1NRek56TDkxamRKZHVDQk5PN2c?oc=5\" target=\"_blank\">FAA Posts Draft AC 150/5390-4 Vertiport Design Standard; Comments Open Until January 11, 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE54c20wUjNMR2dkMGM0V0E2eWRLTDFwYWZ0aG4yaC16MXlRNE94MzJUS1BCSUVCZXBzSGFUV3cycUhIODhOTDdPdEJEc2FkcC0tWXptd2I1RnN1bTloRldVQ1NRek56TDkxamRKZHVDQk5PN2c?oc=5\" target=\"_blank\">FAA Posts Draft AC 150/5390-4 Vertiport Design Standard; Comments Open Until January 11, 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54c20wUjNMR2dkMGM0V0E2eWRLTDFwYWZ0aG4yaC16MXlRNE94MzJUS1BCSUVCZXBzSGFUV3cycUhIODhOTDdPdEJEc2FkcC0tWXptd2I1RnN1bTloRldVQ1NRek56TDkxamRKZHVDQk5PN2c?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54c20wUjNMR2dkMGM0V0E2eWRLTDFwYWZ0aG4yaC16MXlRNE94MzJUS1BCSUVCZXBzSGFUV3cycUhIODhOTDdPdEJEc2FkcC0tWXptd2I1RnN1bTloRldVQ1NRek56TDkxamRKZHVDQk5PN2c?oc=5",
-      "publishedAt": "2026-11-26T22:42:13.000Z",
-      "source": "Avi-Go",
-      "_feedRegion": "global",
-      "_feedName": "Google News (Global)",
+      "title": "【動画】遠隔で基地からドローン 広域災害の調査効率化実験で国交省、和歌山",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1Mlp6M3RfWUlxZzVKYWx5UVZsYXJFQlYyOThoMWd5b1R5ejY4RjNIUnFiUmIwTmNVekNwZHVWQ2NtVkh0WjVIbXZHYkg3NFU?oc=5\" target=\"_blank\">【動画】遠隔で基地からドローン 広域災害の調査効率化実験で国交省、和歌山</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AGARA 紀伊民報</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1Mlp6M3RfWUlxZzVKYWx5UVZsYXJFQlYyOThoMWd5b1R5ejY4RjNIUnFiUmIwTmNVekNwZHVWQ2NtVkh0WjVIbXZHYkg3NFU?oc=5\" target=\"_blank\">【動画】遠隔で基地からドローン 広域災害の調査効率化実験で国交省、和歌山</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AGARA 紀伊民報</font>",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1Mlp6M3RfWUlxZzVKYWx5UVZsYXJFQlYyOThoMWd5b1R5ejY4RjNIUnFiUmIwTmNVekNwZHVWQ2NtVkh0WjVIbXZHYkg3NFU?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1Mlp6M3RfWUlxZzVKYWx5UVZsYXJFQlYyOThoMWd5b1R5ejY4RjNIUnFiUmIwTmNVekNwZHVWQ2NtVkh0WjVIbXZHYkg3NFU?oc=5",
+      "publishedAt": "2026-11-06T08:00:00.000Z",
+      "source": "AGARA 紀伊民報",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
       "_scoring": {
         "score": 73,
         "categories": [
           "規制・政策",
-          "市場・資金",
-          "政策・インフラ"
+          "事故・事件"
         ],
         "breakdown": {
           "required": true,
@@ -847,20 +837,91 @@
             "matches": 1,
             "catScore": 32
           },
-          "market": {
+          "incident": {
             "matches": 1,
-            "catScore": 20
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
+            "catScore": 28
           },
           "sourceTrust": {
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 2,
-          "titleBonus": 10
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "遠隔で基地からドローン 広域災害の調査効率化実験で国交省、和歌山",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE14TndHZnhrZUhzc1ByMnc2MnZGNjlycUJoOHRmcDVGTnZuV3VFQ0VUY1g4Z01HYWtJaFY3VXNKZkhZTzQ5dGFSSHA5Yw?oc=5\" target=\"_blank\">遠隔で基地からドローン 広域災害の調査効率化実験で国交省、和歌山</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">47NEWS</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE14TndHZnhrZUhzc1ByMnc2MnZGNjlycUJoOHRmcDVGTnZuV3VFQ0VUY1g4Z01HYWtJaFY3VXNKZkhZTzQ5dGFSSHA5Yw?oc=5\" target=\"_blank\">遠隔で基地からドローン 広域災害の調査効率化実験で国交省、和歌山</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">47NEWS</font>",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14TndHZnhrZUhzc1ByMnc2MnZGNjlycUJoOHRmcDVGTnZuV3VFQ0VUY1g4Z01HYWtJaFY3VXNKZkhZTzQ5dGFSSHA5Yw?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14TndHZnhrZUhzc1ByMnc2MnZGNjlycUJoOHRmcDVGTnZuV3VFQ0VUY1g4Z01HYWtJaFY3VXNKZkhZTzQ5dGFSSHA5Yw?oc=5",
+      "publishedAt": "2026-11-06T08:00:00.000Z",
+      "source": "47NEWS",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
+      "_scoring": {
+        "score": 73,
+        "categories": [
+          "規制・政策",
+          "事故・事件"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "incident": {
+            "matches": 1,
+            "catScore": 28
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "アマゾンの配送ドローンがミシガン州の民家ガレージと光ファイバーケーブルに衝突、FAAが調査に着手",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9rSDFJejN1QUVOQU1mUDQ4ZEg5ektmTkJkempBMjViM2FPYzRZTXkzQktGSnZZLTFUSkszR1otcnZuc3YtTHhZMlFoV0ZvSm8zc3FtbE9SY1RySUpPcm02VDNlM2NaRzV3U0FRY0ljX0xzQ0dr?oc=5\" target=\"_blank\">アマゾンの配送ドローンがミシガン州の民家ガレージと光ファイバーケーブルに衝突、FAAが調査に着手</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9rSDFJejN1QUVOQU1mUDQ4ZEg5ektmTkJkempBMjViM2FPYzRZTXkzQktGSnZZLTFUSkszR1otcnZuc3YtTHhZMlFoV0ZvSm8zc3FtbE9SY1RySUpPcm02VDNlM2NaRzV3U0FRY0ljX0xzQ0dr?oc=5\" target=\"_blank\">アマゾンの配送ドローンがミシガン州の民家ガレージと光ファイバーケーブルに衝突、FAAが調査に着手</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rSDFJejN1QUVOQU1mUDQ4ZEg5ektmTkJkempBMjViM2FPYzRZTXkzQktGSnZZLTFUSkszR1otcnZuc3YtTHhZMlFoV0ZvSm8zc3FtbE9SY1RySUpPcm02VDNlM2NaRzV3U0FRY0ljX0xzQ0dr?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rSDFJejN1QUVOQU1mUDQ4ZEg5ektmTkJkempBMjViM2FPYzRZTXkzQktGSnZZLTFUSkszR1otcnZuc3YtTHhZMlFoV0ZvSm8zc3FtbE9SY1RySUpPcm02VDNlM2NaRzV3U0FRY0ljX0xzQ0dr?oc=5",
+      "publishedAt": "2026-11-24T01:55:00.000Z",
+      "source": "BigGo ファイナンス",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 事業者/実装)",
+      "_scoring": {
+        "score": 73,
+        "categories": [
+          "規制・政策",
+          "事故・事件"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "incident": {
+            "matches": 1,
+            "catScore": 28
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
         },
         "pass": true
       }
@@ -981,43 +1042,6 @@
       }
     },
     {
-      "title": "ドローンショーの企画・運営を手がける株式会社レッドクリフとソフトウェア開発事業を展開するアステリア株式会社がロボットソリューション事業で資本業務提携を締結",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQUndzVGpQQVN5TWpTWnQ1RENibXlYZmpyQ1ZxV3A4dWVRWDB1VkFJNVpnYmRBdTZwM0RtbGJIWnJsZ3dEbTA1b05UU1JVMVk?oc=5\" target=\"_blank\">ドローンショーの企画・運営を手がける株式会社レッドクリフとソフトウェア開発事業を展開するアステリア株式会社がロボットソリューション事業で資本業務提携を締結</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">STARTUP LOG</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQUndzVGpQQVN5TWpTWnQ1RENibXlYZmpyQ1ZxV3A4dWVRWDB1VkFJNVpnYmRBdTZwM0RtbGJIWnJsZ3dEbTA1b05UU1JVMVk?oc=5\" target=\"_blank\">ドローンショーの企画・運営を手がける株式会社レッドクリフとソフトウェア開発事業を展開するアステリア株式会社がロボットソリューション事業で資本業務提携を締結</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">STARTUP LOG</font>",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQUndzVGpQQVN5TWpTWnQ1RENibXlYZmpyQ1ZxV3A4dWVRWDB1VkFJNVpnYmRBdTZwM0RtbGJIWnJsZ3dEbTA1b05UU1JVMVk?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQUndzVGpQQVN5TWpTWnQ1RENibXlYZmpyQ1ZxV3A4dWVRWDB1VkFJNVpnYmRBdTZwM0RtbGJIWnJsZ3dEbTA1b05UU1JVMVk?oc=5",
-      "publishedAt": "2026-11-27T04:46:29.000Z",
-      "source": "STARTUP LOG",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP 政策/実証)",
-      "_scoring": {
-        "score": 66,
-        "categories": [
-          "技術・製品",
-          "市場・資金"
-        ],
-        "breakdown": {
-          "required": true,
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "market": {
-            "matches": 2,
-            "catScore": 25
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 2,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
       "title": "空飛ぶクルマ「SKYDRIVE」を開発する株式会社SkyDriveがGMOインターネットグループから資金調達を実施",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSMGVkRDNVV2JPaXpHTGRqaDBVbnJZaDlmNWI4UlFOUm1VZW9kb0cza1pGTlBvLW1GZVlfSVJqMlY0Wk1WLXFQSUtjdzd3ZzQ?oc=5\" target=\"_blank\">空飛ぶクルマ「SKYDRIVE」を開発する株式会社SkyDriveがGMOインターネットグループから資金調達を実施</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">STARTUP LOG</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSMGVkRDNVV2JPaXpHTGRqaDBVbnJZaDlmNWI4UlFOUm1VZW9kb0cza1pGTlBvLW1GZVlfSVJqMlY0Wk1WLXFQSUtjdzd3ZzQ?oc=5\" target=\"_blank\">空飛ぶクルマ「SKYDRIVE」を開発する株式会社SkyDriveがGMOインターネットグループから資金調達を実施</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">STARTUP LOG</font>",
@@ -1042,79 +1066,6 @@
           "market": {
             "matches": 2,
             "catScore": 25
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 2,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "Amazon Faces FAA Probe After Delivery Drone Hits Michigan Garage - Aero-News Network",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVNYZEtlVlp1eDVJRFNSS2Rvei11SGdCbllUM3FGS25OOGM5ZmpjLXNZY0xwQnVyUUdkREhJZW1hZDhFcVpTYlVJT21lQmNrYzVNSEZGNFdsbEozQndVSlBoSUtnRWFBUnhxVzNLcGZzc2tTV1ZrZVAxTGcyMVdfNldoTTFtNURfRnBPTDhyY0xLU1hzWHVn?oc=5\" target=\"_blank\">Amazon Faces FAA Probe After Delivery Drone Hits Michigan Garage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aero-News Network</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVNYZEtlVlp1eDVJRFNSS2Rvei11SGdCbllUM3FGS25OOGM5ZmpjLXNZY0xwQnVyUUdkREhJZW1hZDhFcVpTYlVJT21lQmNrYzVNSEZGNFdsbEozQndVSlBoSUtnRWFBUnhxVzNLcGZzc2tTV1ZrZVAxTGcyMVdfNldoTTFtNURfRnBPTDhyY0xLU1hzWHVn?oc=5\" target=\"_blank\">Amazon Faces FAA Probe After Delivery Drone Hits Michigan Garage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aero-News Network</font>",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVNYZEtlVlp1eDVJRFNSS2Rvei11SGdCbllUM3FGS25OOGM5ZmpjLXNZY0xwQnVyUUdkREhJZW1hZDhFcVpTYlVJT21lQmNrYzVNSEZGNFdsbEozQndVSlBoSUtnRWFBUnhxVzNLcGZzc2tTV1ZrZVAxTGcyMVdfNldoTTFtNURfRnBPTDhyY0xLU1hzWHVn?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVNYZEtlVlp1eDVJRFNSS2Rvei11SGdCbllUM3FGS25OOGM5ZmpjLXNZY0xwQnVyUUdkREhJZW1hZDhFcVpTYlVJT21lQmNrYzVNSEZGNFdsbEozQndVSlBoSUtnRWFBUnhxVzNLcGZzc2tTV1ZrZVAxTGcyMVdfNldoTTFtNURfRnBPTDhyY0xLU1hzWHVn?oc=5",
-      "publishedAt": "2026-11-28T10:58:35.000Z",
-      "source": "Aero-News Network",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 65,
-        "categories": [
-          "規制・政策",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 10,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "航空灯火をドローンで点検 釧路空港で実証実験を公開（動画）",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE02REM1OGU4OVYyVTV1OFFacVRxa2lRaUh4aGg4a3A0czlaMHFNcVF5d2JuamlQbkxHQzgtYTB5TVJBZ0ZWRzdhTFp0LWRneFJjX2s0Ml9pTGh1UlNuVVowd0t0amlYbjR4Y3c?oc=5\" target=\"_blank\">航空灯火をドローンで点検 釧路空港で実証実験を公開（動画）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北海道新聞デジタル</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE02REM1OGU4OVYyVTV1OFFacVRxa2lRaUh4aGg4a3A0czlaMHFNcVF5d2JuamlQbkxHQzgtYTB5TVJBZ0ZWRzdhTFp0LWRneFJjX2s0Ml9pTGh1UlNuVVowd0t0amlYbjR4Y3c?oc=5\" target=\"_blank\">航空灯火をドローンで点検 釧路空港で実証実験を公開（動画）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北海道新聞デジタル</font>",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02REM1OGU4OVYyVTV1OFFacVRxa2lRaUh4aGg4a3A0czlaMHFNcVF5d2JuamlQbkxHQzgtYTB5TVJBZ0ZWRzdhTFp0LWRneFJjX2s0Ml9pTGh1UlNuVVowd0t0amlYbjR4Y3c?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02REM1OGU4OVYyVTV1OFFacVRxa2lRaUh4aGg4a3A0czlaMHFNcVF5d2JuamlQbkxHQzgtYTB5TVJBZ0ZWRzdhTFp0LWRneFJjX2s0Ml9pTGh1UlNuVVowd0t0amlYbjR4Y3c?oc=5",
-      "publishedAt": "2026-11-26T09:52:00.000Z",
-      "source": "北海道新聞デジタル",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP 政策/実証)",
-      "_scoring": {
-        "score": 65,
-        "categories": [
-          "技術・製品",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
           },
           "sourceTrust": {
             "domain": "news.google.com",
@@ -1199,7 +1150,49 @@
         },
         "pass": true
       }
+    },
+    {
+      "title": "ROBOZが韓国DRTと戦略的業務提携、日本市場向けドローン共同開発へ",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1Rektjc3ZxZWlhaG02ZkN1QTBxNmMzQTVGWW5ERXM1VHVoaE9rZWVSQ1BmZDZFWU1Lc0dUNFpiX3IxekpaSzlpYkEzblpnM3JJOWFaTlZrdk9mLWFSYVJkcUZQRkNCdVJrbWc?oc=5\" target=\"_blank\">ROBOZが韓国DRTと戦略的業務提携、日本市場向けドローン共同開発へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ドローンジャーナル</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1Rektjc3ZxZWlhaG02ZkN1QTBxNmMzQTVGWW5ERXM1VHVoaE9rZWVSQ1BmZDZFWU1Lc0dUNFpiX3IxekpaSzlpYkEzblpnM3JJOWFaTlZrdk9mLWFSYVJkcUZQRkNCdVJrbWc?oc=5\" target=\"_blank\">ROBOZが韓国DRTと戦略的業務提携、日本市場向けドローン共同開発へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ドローンジャーナル</font>",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Rektjc3ZxZWlhaG02ZkN1QTBxNmMzQTVGWW5ERXM1VHVoaE9rZWVSQ1BmZDZFWU1Lc0dUNFpiX3IxekpaSzlpYkEzblpnM3JJOWFaTlZrdk9mLWFSYVJkcUZQRkNCdVJrbWc?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Rektjc3ZxZWlhaG02ZkN1QTBxNmMzQTVGWW5ERXM1VHVoaE9rZWVSQ1BmZDZFWU1Lc0dUNFpiX3IxekpaSzlpYkEzblpnM3JJOWFaTlZrdk9mLWFSYVJkcUZQRkNCdVJrbWc?oc=5",
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "source": "ドローンジャーナル",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
+      "_scoring": {
+        "score": 64,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 2,
+            "catScore": 25
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "feed": "Google News (JP 経済メディア)",
+      "message": "HTTP 429"
+    }
+  ]
 }
