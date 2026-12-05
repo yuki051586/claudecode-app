@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T16:16:24.100Z",
-  "rawCount": 693,
+  "generatedAt": "2026-12-05T22:58:26.096Z",
+  "rawCount": 728,
   "articles": [
     {
       "title": "Australian vertiport innovator calls on global regulators to align with FAA on downwash and outwash safety",
@@ -141,7 +141,7 @@
       "_feedRegion": "us",
       "_feedName": "FAA",
       "_scoring": {
-        "score": 79,
+        "score": 77,
         "categories": [
           "規制・政策",
           "事故・事件",
@@ -165,7 +165,7 @@
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 2,
+          "freshness": 0,
           "titleBonus": 10
         },
         "pass": true
@@ -387,7 +387,7 @@
       "_feedRegion": "us",
       "_feedName": "FAA",
       "_scoring": {
-        "score": 73,
+        "score": 71,
         "categories": [
           "規制・政策",
           "技術・製品",
@@ -411,7 +411,7 @@
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 2,
+          "freshness": 0,
           "titleBonus": 10
         },
         "pass": true
@@ -574,7 +574,7 @@
       "publishedAt": "2026-11-13T08:00:00.000Z",
       "source": "DRONE.jp",
       "_feedRegion": "jp",
-      "_feedName": "Google News (JP 政策/実証)",
+      "_feedName": "Google News (JP ドローン専門)",
       "_scoring": {
         "score": 69,
         "categories": [
@@ -602,42 +602,6 @@
           },
           "freshness": 0,
           "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "Tulsa Gets the First FAA-Accepted Citywide Drone Safety System in the US",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXJhc2lGY0lzOHprYnduOXFBNjN1aFFJWE1VNUpFSUZibFlXeHhuc2F3LUZKNDA4czZvc005SzVpSG84TGpZUnA2TVZOOWs3QmNEN3ZXQW5MX0JFeUVGYWNjVUxYUDhSZkZQYWZOYnlZbEhmUHVSZWRGQVE5bjJ4cF9qd3A3dEFsT0EzUnJybHQ5X1BnREx6bE55cTMxOVlhZ0hod3h1WQ?oc=5\" target=\"_blank\">Tulsa Gets the First FAA-Accepted Citywide Drone Safety System in the US</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DIY Photography</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXJhc2lGY0lzOHprYnduOXFBNjN1aFFJWE1VNUpFSUZibFlXeHhuc2F3LUZKNDA4czZvc005SzVpSG84TGpZUnA2TVZOOWs3QmNEN3ZXQW5MX0JFeUVGYWNjVUxYUDhSZkZQYWZOYnlZbEhmUHVSZWRGQVE5bjJ4cF9qd3A3dEFsT0EzUnJybHQ5X1BnREx6bE55cTMxOVlhZ0hod3h1WQ?oc=5\" target=\"_blank\">Tulsa Gets the First FAA-Accepted Citywide Drone Safety System in the US</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DIY Photography</font>",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXJhc2lGY0lzOHprYnduOXFBNjN1aFFJWE1VNUpFSUZibFlXeHhuc2F3LUZKNDA4czZvc005SzVpSG84TGpZUnA2TVZOOWs3QmNEN3ZXQW5MX0JFeUVGYWNjVUxYUDhSZkZQYWZOYnlZbEhmUHVSZWRGQVE5bjJ4cF9qd3A3dEFsT0EzUnJybHQ5X1BnREx6bE55cTMxOVlhZ0hod3h1WQ?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXJhc2lGY0lzOHprYnduOXFBNjN1aFFJWE1VNUpFSUZibFlXeHhuc2F3LUZKNDA4czZvc005SzVpSG84TGpZUnA2TVZOOWs3QmNEN3ZXQW5MX0JFeUVGYWNjVUxYUDhSZkZQYWZOYnlZbEhmUHVSZWRGQVE5bjJ4cF9qd3A3dEFsT0EzUnJybHQ5X1BnREx6bE55cTMxOVlhZ0hod3h1WQ?oc=5",
-      "publishedAt": "2026-12-04T19:10:16.000Z",
-      "source": "DIY Photography",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 68,
-        "categories": [
-          "規制・政策",
-          "事故・事件"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "incident": {
-            "matches": 1,
-            "catScore": 28
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 10,
-          "titleBonus": 10
         },
         "pass": true
       }
@@ -752,38 +716,6 @@
       }
     },
     {
-      "title": "放送局のドローン技術をインフラ点検へ 中京テレビ、撮影から計測・データ解析まで支援",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvOHozN08xYVFwMnpYaVYyTnY3TjhNZnA2Y0xFTkRobVpWRzdXNzNMQ243UnI3WjBnVWdFMVBVQVNteks0RVhKYmt5OTAwZjdFbHFoSEZtRlQ1NnJDanc?oc=5\" target=\"_blank\">放送局のドローン技術をインフラ点検へ 中京テレビ、撮影から計測・データ解析まで支援</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">電波タイムズ</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvOHozN08xYVFwMnpYaVYyTnY3TjhNZnA2Y0xFTkRobVpWRzdXNzNMQ243UnI3WjBnVWdFMVBVQVNteks0RVhKYmt5OTAwZjdFbHFoSEZtRlQ1NnJDanc?oc=5\" target=\"_blank\">放送局のドローン技術をインフラ点検へ 中京テレビ、撮影から計測・データ解析まで支援</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">電波タイムズ</font>",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvOHozN08xYVFwMnpYaVYyTnY3TjhNZnA2Y0xFTkRobVpWRzdXNzNMQ243UnI3WjBnVWdFMVBVQVNteks0RVhKYmt5OTAwZjdFbHFoSEZtRlQ1NnJDanc?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvOHozN08xYVFwMnpYaVYyTnY3TjhNZnA2Y0xFTkRobVpWRzdXNzNMQ243UnI3WjBnVWdFMVBVQVNteks0RVhKYmt5OTAwZjdFbHFoSEZtRlQ1NnJDanc?oc=5",
-      "publishedAt": "2026-12-05T13:16:33.000Z",
-      "source": "電波タイムズ",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP)",
-      "_scoring": {
-        "score": 64,
-        "categories": [
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 20,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
       "title": "リョービとSkyDriveが資本・業務提携、「空飛ぶクルマ」の軽量化や量産コスト低減目指す - LOGI-BIZ online",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tZFJHcWZFalpjT0pobThpZzlHSkVPWE9HZTN1R21VV0pSOFV5aUJLNUN5V0Z2amdEeE9Pb1dSN0NuUVdBQ3V0cmNaTQ?oc=5\" target=\"_blank\">リョービとSkyDriveが資本・業務提携、「空飛ぶクルマ」の軽量化や量産コスト低減目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LOGI-BIZ online</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tZFJHcWZFalpjT0pobThpZzlHSkVPWE9HZTN1R21VV0pSOFV5aUJLNUN5V0Z2amdEeE9Pb1dSN0NuUVdBQ3V0cmNaTQ?oc=5\" target=\"_blank\">リョービとSkyDriveが資本・業務提携、「空飛ぶクルマ」の軽量化や量産コスト低減目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LOGI-BIZ online</font>",
@@ -853,6 +785,42 @@
           "freshness": 0,
           "titleBonus": 10,
           "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "Tulsa Gets the First FAA-Accepted Citywide Drone Safety System in the US",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXJhc2lGY0lzOHprYnduOXFBNjN1aFFJWE1VNUpFSUZibFlXeHhuc2F3LUZKNDA4czZvc005SzVpSG84TGpZUnA2TVZOOWs3QmNEN3ZXQW5MX0JFeUVGYWNjVUxYUDhSZkZQYWZOYnlZbEhmUHVSZWRGQVE5bjJ4cF9qd3A3dEFsT0EzUnJybHQ5X1BnREx6bE55cTMxOVlhZ0hod3h1WQ?oc=5\" target=\"_blank\">Tulsa Gets the First FAA-Accepted Citywide Drone Safety System in the US</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DIY Photography</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXJhc2lGY0lzOHprYnduOXFBNjN1aFFJWE1VNUpFSUZibFlXeHhuc2F3LUZKNDA4czZvc005SzVpSG84TGpZUnA2TVZOOWs3QmNEN3ZXQW5MX0JFeUVGYWNjVUxYUDhSZkZQYWZOYnlZbEhmUHVSZWRGQVE5bjJ4cF9qd3A3dEFsT0EzUnJybHQ5X1BnREx6bE55cTMxOVlhZ0hod3h1WQ?oc=5\" target=\"_blank\">Tulsa Gets the First FAA-Accepted Citywide Drone Safety System in the US</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DIY Photography</font>",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXJhc2lGY0lzOHprYnduOXFBNjN1aFFJWE1VNUpFSUZibFlXeHhuc2F3LUZKNDA4czZvc005SzVpSG84TGpZUnA2TVZOOWs3QmNEN3ZXQW5MX0JFeUVGYWNjVUxYUDhSZkZQYWZOYnlZbEhmUHVSZWRGQVE5bjJ4cF9qd3A3dEFsT0EzUnJybHQ5X1BnREx6bE55cTMxOVlhZ0hod3h1WQ?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXJhc2lGY0lzOHprYnduOXFBNjN1aFFJWE1VNUpFSUZibFlXeHhuc2F3LUZKNDA4czZvc005SzVpSG84TGpZUnA2TVZOOWs3QmNEN3ZXQW5MX0JFeUVGYWNjVUxYUDhSZkZQYWZOYnlZbEhmUHVSZWRGQVE5bjJ4cF9qd3A3dEFsT0EzUnJybHQ5X1BnREx6bE55cTMxOVlhZ0hod3h1WQ?oc=5",
+      "publishedAt": "2026-12-04T19:10:16.000Z",
+      "source": "DIY Photography",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 63,
+        "categories": [
+          "規制・政策",
+          "事故・事件"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "incident": {
+            "matches": 1,
+            "catScore": 28
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 5,
+          "titleBonus": 10
         },
         "pass": true
       }
@@ -970,10 +938,10 @@
     },
     {
       "title": "リョービ、SkyDriveに出資…空飛ぶクルマの軽量化と量産コスト低減で技術連携 1枚目の写真・画像",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQSG1jSHlZQWwxZF9IRFJscEwtalpITXBUYXdoUGo2VGp1REN2Q1JCVmNTQmdqZG9ORTFDRjd6czBLV1RaQVNaVWZ6bGxWY0hWcUZvcHNPTzZmQ2h4bHRsd3AxTDVzOVQ4OVo2VDAwNU5ZS05XNTNER3puV19oZi1qVHBXLUduenpwb3J0SGNDZw?oc=5\" target=\"_blank\">リョービ、SkyDriveに出資…空飛ぶクルマの軽量化と量産コスト低減で技術連携 1枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQSG1jSHlZQWwxZF9IRFJscEwtalpITXBUYXdoUGo2VGp1REN2Q1JCVmNTQmdqZG9ORTFDRjd6czBLV1RaQVNaVWZ6bGxWY0hWcUZvcHNPTzZmQ2h4bHRsd3AxTDVzOVQ4OVo2VDAwNU5ZS05XNTNER3puV19oZi1qVHBXLUduenpwb3J0SGNDZw?oc=5\" target=\"_blank\">リョービ、SkyDriveに出資…空飛ぶクルマの軽量化と量産コスト低減で技術連携 1枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSG1jSHlZQWwxZF9IRFJscEwtalpITXBUYXdoUGo2VGp1REN2Q1JCVmNTQmdqZG9ORTFDRjd6czBLV1RaQVNaVWZ6bGxWY0hWcUZvcHNPTzZmQ2h4bHRsd3AxTDVzOVQ4OVo2VDAwNU5ZS05XNTNER3puV19oZi1qVHBXLUduenpwb3J0SGNDZw?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSG1jSHlZQWwxZF9IRFJscEwtalpITXBUYXdoUGo2VGp1REN2Q1JCVmNTQmdqZG9ORTFDRjd6czBLV1RaQVNaVWZ6bGxWY0hWcUZvcHNPTzZmQ2h4bHRsd3AxTDVzOVQ4OVo2VDAwNU5ZS05XNTNER3puV19oZi1qVHBXLUduenpwb3J0SGNDZw?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5RMXNEYVZoekd0aldyWHRCY1lublI0UzVNb0hvZ29rWTZBNGk2MGJOQlc5YmdrUHdNZDdjMExQX3JvRXdidHlocnBLOENXTHZBcll5T3JCMmZzSUFWNXN3S3dVNTVZbU5leFM5U04ya1BkUQ?oc=5\" target=\"_blank\">リョービ、SkyDriveに出資…空飛ぶクルマの軽量化と量産コスト低減で技術連携 1枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5RMXNEYVZoekd0aldyWHRCY1lublI0UzVNb0hvZ29rWTZBNGk2MGJOQlc5YmdrUHdNZDdjMExQX3JvRXdidHlocnBLOENXTHZBcll5T3JCMmZzSUFWNXN3S3dVNTVZbU5leFM5U04ya1BkUQ?oc=5\" target=\"_blank\">リョービ、SkyDriveに出資…空飛ぶクルマの軽量化と量産コスト低減で技術連携 1枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RMXNEYVZoekd0aldyWHRCY1lublI0UzVNb0hvZ29rWTZBNGk2MGJOQlc5YmdrUHdNZDdjMExQX3JvRXdidHlocnBLOENXTHZBcll5T3JCMmZzSUFWNXN3S3dVNTVZbU5leFM5U04ya1BkUQ?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RMXNEYVZoekd0aldyWHRCY1lublI0UzVNb0hvZ29rWTZBNGk2MGJOQlc5YmdrUHdNZDdjMExQX3JvRXdidHlocnBLOENXTHZBcll5T3JCMmZzSUFWNXN3S3dVNTVZbU5leFM5U04ya1BkUQ?oc=5",
       "publishedAt": "2026-12-02T23:30:03.000Z",
       "source": "レスポンス（Response.jp）",
       "_feedRegion": "jp",
@@ -1150,12 +1118,44 @@
         },
         "pass": true
       }
+    },
+    {
+      "title": "防衛装備庁が日本初採用した国産・AI自律型迎撃ドローン「Terra B1」の生産・納品を完了 ～契約からわずか約3カ月で国内量産体制を確立。機体を量産し、制御・通信機器を含む装備一式の生産・納品を実現～ | Terra Drone株式会社",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4QjN4em8xejU1bnRwdHlERENLTHFweW1MbUJzODNxa0dBUndmY0VrTzNMd1RMRy0wZXlaWTllcEdzdmc?oc=5\" target=\"_blank\">防衛装備庁が日本初採用した国産・AI自律型迎撃ドローン「Terra B1」の生産・納品を完了 ～契約からわずか約3カ月で国内量産体制を確立。機体を量産し、制御・通信機器を含む装備一式の生産・納品を実現～ | Terra Drone株式会社</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Terra Drone株式会社</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4QjN4em8xejU1bnRwdHlERENLTHFweW1MbUJzODNxa0dBUndmY0VrTzNMd1RMRy0wZXlaWTllcEdzdmc?oc=5\" target=\"_blank\">防衛装備庁が日本初採用した国産・AI自律型迎撃ドローン「Terra B1」の生産・納品を完了 ～契約からわずか約3カ月で国内量産体制を確立。機体を量産し、制御・通信機器を含む装備一式の生産・納品を実現～ | Terra Drone株式会社</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Terra Drone株式会社</font>",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4QjN4em8xejU1bnRwdHlERENLTHFweW1MbUJzODNxa0dBUndmY0VrTzNMd1RMRy0wZXlaWTllcEdzdmc?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4QjN4em8xejU1bnRwdHlERENLTHFweW1MbUJzODNxa0dBUndmY0VrTzNMd1RMRy0wZXlaWTllcEdzdmc?oc=5",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "source": "Terra Drone株式会社",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 60,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
     }
   ],
-  "errors": [
-    {
-      "feed": "EASA",
-      "message": "HTTP 429"
-    }
-  ]
+  "errors": []
 }
