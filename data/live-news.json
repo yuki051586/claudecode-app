@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T16:11:45.230Z",
-  "rawCount": 726,
+  "generatedAt": "2026-12-10T06:39:08.706Z",
+  "rawCount": 738,
   "articles": [
     {
       "title": "Australian vertiport innovator calls on global regulators to align with FAA on downwash and outwash safety",
@@ -49,6 +49,43 @@
       }
     },
     {
+      "title": "ドローン映像→ＡＩが解析→クマ検知 五城目町で実証実験、２７年春の実用化目指す",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZVHpxWGloUEJERjVZaHlqZ2hIaXpfOFpxSXV0NXVDODNJWmhTb2lYYzlKTS02eFpiLXlaNGhfWEVkYTkyOUJlMENJME11YkppcnBuUTRNczBISWVpUVRmbXhR?oc=5\" target=\"_blank\">ドローン映像→ＡＩが解析→クマ検知 五城目町で実証実験、２７年春の実用化目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">秋田魁新報電子版</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZVHpxWGloUEJERjVZaHlqZ2hIaXpfOFpxSXV0NXVDODNJWmhTb2lYYzlKTS02eFpiLXlaNGhfWEVkYTkyOUJlMENJME11YkppcnBuUTRNczBISWVpUVRmbXhR?oc=5\" target=\"_blank\">ドローン映像→ＡＩが解析→クマ検知 五城目町で実証実験、２７年春の実用化目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">秋田魁新報電子版</font>",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZVHpxWGloUEJERjVZaHlqZ2hIaXpfOFpxSXV0NXVDODNJWmhTb2lYYzlKTS02eFpiLXlaNGhfWEVkYTkyOUJlMENJME11YkppcnBuUTRNczBISWVpUVRmbXhR?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZVHpxWGloUEJERjVZaHlqZ2hIaXpfOFpxSXV0NXVDODNJWmhTb2lYYzlKTS02eFpiLXlaNGhfWEVkYTkyOUJlMENJME11YkppcnBuUTRNczBISWVpUVRmbXhR?oc=5",
+      "publishedAt": "2026-12-10T04:30:00.000Z",
+      "source": "秋田魁新報電子版",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
+      "_scoring": {
+        "score": 83,
+        "categories": [
+          "技術・製品",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 20,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
       "title": "NIAR launches two new FAA research programs to advance safety in advanced air mobility",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzc2cHNtcEdjR0wySXlJMWFpVC0zTTMybW13UVp4blRhanRKb1U4d01oWEdOMktoS190NDJSdzNJbk1mTWY2UWl1RzNkeThqWVIwdV93emoyX2wxSVZfS0xMSWxBT0lmZEkxU3hkVmViQ3J0Tm9lcDVOeTFfMktwX1V5QU9reDB6VW1qZ2tzZnBVOWVtQ2pyWnVxdFpPeTVWUmJiVWpsS3hEX0l3bVdqVE9Gd3g?oc=5\" target=\"_blank\">NIAR launches two new FAA research programs to advance safety in advanced air mobility</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AUVSI</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzc2cHNtcEdjR0wySXlJMWFpVC0zTTMybW13UVp4blRhanRKb1U4d01oWEdOMktoS190NDJSdzNJbk1mTWY2UWl1RzNkeThqWVIwdV93emoyX2wxSVZfS0xMSWxBT0lmZEkxU3hkVmViQ3J0Tm9lcDVOeTFfMktwX1V5QU9reDB6VW1qZ2tzZnBVOWVtQ2pyWnVxdFpPeTVWUmJiVWpsS3hEX0l3bVdqVE9Gd3g?oc=5\" target=\"_blank\">NIAR launches two new FAA research programs to advance safety in advanced air mobility</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AUVSI</font>",
@@ -59,7 +96,7 @@
       "_feedRegion": "us",
       "_feedName": "FAA",
       "_scoring": {
-        "score": 87,
+        "score": 82,
         "categories": [
           "規制・政策",
           "技術・製品",
@@ -83,125 +120,7 @@
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 10,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "FAA and NTSB investigate Amazon delivery drone crash in Michigan",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVGV5OXo3OHBlOS1PRGU3RE9KdjhEbk90U21TekhQQVhzVDRiRjVfRkw2NzB2NGNiejdqeWtnQzFja1ZWTUJBclo1T1Z1V0FBZkp0a3pESG15VGRVVW1JeE9GTE43eWJGSDBuNjByaVROSUxnMGN6LWVFaVVxT1YwbUhVMW9xb0dLSFRkYUsyczlYZ0sxWFV1MXFtaXlWLS1WMkdvUjNhbjV6WTcxZmNjNkZ0VmNrU00?oc=5\" target=\"_blank\">FAA and NTSB investigate Amazon delivery drone crash in Michigan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX One</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVGV5OXo3OHBlOS1PRGU3RE9KdjhEbk90U21TekhQQVhzVDRiRjVfRkw2NzB2NGNiejdqeWtnQzFja1ZWTUJBclo1T1Z1V0FBZkp0a3pESG15VGRVVW1JeE9GTE43eWJGSDBuNjByaVROSUxnMGN6LWVFaVVxT1YwbUhVMW9xb0dLSFRkYUsyczlYZ0sxWFV1MXFtaXlWLS1WMkdvUjNhbjV6WTcxZmNjNkZ0VmNrU00?oc=5\" target=\"_blank\">FAA and NTSB investigate Amazon delivery drone crash in Michigan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX One</font>",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVGV5OXo3OHBlOS1PRGU3RE9KdjhEbk90U21TekhQQVhzVDRiRjVfRkw2NzB2NGNiejdqeWtnQzFja1ZWTUJBclo1T1Z1V0FBZkp0a3pESG15VGRVVW1JeE9GTE43eWJGSDBuNjByaVROSUxnMGN6LWVFaVVxT1YwbUhVMW9xb0dLSFRkYUsyczlYZ0sxWFV1MXFtaXlWLS1WMkdvUjNhbjV6WTcxZmNjNkZ0VmNrU00?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVGV5OXo3OHBlOS1PRGU3RE9KdjhEbk90U21TekhQQVhzVDRiRjVfRkw2NzB2NGNiejdqeWtnQzFja1ZWTUJBclo1T1Z1V0FBZkp0a3pESG15VGRVVW1JeE9GTE43eWJGSDBuNjByaVROSUxnMGN6LWVFaVVxT1YwbUhVMW9xb0dLSFRkYUsyczlYZ0sxWFV1MXFtaXlWLS1WMkdvUjNhbjV6WTcxZmNjNkZ0VmNrU00?oc=5",
-      "publishedAt": "2026-11-26T00:38:41.000Z",
-      "source": "FOX One",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 83,
-        "categories": [
-          "規制・政策",
-          "事故・事件",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "incident": {
-            "matches": 2,
-            "catScore": 35
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 0,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "Aeroberm Urges Global Regulators to Adopt FAA's 34.5 mph Vertiport Downwash and Outwash Threshold - Avi-Go",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5\" target=\"_blank\">Aeroberm Urges Global Regulators to Adopt FAA's 34.5 mph Vertiport Downwash and Outwash Threshold</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5\" target=\"_blank\">Aeroberm Urges Global Regulators to Adopt FAA's 34.5 mph Vertiport Downwash and Outwash Threshold</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5",
-      "publishedAt": "2026-12-08T18:55:38.000Z",
-      "source": "Avi-Go",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 81,
-        "categories": [
-          "規制・政策",
-          "市場・資金",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "market": {
-            "matches": 1,
-            "catScore": 20
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 10,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "49 U.S.C. 44807: How the FAA Clears Drones Too Big for Part 107",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNTHRYbXdlNHVvSHJPcXdSNkJVbldocktUUUtMLUhRVEI2NmI2VnhzeHpQOFBJRHRqZUpIX1VEMVE2eEtTenN6cHo2VnpGT2h6MmlqbkVqNkFTaEhua0UtRzMxVXJuVFZjWGhUY0h3OVh1U3pOQktWTlM1a1VWVjY0eEw5dHlwbU5kQ3lBallSalI?oc=5\" target=\"_blank\">49 U.S.C. 44807: How the FAA Clears Drones Too Big for Part 107</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MiGFlug</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNTHRYbXdlNHVvSHJPcXdSNkJVbldocktUUUtMLUhRVEI2NmI2VnhzeHpQOFBJRHRqZUpIX1VEMVE2eEtTenN6cHo2VnpGT2h6MmlqbkVqNkFTaEhua0UtRzMxVXJuVFZjWGhUY0h3OVh1U3pOQktWTlM1a1VWVjY0eEw5dHlwbU5kQ3lBallSalI?oc=5\" target=\"_blank\">49 U.S.C. 44807: How the FAA Clears Drones Too Big for Part 107</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MiGFlug</font>",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTHRYbXdlNHVvSHJPcXdSNkJVbldocktUUUtMLUhRVEI2NmI2VnhzeHpQOFBJRHRqZUpIX1VEMVE2eEtTenN6cHo2VnpGT2h6MmlqbkVqNkFTaEhua0UtRzMxVXJuVFZjWGhUY0h3OVh1U3pOQktWTlM1a1VWVjY0eEw5dHlwbU5kQ3lBallSalI?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTHRYbXdlNHVvSHJPcXdSNkJVbldocktUUUtMLUhRVEI2NmI2VnhzeHpQOFBJRHRqZUpIX1VEMVE2eEtTenN6cHo2VnpGT2h6MmlqbkVqNkFTaEhua0UtRzMxVXJuVFZjWGhUY0h3OVh1U3pOQktWTlM1a1VWVjY0eEw5dHlwbU5kQ3lBallSalI?oc=5",
-      "publishedAt": "2026-12-09T15:49:34.000Z",
-      "source": "MiGFlug",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 81,
-        "categories": [
-          "規制・政策",
-          "技術・製品"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 2,
-            "catScore": 40
-          },
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 20,
+          "freshness": 5,
           "titleBonus": 10
         },
         "pass": true
@@ -290,6 +209,83 @@
       }
     },
     {
+      "title": "Aeroberm Urges Global Regulators to Adopt FAA's 34.5 mph Vertiport Downwash and Outwash Threshold - Avi-Go",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5\" target=\"_blank\">Aeroberm Urges Global Regulators to Adopt FAA's 34.5 mph Vertiport Downwash and Outwash Threshold</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5\" target=\"_blank\">Aeroberm Urges Global Regulators to Adopt FAA's 34.5 mph Vertiport Downwash and Outwash Threshold</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5",
+      "publishedAt": "2026-12-08T18:55:38.000Z",
+      "source": "Avi-Go",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 76,
+        "categories": [
+          "規制・政策",
+          "市場・資金",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 5,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "FAA wants your input on Tucson drone delivery plan",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFNZZHQxS0I1OFZBWFo2c0Q0OUtqWDBrOEVQWlg5enJIcjZDcUIwMk5GcXZQNl9GbGxOSWM1ZkN0VThXSi1yYVRocEVDVVJBM3g5dTRwTjZBRTlCdEw0WEFldGRTVUFLMlhmMEpFa19fek91ZUNXbVdEeFYydG9mQlhTUmpMSVFoTEZhTHpBdUVONmJkYVk4M3UyUEpsMmxzU0JUOFAwSjdCSmN0ajFLMWtSQXVucUVpbURLdXNidWNKeU0?oc=5\" target=\"_blank\">FAA wants your input on Tucson drone delivery plan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KVOA</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFNZZHQxS0I1OFZBWFo2c0Q0OUtqWDBrOEVQWlg5enJIcjZDcUIwMk5GcXZQNl9GbGxOSWM1ZkN0VThXSi1yYVRocEVDVVJBM3g5dTRwTjZBRTlCdEw0WEFldGRTVUFLMlhmMEpFa19fek91ZUNXbVdEeFYydG9mQlhTUmpMSVFoTEZhTHpBdUVONmJkYVk4M3UyUEpsMmxzU0JUOFAwSjdCSmN0ajFLMWtSQXVucUVpbURLdXNidWNKeU0?oc=5\" target=\"_blank\">FAA wants your input on Tucson drone delivery plan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KVOA</font>",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFNZZHQxS0I1OFZBWFo2c0Q0OUtqWDBrOEVQWlg5enJIcjZDcUIwMk5GcXZQNl9GbGxOSWM1ZkN0VThXSi1yYVRocEVDVVJBM3g5dTRwTjZBRTlCdEw0WEFldGRTVUFLMlhmMEpFa19fek91ZUNXbVdEeFYydG9mQlhTUmpMSVFoTEZhTHpBdUVONmJkYVk4M3UyUEpsMmxzU0JUOFAwSjdCSmN0ajFLMWtSQXVucUVpbURLdXNidWNKeU0?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFNZZHQxS0I1OFZBWFo2c0Q0OUtqWDBrOEVQWlg5enJIcjZDcUIwMk5GcXZQNl9GbGxOSWM1ZkN0VThXSi1yYVRocEVDVVJBM3g5dTRwTjZBRTlCdEw0WEFldGRTVUFLMlhmMEpFa19fek91ZUNXbVdEeFYydG9mQlhTUmpMSVFoTEZhTHpBdUVONmJkYVk4M3UyUEpsMmxzU0JUOFAwSjdCSmN0ajFLMWtSQXVucUVpbURLdXNidWNKeU0?oc=5",
+      "publishedAt": "2026-12-10T06:11:00.000Z",
+      "source": "KVOA",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 75,
+        "categories": [
+          "規制・政策",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 20,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
       "title": "マンホールにドローン搬入、重要管路にセンサー。国交省、改正下水道法の関係政令を閣議決定",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYMEZtbW13Wm1HX2RDODVyV054eHdHaTd5OXVaSkxBXzFNOXZPbWxoTUtjNlZlTjE3V1RUREkxajhQZ3ItX2otY2Jfb2hGdjFpVUhLLTFCS2Q5dkg5Q1BKdA?oc=5\" target=\"_blank\">マンホールにドローン搬入、重要管路にセンサー。国交省、改正下水道法の関係政令を閣議決定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">デジコン</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYMEZtbW13Wm1HX2RDODVyV054eHdHaTd5OXVaSkxBXzFNOXZPbWxoTUtjNlZlTjE3V1RUREkxajhQZ3ItX2otY2Jfb2hGdjFpVUhLLTFCS2Q5dkg5Q1BKdA?oc=5\" target=\"_blank\">マンホールにドローン搬入、重要管路にセンサー。国交省、改正下水道法の関係政令を閣議決定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">デジコン</font>",
@@ -298,7 +294,7 @@
       "publishedAt": "2026-12-08T14:38:16.000Z",
       "source": "デジコン",
       "_feedRegion": "jp",
-      "_feedName": "Google News (JP 政策/実証)",
+      "_feedName": "Google News (JP)",
       "_scoring": {
         "score": 75,
         "categories": [
@@ -362,42 +358,6 @@
             "multiplier": 0.8
           },
           "freshness": 2,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "Vertical Aerospace secures joint UK-EU certification basis for Valo eVTOL",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWJ6NVVSM3VlNVQwMXdHel9VTG14cDVyZEZpNk14ZGJfRzRHVDlnYjV4enRjd0RoR2hsNk9DRFMwMWgtQTYtN0M0UzhjVTBsSGhMb3Q3MHpHX0ttczJkeG9qM0tzZ1J4S1hvVU5EX0hhbE51LTFtSzhjZjNEalR5V3BISldTUWNvUGRMY2pmWXpQalpqOFJmQWRmd3pIV09ZbmFiMDRsYkR0VXFrUnpSQlUzU3NtNWZsMGVDbEx4b0FlbUF6a0E?oc=5\" target=\"_blank\">Vertical Aerospace secures joint UK-EU certification basis for Valo eVTOL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWJ6NVVSM3VlNVQwMXdHel9VTG14cDVyZEZpNk14ZGJfRzRHVDlnYjV4enRjd0RoR2hsNk9DRFMwMWgtQTYtN0M0UzhjVTBsSGhMb3Q3MHpHX0ttczJkeG9qM0tzZ1J4S1hvVU5EX0hhbE51LTFtSzhjZjNEalR5V3BISldTUWNvUGRMY2pmWXpQalpqOFJmQWRmd3pIV09ZbmFiMDRsYkR0VXFrUnpSQlUzU3NtNWZsMGVDbEx4b0FlbUF6a0E?oc=5\" target=\"_blank\">Vertical Aerospace secures joint UK-EU certification basis for Valo eVTOL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWJ6NVVSM3VlNVQwMXdHel9VTG14cDVyZEZpNk14ZGJfRzRHVDlnYjV4enRjd0RoR2hsNk9DRFMwMWgtQTYtN0M0UzhjVTBsSGhMb3Q3MHpHX0ttczJkeG9qM0tzZ1J4S1hvVU5EX0hhbE51LTFtSzhjZjNEalR5V3BISldTUWNvUGRMY2pmWXpQalpqOFJmQWRmd3pIV09ZbmFiMDRsYkR0VXFrUnpSQlUzU3NtNWZsMGVDbEx4b0FlbUF6a0E?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWJ6NVVSM3VlNVQwMXdHel9VTG14cDVyZEZpNk14ZGJfRzRHVDlnYjV4enRjd0RoR2hsNk9DRFMwMWgtQTYtN0M0UzhjVTBsSGhMb3Q3MHpHX0ttczJkeG9qM0tzZ1J4S1hvVU5EX0hhbE51LTFtSzhjZjNEalR5V3BISldTUWNvUGRMY2pmWXpQalpqOFJmQWRmd3pIV09ZbmFiMDRsYkR0VXFrUnpSQlUzU3NtNWZsMGVDbEx4b0FlbUF6a0E?oc=5",
-      "publishedAt": "2026-12-09T13:20:35.000Z",
-      "source": "Unmanned airspace",
-      "_feedRegion": "eu",
-      "_feedName": "EASA",
-      "_scoring": {
-        "score": 72,
-        "categories": [
-          "規制・政策",
-          "市場・資金"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "market": {
-            "matches": 1,
-            "catScore": 20
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 20,
           "titleBonus": 10
         },
         "pass": true
@@ -481,46 +441,6 @@
           },
           "freshness": 0,
           "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "FAA recognises Airwise Solutions for UTM services",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0xtWi1COUVDUWwxdjdxcVozUjBSSjRTcFVQcWRFQXAtc25OY0NMbUF1WDRNa2p6cVN3NzM1RGhLaTlnNDRDc0V2QWw3Y1pkS0J1aklwNXBtVTJsV01Cb1lNbWlKOXQ3NWRVX1ZOd0hfTWdSa2NDcEhRdVZXSVZma25fekxWVDRNTXpzUkZzR1JvcmplTTYta0RNRlJ6M2M?oc=5\" target=\"_blank\">FAA recognises Airwise Solutions for UTM services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0xtWi1COUVDUWwxdjdxcVozUjBSSjRTcFVQcWRFQXAtc25OY0NMbUF1WDRNa2p6cVN3NzM1RGhLaTlnNDRDc0V2QWw3Y1pkS0J1aklwNXBtVTJsV01Cb1lNbWlKOXQ3NWRVX1ZOd0hfTWdSa2NDcEhRdVZXSVZma25fekxWVDRNTXpzUkZzR1JvcmplTTYta0RNRlJ6M2M?oc=5\" target=\"_blank\">FAA recognises Airwise Solutions for UTM services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0xtWi1COUVDUWwxdjdxcVozUjBSSjRTcFVQcWRFQXAtc25OY0NMbUF1WDRNa2p6cVN3NzM1RGhLaTlnNDRDc0V2QWw3Y1pkS0J1aklwNXBtVTJsV01Cb1lNbWlKOXQ3NWRVX1ZOd0hfTWdSa2NDcEhRdVZXSVZma25fekxWVDRNTXpzUkZzR1JvcmplTTYta0RNRlJ6M2M?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0xtWi1COUVDUWwxdjdxcVozUjBSSjRTcFVQcWRFQXAtc25OY0NMbUF1WDRNa2p6cVN3NzM1RGhLaTlnNDRDc0V2QWw3Y1pkS0J1aklwNXBtVTJsV01Cb1lNbWlKOXQ3NWRVX1ZOd0hfTWdSa2NDcEhRdVZXSVZma25fekxWVDRNTXpzUkZzR1JvcmplTTYta0RNRlJ6M2M?oc=5",
-      "publishedAt": "2026-12-08T17:48:10.000Z",
-      "source": "Unmanned airspace",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 71,
-        "categories": [
-          "規制・政策",
-          "技術・製品",
-          "市場・資金"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "market": {
-            "matches": 1,
-            "catScore": 20
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 10
         },
         "pass": true
       }
@@ -678,6 +598,43 @@
       }
     },
     {
+      "title": "Prodrone、18.4億円のシリーズD調達完了。デュアルユース技術開発と国産ドローン量産を加速",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtU0l0ejQ0MjVIMUl3VGs2MnF5RF9vZkJLcGh3M0xuU0NUZ3BDRUhrOFNPY2JfOFU0cmtCTHdVdUk3S3NBWUlJNTQtMkExd3JNWHAtSWQyMEJqYnM?oc=5\" target=\"_blank\">Prodrone、18.4億円のシリーズD調達完了。デュアルユース技術開発と国産ドローン量産を加速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtU0l0ejQ0MjVIMUl3VGs2MnF5RF9vZkJLcGh3M0xuU0NUZ3BDRUhrOFNPY2JfOFU0cmtCTHdVdUk3S3NBWUlJNTQtMkExd3JNWHAtSWQyMEJqYnM?oc=5\" target=\"_blank\">Prodrone、18.4億円のシリーズD調達完了。デュアルユース技術開発と国産ドローン量産を加速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtU0l0ejQ0MjVIMUl3VGs2MnF5RF9vZkJLcGh3M0xuU0NUZ3BDRUhrOFNPY2JfOFU0cmtCTHdVdUk3S3NBWUlJNTQtMkExd3JNWHAtSWQyMEJqYnM?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtU0l0ejQ0MjVIMUl3VGs2MnF5RF9vZkJLcGh3M0xuU0NUZ3BDRUhrOFNPY2JfOFU0cmtCTHdVdUk3S3NBWUlJNTQtMkExd3JNWHAtSWQyMEJqYnM?oc=5",
+      "publishedAt": "2026-11-24T08:47:30.000Z",
+      "source": "DRONE.jp",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP ドローン専門)",
+      "_scoring": {
+        "score": 69,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 2,
+            "catScore": 30
+          },
+          "market": {
+            "matches": 2,
+            "catScore": 25
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
       "title": "ACSL、米USIと提携し「SOTEN」専用訓練・認証プログラム開発へ。ペイロードや関連機器の教育も整備",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FNndhZkVKblVNc2JxbVotcExuNjJCeWRMOXl1cHhiRThBeWtnem9LQ2h6azc1bmk0Q1B3UmhrbUNMdm1iNWk5eFdBREZfVlRSTlJHRmdkZ1pqdXM?oc=5\" target=\"_blank\">ACSL、米USIと提携し「SOTEN」専用訓練・認証プログラム開発へ。ペイロードや関連機器の教育も整備</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FNndhZkVKblVNc2JxbVotcExuNjJCeWRMOXl1cHhiRThBeWtnem9LQ2h6azc1bmk0Q1B3UmhrbUNMdm1iNWk5eFdBREZfVlRSTlJHRmdkZ1pqdXM?oc=5\" target=\"_blank\">ACSL、米USIと提携し「SOTEN」専用訓練・認証プログラム開発へ。ペイロードや関連機器の教育も整備</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
@@ -719,55 +676,20 @@
       }
     },
     {
-      "title": "UK CAA and EASA Issue Joint Certification Basis for Vertical Aerospace's Valo eVTOL Aircraft - Avi-Go",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBXV1c3MGxGdVNvWlhjVm1GcDU0dlFETzJOSHNqdEpFcnctS3hxZ1cyNXVGUExUcnFHVWlNNkJqeTlVd3NvcWw2NGZwUzdmbkVDdU5KNEVGRGhBNm5BVk5UV2tmMGtKOHVxVzVkRmZ0cnNBeVk?oc=5\" target=\"_blank\">UK CAA and EASA Issue Joint Certification Basis for Vertical Aerospace's Valo eVTOL Aircraft</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBXV1c3MGxGdVNvWlhjVm1GcDU0dlFETzJOSHNqdEpFcnctS3hxZ1cyNXVGUExUcnFHVWlNNkJqeTlVd3NvcWw2NGZwUzdmbkVDdU5KNEVGRGhBNm5BVk5UV2tmMGtKOHVxVzVkRmZ0cnNBeVk?oc=5\" target=\"_blank\">UK CAA and EASA Issue Joint Certification Basis for Vertical Aerospace's Valo eVTOL Aircraft</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXV1c3MGxGdVNvWlhjVm1GcDU0dlFETzJOSHNqdEpFcnctS3hxZ1cyNXVGUExUcnFHVWlNNkJqeTlVd3NvcWw2NGZwUzdmbkVDdU5KNEVGRGhBNm5BVk5UV2tmMGtKOHVxVzVkRmZ0cnNBeVk?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXV1c3MGxGdVNvWlhjVm1GcDU0dlFETzJOSHNqdEpFcnctS3hxZ1cyNXVGUExUcnFHVWlNNkJqeTlVd3NvcWw2NGZwUzdmbkVDdU5KNEVGRGhBNm5BVk5UV2tmMGtKOHVxVzVkRmZ0cnNBeVk?oc=5",
-      "publishedAt": "2026-12-08T18:55:40.000Z",
-      "source": "Avi-Go",
-      "_feedRegion": "eu",
-      "_feedName": "EASA",
+      "title": "FAA recognises Airwise Solutions for UTM services",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0xtWi1COUVDUWwxdjdxcVozUjBSSjRTcFVQcWRFQXAtc25OY0NMbUF1WDRNa2p6cVN3NzM1RGhLaTlnNDRDc0V2QWw3Y1pkS0J1aklwNXBtVTJsV01Cb1lNbWlKOXQ3NWRVX1ZOd0hfTWdSa2NDcEhRdVZXSVZma25fekxWVDRNTXpzUkZzR1JvcmplTTYta0RNRlJ6M2M?oc=5\" target=\"_blank\">FAA recognises Airwise Solutions for UTM services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0xtWi1COUVDUWwxdjdxcVozUjBSSjRTcFVQcWRFQXAtc25OY0NMbUF1WDRNa2p6cVN3NzM1RGhLaTlnNDRDc0V2QWw3Y1pkS0J1aklwNXBtVTJsV01Cb1lNbWlKOXQ3NWRVX1ZOd0hfTWdSa2NDcEhRdVZXSVZma25fekxWVDRNTXpzUkZzR1JvcmplTTYta0RNRlJ6M2M?oc=5\" target=\"_blank\">FAA recognises Airwise Solutions for UTM services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0xtWi1COUVDUWwxdjdxcVozUjBSSjRTcFVQcWRFQXAtc25OY0NMbUF1WDRNa2p6cVN3NzM1RGhLaTlnNDRDc0V2QWw3Y1pkS0J1aklwNXBtVTJsV01Cb1lNbWlKOXQ3NWRVX1ZOd0hfTWdSa2NDcEhRdVZXSVZma25fekxWVDRNTXpzUkZzR1JvcmplTTYta0RNRlJ6M2M?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0xtWi1COUVDUWwxdjdxcVozUjBSSjRTcFVQcWRFQXAtc25OY0NMbUF1WDRNa2p6cVN3NzM1RGhLaTlnNDRDc0V2QWw3Y1pkS0J1aklwNXBtVTJsV01Cb1lNbWlKOXQ3NWRVX1ZOd0hfTWdSa2NDcEhRdVZXSVZma25fekxWVDRNTXpzUkZzR1JvcmplTTYta0RNRlJ6M2M?oc=5",
+      "publishedAt": "2026-12-08T17:48:10.000Z",
+      "source": "Unmanned airspace",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
       "_scoring": {
-        "score": 68,
+        "score": 66,
         "categories": [
           "規制・政策",
-          "市場・資金"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 2,
-            "catScore": 40
-          },
-          "market": {
-            "matches": 1,
-            "catScore": 20
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 10,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "UK and European regulators agree Valo eVTOL certification basis",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNclA4UGxmR3dKZlgtR3E4ZXVqUDJHYTQ1SnNVaHdQLVBQVlNsNFhXcGc4NURIYTRpbVRKWHUwQW5VNFdfYWhURUZoT0htMzhwYVN2ZVRsb1FBWGpnTzlublZkTmFtY083dWxnVzBFd1JxQVJpdVdVWXJjOTFrMG9qSEFfZzQ5V0I3ejU3WXlmZ3lxRzB3b01SYWJfUk9CMzB2T1JDcXZNNXdwVEk3NVpVZzlfaVpuXy1QbUhXMFo4YWtuQXA3QlJF?oc=5\" target=\"_blank\">UK and European regulators agree Valo eVTOL certification basis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aerospace Testing International</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNclA4UGxmR3dKZlgtR3E4ZXVqUDJHYTQ1SnNVaHdQLVBQVlNsNFhXcGc4NURIYTRpbVRKWHUwQW5VNFdfYWhURUZoT0htMzhwYVN2ZVRsb1FBWGpnTzlublZkTmFtY083dWxnVzBFd1JxQVJpdVdVWXJjOTFrMG9qSEFfZzQ5V0I3ejU3WXlmZ3lxRzB3b01SYWJfUk9CMzB2T1JDcXZNNXdwVEk3NVpVZzlfaVpuXy1QbUhXMFo4YWtuQXA3QlJF?oc=5\" target=\"_blank\">UK and European regulators agree Valo eVTOL certification basis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aerospace Testing International</font>",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclA4UGxmR3dKZlgtR3E4ZXVqUDJHYTQ1SnNVaHdQLVBQVlNsNFhXcGc4NURIYTRpbVRKWHUwQW5VNFdfYWhURUZoT0htMzhwYVN2ZVRsb1FBWGpnTzlublZkTmFtY083dWxnVzBFd1JxQVJpdVdVWXJjOTFrMG9qSEFfZzQ5V0I3ejU3WXlmZ3lxRzB3b01SYWJfUk9CMzB2T1JDcXZNNXdwVEk3NVpVZzlfaVpuXy1QbUhXMFo4YWtuQXA3QlJF?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclA4UGxmR3dKZlgtR3E4ZXVqUDJHYTQ1SnNVaHdQLVBQVlNsNFhXcGc4NURIYTRpbVRKWHUwQW5VNFdfYWhURUZoT0htMzhwYVN2ZVRsb1FBWGpnTzlublZkTmFtY083dWxnVzBFd1JxQVJpdVdVWXJjOTFrMG9qSEFfZzQ5V0I3ejU3WXlmZ3lxRzB3b01SYWJfUk9CMzB2T1JDcXZNNXdwVEk3NVpVZzlfaVpuXy1QbUhXMFo4YWtuQXA3QlJF?oc=5",
-      "publishedAt": "2026-12-09T09:37:39.000Z",
-      "source": "Aerospace Testing International",
-      "_feedRegion": "eu",
-      "_feedName": "EASA",
-      "_scoring": {
-        "score": 67,
-        "categories": [
-          "規制・政策",
+          "技術・製品",
           "市場・資金"
         ],
         "breakdown": {
@@ -776,6 +698,10 @@
             "matches": 1,
             "catScore": 32
           },
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
           "market": {
             "matches": 1,
             "catScore": 20
@@ -784,7 +710,42 @@
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 15,
+          "freshness": 5
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "Amazon drone crash under FAA investigation",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxObWJrMnBnQThmZE9pZ2twQ0ZON1RqVmxZUjllSENKXzJuTjU2NHAxOXZsZF82b1FkdWsyX3BEWktSSVdwa3JxOWctTEdkMTVWMXhncmtndzZfTlJKRV96S05WMHJCMzRKZHJVY1hCTFBiaGdLX2g0M0RzQndMTDlOOHRqcTJHam8tZzFIVEJOeFdfRjg?oc=5\" target=\"_blank\">Amazon drone crash under FAA investigation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Retail Customer Experience</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxObWJrMnBnQThmZE9pZ2twQ0ZON1RqVmxZUjllSENKXzJuTjU2NHAxOXZsZF82b1FkdWsyX3BEWktSSVdwa3JxOWctTEdkMTVWMXhncmtndzZfTlJKRV96S05WMHJCMzRKZHJVY1hCTFBiaGdLX2g0M0RzQndMTDlOOHRqcTJHam8tZzFIVEJOeFdfRjg?oc=5\" target=\"_blank\">Amazon drone crash under FAA investigation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Retail Customer Experience</font>",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObWJrMnBnQThmZE9pZ2twQ0ZON1RqVmxZUjllSENKXzJuTjU2NHAxOXZsZF82b1FkdWsyX3BEWktSSVdwa3JxOWctTEdkMTVWMXhncmtndzZfTlJKRV96S05WMHJCMzRKZHJVY1hCTFBiaGdLX2g0M0RzQndMTDlOOHRqcTJHam8tZzFIVEJOeFdfRjg?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObWJrMnBnQThmZE9pZ2twQ0ZON1RqVmxZUjllSENKXzJuTjU2NHAxOXZsZF82b1FkdWsyX3BEWktSSVdwa3JxOWctTEdkMTVWMXhncmtndzZfTlJKRV96S05WMHJCMzRKZHJVY1hCTFBiaGdLX2g0M0RzQndMTDlOOHRqcTJHam8tZzFIVEJOeFdfRjg?oc=5",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "source": "Retail Customer Experience",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 64,
+        "categories": [
+          "規制・政策",
+          "事故・事件"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "incident": {
+            "matches": 2,
+            "catScore": 35
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
           "titleBonus": 10
         },
         "pass": true
@@ -864,33 +825,37 @@
       }
     },
     {
-      "title": "リベラウェアら3社、ドローンでイオンモール熊本の爆発事故現場を調査 原因究明を支援",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE51bGx6Yk5sNVNQa0tTVlAxYVR5TXZRS0UwcGlGS284Yk04YXBMMFQ0Um1WZzJGZmFLWDltcnI5VlBiTHhvZ2x3b05YcldmeFZ0aDg1RThaejNjZTg3X2JGTnRCRXc4djNpQlE?oc=5\" target=\"_blank\">リベラウェアら3社、ドローンでイオンモール熊本の爆発事故現場を調査 原因究明を支援</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ドローンジャーナル</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE51bGx6Yk5sNVNQa0tTVlAxYVR5TXZRS0UwcGlGS284Yk04YXBMMFQ0Um1WZzJGZmFLWDltcnI5VlBiTHhvZ2x3b05YcldmeFZ0aDg1RThaejNjZTg3X2JGTnRCRXc4djNpQlE?oc=5\" target=\"_blank\">リベラウェアら3社、ドローンでイオンモール熊本の爆発事故現場を調査 原因究明を支援</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ドローンジャーナル</font>",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51bGx6Yk5sNVNQa0tTVlAxYVR5TXZRS0UwcGlGS284Yk04YXBMMFQ0Um1WZzJGZmFLWDltcnI5VlBiTHhvZ2x3b05YcldmeFZ0aDg1RThaejNjZTg3X2JGTnRCRXc4djNpQlE?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51bGx6Yk5sNVNQa0tTVlAxYVR5TXZRS0UwcGlGS284Yk04YXBMMFQ0Um1WZzJGZmFLWDltcnI5VlBiTHhvZ2x3b05YcldmeFZ0aDg1RThaejNjZTg3X2JGTnRCRXc4djNpQlE?oc=5",
-      "publishedAt": "2026-12-09T02:43:08.000Z",
-      "source": "ドローンジャーナル",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP)",
+      "title": "UK CAA and EASA Issue Joint Certification Basis for Vertical Aerospace's Valo eVTOL Aircraft - Avi-Go",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBXV1c3MGxGdVNvWlhjVm1GcDU0dlFETzJOSHNqdEpFcnctS3hxZ1cyNXVGUExUcnFHVWlNNkJqeTlVd3NvcWw2NGZwUzdmbkVDdU5KNEVGRGhBNm5BVk5UV2tmMGtKOHVxVzVkRmZ0cnNBeVk?oc=5\" target=\"_blank\">UK CAA and EASA Issue Joint Certification Basis for Vertical Aerospace's Valo eVTOL Aircraft</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBXV1c3MGxGdVNvWlhjVm1GcDU0dlFETzJOSHNqdEpFcnctS3hxZ1cyNXVGUExUcnFHVWlNNkJqeTlVd3NvcWw2NGZwUzdmbkVDdU5KNEVGRGhBNm5BVk5UV2tmMGtKOHVxVzVkRmZ0cnNBeVk?oc=5\" target=\"_blank\">UK CAA and EASA Issue Joint Certification Basis for Vertical Aerospace's Valo eVTOL Aircraft</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXV1c3MGxGdVNvWlhjVm1GcDU0dlFETzJOSHNqdEpFcnctS3hxZ1cyNXVGUExUcnFHVWlNNkJqeTlVd3NvcWw2NGZwUzdmbkVDdU5KNEVGRGhBNm5BVk5UV2tmMGtKOHVxVzVkRmZ0cnNBeVk?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXV1c3MGxGdVNvWlhjVm1GcDU0dlFETzJOSHNqdEpFcnctS3hxZ1cyNXVGUExUcnFHVWlNNkJqeTlVd3NvcWw2NGZwUzdmbkVDdU5KNEVGRGhBNm5BVk5UV2tmMGtKOHVxVzVkRmZ0cnNBeVk?oc=5",
+      "publishedAt": "2026-12-08T18:55:40.000Z",
+      "source": "Avi-Go",
+      "_feedRegion": "eu",
+      "_feedName": "EASA",
       "_scoring": {
         "score": 63,
         "categories": [
-          "事故・事件"
+          "規制・政策",
+          "市場・資金"
         ],
         "breakdown": {
           "required": true,
-          "incident": {
+          "regulation": {
             "matches": 2,
-            "catScore": 35
+            "catScore": 40
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
           },
           "sourceTrust": {
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 10,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
+          "freshness": 5,
+          "titleBonus": 10
         },
         "pass": true
       }
@@ -970,56 +935,56 @@
       }
     },
     {
-      "title": "ウクライナ実戦装備の特性を組み込んだ「ミッションリハーサル機能」、スペースデータとDEFENSETECHが共同開発へ",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5GbHhETkpzRk1LRUhiZ0VpU1VKU1NNa2pBT1dGc3FIeFY0cHJPTFd5NzdzTmdQbDZoUGlQRXgyeDgzWEZ0ckdwaHVuRXo3b2ZJYXhHWkhrUGFoTVBmRk1xYUhNeXlJMDJudWc?oc=5\" target=\"_blank\">ウクライナ実戦装備の特性を組み込んだ「ミッションリハーサル機能」、スペースデータとDEFENSETECHが共同開発へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ドローンジャーナル</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5GbHhETkpzRk1LRUhiZ0VpU1VKU1NNa2pBT1dGc3FIeFY0cHJPTFd5NzdzTmdQbDZoUGlQRXgyeDgzWEZ0ckdwaHVuRXo3b2ZJYXhHWkhrUGFoTVBmRk1xYUhNeXlJMDJudWc?oc=5\" target=\"_blank\">ウクライナ実戦装備の特性を組み込んだ「ミッションリハーサル機能」、スペースデータとDEFENSETECHが共同開発へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ドローンジャーナル</font>",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GbHhETkpzRk1LRUhiZ0VpU1VKU1NNa2pBT1dGc3FIeFY0cHJPTFd5NzdzTmdQbDZoUGlQRXgyeDgzWEZ0ckdwaHVuRXo3b2ZJYXhHWkhrUGFoTVBmRk1xYUhNeXlJMDJudWc?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GbHhETkpzRk1LRUhiZ0VpU1VKU1NNa2pBT1dGc3FIeFY0cHJPTFd5NzdzTmdQbDZoUGlQRXgyeDgzWEZ0ckdwaHVuRXo3b2ZJYXhHWkhrUGFoTVBmRk1xYUhNeXlJMDJudWc?oc=5",
-      "publishedAt": "2026-12-09T02:42:33.000Z",
-      "source": "ドローンジャーナル",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP 経済メディア)",
+      "title": "Vertical Aerospace secures joint UK-EU certification basis for Valo eVTOL",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWJ6NVVSM3VlNVQwMXdHel9VTG14cDVyZEZpNk14ZGJfRzRHVDlnYjV4enRjd0RoR2hsNk9DRFMwMWgtQTYtN0M0UzhjVTBsSGhMb3Q3MHpHX0ttczJkeG9qM0tzZ1J4S1hvVU5EX0hhbE51LTFtSzhjZjNEalR5V3BISldTUWNvUGRMY2pmWXpQalpqOFJmQWRmd3pIV09ZbmFiMDRsYkR0VXFrUnpSQlUzU3NtNWZsMGVDbEx4b0FlbUF6a0E?oc=5\" target=\"_blank\">Vertical Aerospace secures joint UK-EU certification basis for Valo eVTOL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWJ6NVVSM3VlNVQwMXdHel9VTG14cDVyZEZpNk14ZGJfRzRHVDlnYjV4enRjd0RoR2hsNk9DRFMwMWgtQTYtN0M0UzhjVTBsSGhMb3Q3MHpHX0ttczJkeG9qM0tzZ1J4S1hvVU5EX0hhbE51LTFtSzhjZjNEalR5V3BISldTUWNvUGRMY2pmWXpQalpqOFJmQWRmd3pIV09ZbmFiMDRsYkR0VXFrUnpSQlUzU3NtNWZsMGVDbEx4b0FlbUF6a0E?oc=5\" target=\"_blank\">Vertical Aerospace secures joint UK-EU certification basis for Valo eVTOL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWJ6NVVSM3VlNVQwMXdHel9VTG14cDVyZEZpNk14ZGJfRzRHVDlnYjV4enRjd0RoR2hsNk9DRFMwMWgtQTYtN0M0UzhjVTBsSGhMb3Q3MHpHX0ttczJkeG9qM0tzZ1J4S1hvVU5EX0hhbE51LTFtSzhjZjNEalR5V3BISldTUWNvUGRMY2pmWXpQalpqOFJmQWRmd3pIV09ZbmFiMDRsYkR0VXFrUnpSQlUzU3NtNWZsMGVDbEx4b0FlbUF6a0E?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWJ6NVVSM3VlNVQwMXdHel9VTG14cDVyZEZpNk14ZGJfRzRHVDlnYjV4enRjd0RoR2hsNk9DRFMwMWgtQTYtN0M0UzhjVTBsSGhMb3Q3MHpHX0ttczJkeG9qM0tzZ1J4S1hvVU5EX0hhbE51LTFtSzhjZjNEalR5V3BISldTUWNvUGRMY2pmWXpQalpqOFJmQWRmd3pIV09ZbmFiMDRsYkR0VXFrUnpSQlUzU3NtNWZsMGVDbEx4b0FlbUF6a0E?oc=5",
+      "publishedAt": "2026-12-09T13:20:35.000Z",
+      "source": "Unmanned airspace",
+      "_feedRegion": "eu",
+      "_feedName": "EASA",
       "_scoring": {
-        "score": 63,
+        "score": 62,
         "categories": [
-          "技術・製品",
-          "政策・インフラ"
+          "規制・政策",
+          "市場・資金"
         ],
         "breakdown": {
           "required": true,
-          "technology": {
+          "regulation": {
             "matches": 1,
-            "catScore": 24
+            "catScore": 32
           },
-          "policy": {
+          "market": {
             "matches": 1,
-            "catScore": 24
+            "catScore": 20
           },
           "sourceTrust": {
             "domain": "news.google.com",
             "multiplier": 0.8
           },
           "freshness": 10,
-          "jpRegionBonus": 15
+          "titleBonus": 10
         },
         "pass": true
       }
     },
     {
-      "title": "FAA sets Xmas Eve deadline for comments on Tucson drone delivery plan",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVdUZnFZVDdjRm0wN0QzOWdGNHh1NjdHdGlsWkhNc2U1cjlLeGMxVEZWMmM2TWhLOUg4RjFTbUVPQ1FxQXdHWWJtcEJxM0xETnRzTUxGQ2FpYkk4SkE4VWhLdGNybkpMVmdrTnh1U3hrY2JaLW1Sd21Ia0FPdnlRU0tLUXBIbmRPYlFGdEYzMElITWYtTFFJSTRmcmFDUkR2Y1N2bFpCcFk1S3dvQ3lxdkROMnlZS1FRUEM3cFhzd3FFZWhSLW13?oc=5\" target=\"_blank\">FAA sets Xmas Eve deadline for comments on Tucson drone delivery plan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tucson Sentinel</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVdUZnFZVDdjRm0wN0QzOWdGNHh1NjdHdGlsWkhNc2U1cjlLeGMxVEZWMmM2TWhLOUg4RjFTbUVPQ1FxQXdHWWJtcEJxM0xETnRzTUxGQ2FpYkk4SkE4VWhLdGNybkpMVmdrTnh1U3hrY2JaLW1Sd21Ia0FPdnlRU0tLUXBIbmRPYlFGdEYzMElITWYtTFFJSTRmcmFDUkR2Y1N2bFpCcFk1S3dvQ3lxdkROMnlZS1FRUEM3cFhzd3FFZWhSLW13?oc=5\" target=\"_blank\">FAA sets Xmas Eve deadline for comments on Tucson drone delivery plan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tucson Sentinel</font>",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVdUZnFZVDdjRm0wN0QzOWdGNHh1NjdHdGlsWkhNc2U1cjlLeGMxVEZWMmM2TWhLOUg4RjFTbUVPQ1FxQXdHWWJtcEJxM0xETnRzTUxGQ2FpYkk4SkE4VWhLdGNybkpMVmdrTnh1U3hrY2JaLW1Sd21Ia0FPdnlRU0tLUXBIbmRPYlFGdEYzMElITWYtTFFJSTRmcmFDUkR2Y1N2bFpCcFk1S3dvQ3lxdkROMnlZS1FRUEM3cFhzd3FFZWhSLW13?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVdUZnFZVDdjRm0wN0QzOWdGNHh1NjdHdGlsWkhNc2U1cjlLeGMxVEZWMmM2TWhLOUg4RjFTbUVPQ1FxQXdHWWJtcEJxM0xETnRzTUxGQ2FpYkk4SkE4VWhLdGNybkpMVmdrTnh1U3hrY2JaLW1Sd21Ia0FPdnlRU0tLUXBIbmRPYlFGdEYzMElITWYtTFFJSTRmcmFDUkR2Y1N2bFpCcFk1S3dvQ3lxdkROMnlZS1FRUEM3cFhzd3FFZWhSLW13?oc=5",
-      "publishedAt": "2026-12-07T23:32:00.000Z",
-      "source": "Tucson Sentinel",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
+      "title": "UK and European regulators agree Valo eVTOL certification basis",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNclA4UGxmR3dKZlgtR3E4ZXVqUDJHYTQ1SnNVaHdQLVBQVlNsNFhXcGc4NURIYTRpbVRKWHUwQW5VNFdfYWhURUZoT0htMzhwYVN2ZVRsb1FBWGpnTzlublZkTmFtY083dWxnVzBFd1JxQVJpdVdVWXJjOTFrMG9qSEFfZzQ5V0I3ejU3WXlmZ3lxRzB3b01SYWJfUk9CMzB2T1JDcXZNNXdwVEk3NVpVZzlfaVpuXy1QbUhXMFo4YWtuQXA3QlJF?oc=5\" target=\"_blank\">UK and European regulators agree Valo eVTOL certification basis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aerospace Testing International</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNclA4UGxmR3dKZlgtR3E4ZXVqUDJHYTQ1SnNVaHdQLVBQVlNsNFhXcGc4NURIYTRpbVRKWHUwQW5VNFdfYWhURUZoT0htMzhwYVN2ZVRsb1FBWGpnTzlublZkTmFtY083dWxnVzBFd1JxQVJpdVdVWXJjOTFrMG9qSEFfZzQ5V0I3ejU3WXlmZ3lxRzB3b01SYWJfUk9CMzB2T1JDcXZNNXdwVEk3NVpVZzlfaVpuXy1QbUhXMFo4YWtuQXA3QlJF?oc=5\" target=\"_blank\">UK and European regulators agree Valo eVTOL certification basis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aerospace Testing International</font>",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclA4UGxmR3dKZlgtR3E4ZXVqUDJHYTQ1SnNVaHdQLVBQVlNsNFhXcGc4NURIYTRpbVRKWHUwQW5VNFdfYWhURUZoT0htMzhwYVN2ZVRsb1FBWGpnTzlublZkTmFtY083dWxnVzBFd1JxQVJpdVdVWXJjOTFrMG9qSEFfZzQ5V0I3ejU3WXlmZ3lxRzB3b01SYWJfUk9CMzB2T1JDcXZNNXdwVEk3NVpVZzlfaVpuXy1QbUhXMFo4YWtuQXA3QlJF?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclA4UGxmR3dKZlgtR3E4ZXVqUDJHYTQ1SnNVaHdQLVBQVlNsNFhXcGc4NURIYTRpbVRKWHUwQW5VNFdfYWhURUZoT0htMzhwYVN2ZVRsb1FBWGpnTzlublZkTmFtY083dWxnVzBFd1JxQVJpdVdVWXJjOTFrMG9qSEFfZzQ5V0I3ejU3WXlmZ3lxRzB3b01SYWJfUk9CMzB2T1JDcXZNNXdwVEk3NVpVZzlfaVpuXy1QbUhXMFo4YWtuQXA3QlJF?oc=5",
+      "publishedAt": "2026-12-09T09:37:39.000Z",
+      "source": "Aerospace Testing International",
+      "_feedRegion": "eu",
+      "_feedName": "EASA",
       "_scoring": {
-        "score": 60,
+        "score": 62,
         "categories": [
           "規制・政策",
-          "政策・インフラ"
+          "市場・資金"
         ],
         "breakdown": {
           "required": true,
@@ -1027,102 +992,30 @@
             "matches": 1,
             "catScore": 32
           },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 5,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "FAA Finds Zipline Phoenix Drone Delivery Noise Not Significant",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFBURmZkNkNnQlBkbDQ1OVJqVm9QUTRRZjRmSGFvSUNoZzhlaUV0eHczV3VLUGNZQVM0UW9NTmxmR2ZPNHZXUjNmc1JwNHg0dENFMkI0NzQ0MUR6SkNMb1FkTVNscHd6Rld3ZjVqWFdzMXlJWnNPUE5DUWJ3MVVBbFkybkpBLXlONFhLVm9xYXVDdFU5Tlp6Zg?oc=5\" target=\"_blank\">FAA Finds Zipline Phoenix Drone Delivery Noise Not Significant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wisevoter</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFBURmZkNkNnQlBkbDQ1OVJqVm9QUTRRZjRmSGFvSUNoZzhlaUV0eHczV3VLUGNZQVM0UW9NTmxmR2ZPNHZXUjNmc1JwNHg0dENFMkI0NzQ0MUR6SkNMb1FkTVNscHd6Rld3ZjVqWFdzMXlJWnNPUE5DUWJ3MVVBbFkybkpBLXlONFhLVm9xYXVDdFU5Tlp6Zg?oc=5\" target=\"_blank\">FAA Finds Zipline Phoenix Drone Delivery Noise Not Significant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wisevoter</font>",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFBURmZkNkNnQlBkbDQ1OVJqVm9QUTRRZjRmSGFvSUNoZzhlaUV0eHczV3VLUGNZQVM0UW9NTmxmR2ZPNHZXUjNmc1JwNHg0dENFMkI0NzQ0MUR6SkNMb1FkTVNscHd6Rld3ZjVqWFdzMXlJWnNPUE5DUWJ3MVVBbFkybkpBLXlONFhLVm9xYXVDdFU5Tlp6Zg?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFBURmZkNkNnQlBkbDQ1OVJqVm9QUTRRZjRmSGFvSUNoZzhlaUV0eHczV3VLUGNZQVM0UW9NTmxmR2ZPNHZXUjNmc1JwNHg0dENFMkI0NzQ0MUR6SkNMb1FkTVNscHd6Rld3ZjVqWFdzMXlJWnNPUE5DUWJ3MVVBbFkybkpBLXlONFhLVm9xYXVDdFU5Tlp6Zg?oc=5",
-      "publishedAt": "2026-12-07T21:27:00.000Z",
-      "source": "Wisevoter",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 60,
-        "categories": [
-          "規制・政策",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 5,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "Landings and Rensselaer Polytechnic Institute to Develop Vertiport at Troy, New York Technology Park - Avi-Go",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBqZHFWWGRpT0liLVUtUnhIUHZYbVp0M3pwNnBWaVk0ckd6alZ2dDhsVXdHNm9BSlM0b3hhM1RWUC1TdFFXYTZmWENycGs1RklmbXZwWk5DSmRmTGNkWEdTdDBSdGVzcVRvN1ZhTXVyeGpidFU?oc=5\" target=\"_blank\">Landings and Rensselaer Polytechnic Institute to Develop Vertiport at Troy, New York Technology Park</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBqZHFWWGRpT0liLVUtUnhIUHZYbVp0M3pwNnBWaVk0ckd6alZ2dDhsVXdHNm9BSlM0b3hhM1RWUC1TdFFXYTZmWENycGs1RklmbXZwWk5DSmRmTGNkWEdTdDBSdGVzcVRvN1ZhTXVyeGpidFU?oc=5\" target=\"_blank\">Landings and Rensselaer Polytechnic Institute to Develop Vertiport at Troy, New York Technology Park</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqZHFWWGRpT0liLVUtUnhIUHZYbVp0M3pwNnBWaVk0ckd6alZ2dDhsVXdHNm9BSlM0b3hhM1RWUC1TdFFXYTZmWENycGs1RklmbXZwWk5DSmRmTGNkWEdTdDBSdGVzcVRvN1ZhTXVyeGpidFU?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqZHFWWGRpT0liLVUtUnhIUHZYbVp0M3pwNnBWaVk0ckd6alZ2dDhsVXdHNm9BSlM0b3hhM1RWUC1TdFFXYTZmWENycGs1RklmbXZwWk5DSmRmTGNkWEdTdDBSdGVzcVRvN1ZhTXVyeGpidFU?oc=5",
-      "publishedAt": "2026-12-09T06:39:59.000Z",
-      "source": "Avi-Go",
-      "_feedRegion": "global",
-      "_feedName": "Google News (Global)",
-      "_scoring": {
-        "score": 60,
-        "categories": [
-          "市場・資金",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
           "market": {
             "matches": 1,
             "catScore": 20
           },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
           "sourceTrust": {
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 15,
+          "freshness": 10,
           "titleBonus": 10
         },
         "pass": true
       }
     },
     {
-      "title": "UAS staff union joins multi-campus protest demanding fair contract",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTEh1bmNaOXViMVpzNHJNbG1YaGxJMjY0VHduQ3dIejJmYldUTmUwOFhFZWdXWHJaME1SZ2Ytd0N5eEZGTGhkSGFRaDdMOElucTN0TUd5UEVQYzFXaG80Yi1fZzdaQkt0NndOT09KbHhuRElXU3RnOEFUcHFCakltMGFHeUxlLUF5MWllbkhtMlVnNGxZMWc3RUxDX3hleWZ2N0p0eXd1b1hqNzg?oc=5\" target=\"_blank\">UAS staff union joins multi-campus protest demanding fair contract</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Juneau Independent</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTEh1bmNaOXViMVpzNHJNbG1YaGxJMjY0VHduQ3dIejJmYldUTmUwOFhFZWdXWHJaME1SZ2Ytd0N5eEZGTGhkSGFRaDdMOElucTN0TUd5UEVQYzFXaG80Yi1fZzdaQkt0NndOT09KbHhuRElXU3RnOEFUcHFCakltMGFHeUxlLUF5MWllbkhtMlVnNGxZMWc3RUxDX3hleWZ2N0p0eXd1b1hqNzg?oc=5\" target=\"_blank\">UAS staff union joins multi-campus protest demanding fair contract</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Juneau Independent</font>",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTEh1bmNaOXViMVpzNHJNbG1YaGxJMjY0VHduQ3dIejJmYldUTmUwOFhFZWdXWHJaME1SZ2Ytd0N5eEZGTGhkSGFRaDdMOElucTN0TUd5UEVQYzFXaG80Yi1fZzdaQkt0NndOT09KbHhuRElXU3RnOEFUcHFCakltMGFHeUxlLUF5MWllbkhtMlVnNGxZMWc3RUxDX3hleWZ2N0p0eXd1b1hqNzg?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTEh1bmNaOXViMVpzNHJNbG1YaGxJMjY0VHduQ3dIejJmYldUTmUwOFhFZWdXWHJaME1SZ2Ytd0N5eEZGTGhkSGFRaDdMOElucTN0TUd5UEVQYzFXaG80Yi1fZzdaQkt0NndOT09KbHhuRElXU3RnOEFUcHFCakltMGFHeUxlLUF5MWllbkhtMlVnNGxZMWc3RUxDX3hleWZ2N0p0eXd1b1hqNzg?oc=5",
-      "publishedAt": "2026-12-09T09:00:29.000Z",
-      "source": "Juneau Independent",
-      "_feedRegion": "global",
-      "_feedName": "Google News (Global)",
+      "title": "防衛装備庁が日本初採用した国産・AI自律型迎撃ドローン「Terra B1」の生産・納品を完了 ～契約からわずか約3カ月で国内量産体制を確立。機体を量産し、制御・通信機器を含む装備一式の生産・納品を実現～ | Terra Drone株式会社",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4QjN4em8xejU1bnRwdHlERENLTHFweW1MbUJzODNxa0dBUndmY0VrTzNMd1RMRy0wZXlaWTllcEdzdmc?oc=5\" target=\"_blank\">防衛装備庁が日本初採用した国産・AI自律型迎撃ドローン「Terra B1」の生産・納品を完了 ～契約からわずか約3カ月で国内量産体制を確立。機体を量産し、制御・通信機器を含む装備一式の生産・納品を実現～ | Terra Drone株式会社</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Terra Drone株式会社</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4QjN4em8xejU1bnRwdHlERENLTHFweW1MbUJzODNxa0dBUndmY0VrTzNMd1RMRy0wZXlaWTllcEdzdmc?oc=5\" target=\"_blank\">防衛装備庁が日本初採用した国産・AI自律型迎撃ドローン「Terra B1」の生産・納品を完了 ～契約からわずか約3カ月で国内量産体制を確立。機体を量産し、制御・通信機器を含む装備一式の生産・納品を実現～ | Terra Drone株式会社</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Terra Drone株式会社</font>",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4QjN4em8xejU1bnRwdHlERENLTHFweW1MbUJzODNxa0dBUndmY0VrTzNMd1RMRy0wZXlaWTllcEdzdmc?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB4QjN4em8xejU1bnRwdHlERENLTHFweW1MbUJzODNxa0dBUndmY0VrTzNMd1RMRy0wZXlaWTllcEdzdmc?oc=5",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "source": "Terra Drone株式会社",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
       "_scoring": {
         "score": 60,
         "categories": [
@@ -1143,17 +1036,124 @@
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 15,
-          "titleBonus": 10
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "ドローン企業に自衛隊演習場を開放へ 契約前の試験可能、開発を支援",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5UbnYza2JCc01tYmowcGtwei00OVNpRUxwZ1pYeU1GbS15Z0d1dWRZVXZ3TGhwcU9GeF9jdVZVWE9MTm5LOEI2ZFpSSmlvYndNNWhMdWMyME9rMGRQTnRJbEVsR0dvSjExTHBITw?oc=5\" target=\"_blank\">ドローン企業に自衛隊演習場を開放へ 契約前の試験可能、開発を支援</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5UbnYza2JCc01tYmowcGtwei00OVNpRUxwZ1pYeU1GbS15Z0d1dWRZVXZ3TGhwcU9GeF9jdVZVWE9MTm5LOEI2ZFpSSmlvYndNNWhMdWMyME9rMGRQTnRJbEVsR0dvSjExTHBITw?oc=5\" target=\"_blank\">ドローン企業に自衛隊演習場を開放へ 契約前の試験可能、開発を支援</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UbnYza2JCc01tYmowcGtwei00OVNpRUxwZ1pYeU1GbS15Z0d1dWRZVXZ3TGhwcU9GeF9jdVZVWE9MTm5LOEI2ZFpSSmlvYndNNWhMdWMyME9rMGRQTnRJbEVsR0dvSjExTHBITw?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UbnYza2JCc01tYmowcGtwei00OVNpRUxwZ1pYeU1GbS15Z0d1dWRZVXZ3TGhwcU9GeF9jdVZVWE9MTm5LOEI2ZFpSSmlvYndNNWhMdWMyME9rMGRQTnRJbEVsR0dvSjExTHBITw?oc=5",
+      "publishedAt": "2026-12-06T05:59:14.000Z",
+      "source": "日本経済新聞",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 60,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "売上高の230倍は割高か、空飛ぶクルマ開発アーチャーとボーイングの提携",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZHV0OU9GQ2pyMDZORUVmOXR4LUgtaXUwVTQyaHZBT3lKVktoNXJhT3JTWEQ2R2Q5TEhMaUhaSWUzWEVNYUpPNXJfN0NGSkJScEFYd0U3QUd5UQ?oc=5\" target=\"_blank\">売上高の230倍は割高か、空飛ぶクルマ開発アーチャーとボーイングの提携</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes JAPAN</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZHV0OU9GQ2pyMDZORUVmOXR4LUgtaXUwVTQyaHZBT3lKVktoNXJhT3JTWEQ2R2Q5TEhMaUhaSWUzWEVNYUpPNXJfN0NGSkJScEFYd0U3QUd5UQ?oc=5\" target=\"_blank\">売上高の230倍は割高か、空飛ぶクルマ開発アーチャーとボーイングの提携</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes JAPAN</font>",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZHV0OU9GQ2pyMDZORUVmOXR4LUgtaXUwVTQyaHZBT3lKVktoNXJhT3JTWEQ2R2Q5TEhMaUhaSWUzWEVNYUpPNXJfN0NGSkJScEFYd0U3QUd5UQ?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZHV0OU9GQ2pyMDZORUVmOXR4LUgtaXUwVTQyaHZBT3lKVktoNXJhT3JTWEQ2R2Q5TEhMaUhaSWUzWEVNYUpPNXJfN0NGSkJScEFYd0U3QUd5UQ?oc=5",
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "source": "Forbes JAPAN",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
+      "_scoring": {
+        "score": 60,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "ROBOZが韓国DRTと提携、国産ドローン開発へ。日本の営業力・現場力と、DRTの機体・ソフトウェア開発技術を融合",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdlA4ZVhKeGFURGlLMjBvQ0hUNjVOV1dEY0RvbHMwV1RDcmY5ODJTYm80anJrdVZ0ZlUwUnB6cVdlRjRxUEUtR3N6aFZwNkstb2dOSEpHclE0M3M?oc=5\" target=\"_blank\">ROBOZが韓国DRTと提携、国産ドローン開発へ。日本の営業力・現場力と、DRTの機体・ソフトウェア開発技術を融合</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdlA4ZVhKeGFURGlLMjBvQ0hUNjVOV1dEY0RvbHMwV1RDcmY5ODJTYm80anJrdVZ0ZlUwUnB6cVdlRjRxUEUtR3N6aFZwNkstb2dOSEpHclE0M3M?oc=5\" target=\"_blank\">ROBOZが韓国DRTと提携、国産ドローン開発へ。日本の営業力・現場力と、DRTの機体・ソフトウェア開発技術を融合</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdlA4ZVhKeGFURGlLMjBvQ0hUNjVOV1dEY0RvbHMwV1RDcmY5ODJTYm80anJrdVZ0ZlUwUnB6cVdlRjRxUEUtR3N6aFZwNkstb2dOSEpHclE0M3M?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdlA4ZVhKeGFURGlLMjBvQ0hUNjVOV1dEY0RvbHMwV1RDcmY5ODJTYm80anJrdVZ0ZlUwUnB6cVdlRjRxUEUtR3N6aFZwNkstb2dOSEpHclE0M3M?oc=5",
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "source": "DRONE.jp",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP ドローン専門)",
+      "_scoring": {
+        "score": 60,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
         },
         "pass": true
       }
     }
   ],
-  "errors": [
-    {
-      "feed": "ISO TC20/SC16",
-      "message": "HTTP 429"
-    }
-  ]
+  "errors": []
 }
