@@ -1,59 +1,1146 @@
 {
-  "generatedAt": "2026-12-20T05:58:39.612Z",
-  "rawCount": 0,
-  "articles": [],
-  "errors": [
+  "generatedAt": "2026-12-20T11:57:20.878Z",
+  "rawCount": 775,
+  "articles": [
     {
-      "feed": "FAA",
-      "message": "HTTP 503"
+      "title": "eVTOL Air Taxis Face Certification, Battery, Funding and Vertiport Hurdles as First Limited Services Approach - Avi-Go",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBVblhQaUNDSTZ3RXMzQkpuTjMwR3AtWEtCdjNOVGdScGcySjBIM3JCYnA2OEhMWWdraXM5bFkyVWhzLVFGc2dhcEpoZHplTE51LV9oV09fdElqMk4yMDltd0hiTXpIN0pPVlNxUS1rdDZJWjQ?oc=5\" target=\"_blank\">eVTOL Air Taxis Face Certification, Battery, Funding and Vertiport Hurdles as First Limited Services Approach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBVblhQaUNDSTZ3RXMzQkpuTjMwR3AtWEtCdjNOVGdScGcySjBIM3JCYnA2OEhMWWdraXM5bFkyVWhzLVFGc2dhcEpoZHplTE51LV9oV09fdElqMk4yMDltd0hiTXpIN0pPVlNxUS1rdDZJWjQ?oc=5\" target=\"_blank\">eVTOL Air Taxis Face Certification, Battery, Funding and Vertiport Hurdles as First Limited Services Approach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVblhQaUNDSTZ3RXMzQkpuTjMwR3AtWEtCdjNOVGdScGcySjBIM3JCYnA2OEhMWWdraXM5bFkyVWhzLVFGc2dhcEpoZHplTE51LV9oV09fdElqMk4yMDltd0hiTXpIN0pPVlNxUS1rdDZJWjQ?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVblhQaUNDSTZ3RXMzQkpuTjMwR3AtWEtCdjNOVGdScGcySjBIM3JCYnA2OEhMWWdraXM5bFkyVWhzLVFGc2dhcEpoZHplTE51LV9oV09fdElqMk4yMDltd0hiTXpIN0pPVlNxUS1rdDZJWjQ?oc=5",
+      "publishedAt": "2026-12-19T12:15:04.000Z",
+      "source": "Avi-Go",
+      "_feedRegion": "global",
+      "_feedName": "Google News (Global)",
+      "_scoring": {
+        "score": 104,
+        "categories": [
+          "規制・政策",
+          "技術・製品",
+          "市場・資金",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 2,
+            "catScore": 25
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 10,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "EASA",
-      "message": "HTTP 503"
+      "title": "FAA Clears Vertiport at Griffiss International Airport for Advanced Air Mobility - Avi-Go",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ZnNxSzNhSTdWQzZQTWRDUkNZS0NKM00tMElUb09uVzRpZ3NHWGxuMjNFM2t3VlVJS2plWXd2dDB3MGQ1aEwxbE9CdUFQTkpIMXhzM3dTazdZV0dFdjh5Vlc0cFg4eVZ4eGtOTXFiakxWZ1E?oc=5\" target=\"_blank\">FAA Clears Vertiport at Griffiss International Airport for Advanced Air Mobility</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ZnNxSzNhSTdWQzZQTWRDUkNZS0NKM00tMElUb09uVzRpZ3NHWGxuMjNFM2t3VlVJS2plWXd2dDB3MGQ1aEwxbE9CdUFQTkpIMXhzM3dTazdZV0dFdjh5Vlc0cFg4eVZ4eGtOTXFiakxWZ1E?oc=5\" target=\"_blank\">FAA Clears Vertiport at Griffiss International Airport for Advanced Air Mobility</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ZnNxSzNhSTdWQzZQTWRDUkNZS0NKM00tMElUb09uVzRpZ3NHWGxuMjNFM2t3VlVJS2plWXd2dDB3MGQ1aEwxbE9CdUFQTkpIMXhzM3dTazdZV0dFdjh5Vlc0cFg4eVZ4eGtOTXFiakxWZ1E?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ZnNxSzNhSTdWQzZQTWRDUkNZS0NKM00tMElUb09uVzRpZ3NHWGxuMjNFM2t3VlVJS2plWXd2dDB3MGQ1aEwxbE9CdUFQTkpIMXhzM3dTazdZV0dFdjh5Vlc0cFg4eVZ4eGtOTXFiakxWZ1E?oc=5",
+      "publishedAt": "2026-12-13T02:36:43.000Z",
+      "source": "Avi-Go",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 76,
+        "categories": [
+          "規制・政策",
+          "市場・資金",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "policy": {
+            "matches": 2,
+            "catScore": 30
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "Google News (Global)",
-      "message": "HTTP 503"
+      "title": "FBOs Seen as Front Door for Air Taxis as FAA eVTOL Pilot Program, Draft Vertiport Standards and State Funding Take Shape - Avi-Go",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5jd0ZuU2Q2OUtBa2M3alEzX01VVVU3LVZ3d1kxRHlYRGkyclk4eXkzVjEzeHlxUll4M2QxZ1VzaFNPZW1MQW1PZy1DeXRnaUZ0RFE1ZlIySlEzN2QyRlhCN2RHZ1VpYXF0YktCdzNXbDg5Unc?oc=5\" target=\"_blank\">FBOs Seen as Front Door for Air Taxis as FAA eVTOL Pilot Program, Draft Vertiport Standards and State Funding Take Shape</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5jd0ZuU2Q2OUtBa2M3alEzX01VVVU3LVZ3d1kxRHlYRGkyclk4eXkzVjEzeHlxUll4M2QxZ1VzaFNPZW1MQW1PZy1DeXRnaUZ0RFE1ZlIySlEzN2QyRlhCN2RHZ1VpYXF0YktCdzNXbDg5Unc?oc=5\" target=\"_blank\">FBOs Seen as Front Door for Air Taxis as FAA eVTOL Pilot Program, Draft Vertiport Standards and State Funding Take Shape</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jd0ZuU2Q2OUtBa2M3alEzX01VVVU3LVZ3d1kxRHlYRGkyclk4eXkzVjEzeHlxUll4M2QxZ1VzaFNPZW1MQW1PZy1DeXRnaUZ0RFE1ZlIySlEzN2QyRlhCN2RHZ1VpYXF0YktCdzNXbDg5Unc?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jd0ZuU2Q2OUtBa2M3alEzX01VVVU3LVZ3d1kxRHlYRGkyclk4eXkzVjEzeHlxUll4M2QxZ1VzaFNPZW1MQW1PZy1DeXRnaUZ0RFE1ZlIySlEzN2QyRlhCN2RHZ1VpYXF0YktCdzNXbDg5Unc?oc=5",
+      "publishedAt": "2026-12-16T00:18:49.000Z",
+      "source": "Avi-Go",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 75,
+        "categories": [
+          "規制・政策",
+          "市場・資金",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "market": {
+            "matches": 2,
+            "catScore": 25
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "Google News (JP)",
-      "message": "HTTP 503"
+      "title": "Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPTzI0VjZ5X09GQThSZ1lSYW4wMGdPREFlcmlJRTRheUxMaUtHQkR3Z0N3RGVzWDRiVlpnZWd2TU0yMjlPcDU2bzd5R09XMWkycHBDcTZwUTMySWFTUjM2Z2t1eEFENXFJTWVBNkhQSUo4VDF0T2ltZ2RQd1FUSDRIdFlPM1BxNUk?oc=5\" target=\"_blank\">Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GIGAZINE</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPTzI0VjZ5X09GQThSZ1lSYW4wMGdPREFlcmlJRTRheUxMaUtHQkR3Z0N3RGVzWDRiVlpnZWd2TU0yMjlPcDU2bzd5R09XMWkycHBDcTZwUTMySWFTUjM2Z2t1eEFENXFJTWVBNkhQSUo4VDF0T2ltZ2RQd1FUSDRIdFlPM1BxNUk?oc=5\" target=\"_blank\">Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GIGAZINE</font>",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTzI0VjZ5X09GQThSZ1lSYW4wMGdPREFlcmlJRTRheUxMaUtHQkR3Z0N3RGVzWDRiVlpnZWd2TU0yMjlPcDU2bzd5R09XMWkycHBDcTZwUTMySWFTUjM2Z2t1eEFENXFJTWVBNkhQSUo4VDF0T2ltZ2RQd1FUSDRIdFlPM1BxNUk?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTzI0VjZ5X09GQThSZ1lSYW4wMGdPREFlcmlJRTRheUxMaUtHQkR3Z0N3RGVzWDRiVlpnZWd2TU0yMjlPcDU2bzd5R09XMWkycHBDcTZwUTMySWFTUjM2Z2t1eEFENXFJTWVBNkhQSUo4VDF0T2ltZ2RQd1FUSDRIdFlPM1BxNUk?oc=5",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "source": "GIGAZINE",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 75,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 15,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "Google News (JP 政策/実証)",
-      "message": "HTTP 503"
+      "title": "Tulsa launches first FAA-accepted citywide drone airspace system",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFRGNEl2TU9IM0JxamI0V2lMeUozdG1Rb0hWV1hZOXFIUEtIX3RuQzRqRjdkYzJBWEx2OHNON0tNdE0wZE50Z3hva19wN1hENHpmb2RPb05PZTNZcXY0empHSE5xS3VxVC1hMmYtaDQzVElVMXVtUWJIR3MyS19pTmExdUVVVnRiRDNOUkx2cWE0dFM1VlVWcGI4Y2huQWZyYlN1eVpMVkNvUdIBqgFBVV95cUxOMFRGNEl2TU9IM0JxamI0V2lMeUozdG1Rb0hWV1hZOXFIUEtIX3RuQzRqRjdkYzJBWEx2OHNON0tNdE0wZE50Z3hva19wN1hENHpmb2RPb05PZTNZcXY0empHSE5xS3VxVC1hMmYtaDQzVElVMXVtUWJIR3MyS19pTmExdUVVVnRiRDNOUkx2cWE0dFM1VlVWcGI4Y2huQWZyYlN1eVpMVkNvUQ?oc=5\" target=\"_blank\">Tulsa launches first FAA-accepted citywide drone airspace system</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Drone Girl</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFRGNEl2TU9IM0JxamI0V2lMeUozdG1Rb0hWV1hZOXFIUEtIX3RuQzRqRjdkYzJBWEx2OHNON0tNdE0wZE50Z3hva19wN1hENHpmb2RPb05PZTNZcXY0empHSE5xS3VxVC1hMmYtaDQzVElVMXVtUWJIR3MyS19pTmExdUVVVnRiRDNOUkx2cWE0dFM1VlVWcGI4Y2huQWZyYlN1eVpMVkNvUdIBqgFBVV95cUxOMFRGNEl2TU9IM0JxamI0V2lMeUozdG1Rb0hWV1hZOXFIUEtIX3RuQzRqRjdkYzJBWEx2OHNON0tNdE0wZE50Z3hva19wN1hENHpmb2RPb05PZTNZcXY0empHSE5xS3VxVC1hMmYtaDQzVElVMXVtUWJIR3MyS19pTmExdUVVVnRiRDNOUkx2cWE0dFM1VlVWcGI4Y2huQWZyYlN1eVpMVkNvUQ?oc=5\" target=\"_blank\">Tulsa launches first FAA-accepted citywide drone airspace system</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Drone Girl</font>",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFRGNEl2TU9IM0JxamI0V2lMeUozdG1Rb0hWV1hZOXFIUEtIX3RuQzRqRjdkYzJBWEx2OHNON0tNdE0wZE50Z3hva19wN1hENHpmb2RPb05PZTNZcXY0empHSE5xS3VxVC1hMmYtaDQzVElVMXVtUWJIR3MyS19pTmExdUVVVnRiRDNOUkx2cWE0dFM1VlVWcGI4Y2huQWZyYlN1eVpMVkNvUdIBqgFBVV95cUxOMFRGNEl2TU9IM0JxamI0V2lMeUozdG1Rb0hWV1hZOXFIUEtIX3RuQzRqRjdkYzJBWEx2OHNON0tNdE0wZE50Z3hva19wN1hENHpmb2RPb05PZTNZcXY0empHSE5xS3VxVC1hMmYtaDQzVElVMXVtUWJIR3MyS19pTmExdUVVVnRiRDNOUkx2cWE0dFM1VlVWcGI4Y2huQWZyYlN1eVpMVkNvUQ?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFRGNEl2TU9IM0JxamI0V2lMeUozdG1Rb0hWV1hZOXFIUEtIX3RuQzRqRjdkYzJBWEx2OHNON0tNdE0wZE50Z3hva19wN1hENHpmb2RPb05PZTNZcXY0empHSE5xS3VxVC1hMmYtaDQzVElVMXVtUWJIR3MyS19pTmExdUVVVnRiRDNOUkx2cWE0dFM1VlVWcGI4Y2huQWZyYlN1eVpMVkNvUdIBqgFBVV95cUxOMFRGNEl2TU9IM0JxamI0V2lMeUozdG1Rb0hWV1hZOXFIUEtIX3RuQzRqRjdkYzJBWEx2OHNON0tNdE0wZE50Z3hva19wN1hENHpmb2RPb05PZTNZcXY0empHSE5xS3VxVC1hMmYtaDQzVElVMXVtUWJIR3MyS19pTmExdUVVVnRiRDNOUkx2cWE0dFM1VlVWcGI4Y2huQWZyYlN1eVpMVkNvUQ?oc=5",
+      "publishedAt": "2026-12-08T08:09:35.000Z",
+      "source": "The Drone Girl",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 71,
+        "categories": [
+          "規制・政策",
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "Google News (JP 経済メディア)",
-      "message": "HTTP 503"
+      "title": "Aeroberm Urges Global Regulators to Adopt FAA's 34.5 mph Vertiport Downwash and Outwash Threshold - Avi-Go",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5\" target=\"_blank\">Aeroberm Urges Global Regulators to Adopt FAA's 34.5 mph Vertiport Downwash and Outwash Threshold</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5\" target=\"_blank\">Aeroberm Urges Global Regulators to Adopt FAA's 34.5 mph Vertiport Downwash and Outwash Threshold</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4OUc2MEZZU19HT0NwSFZQZU5QUkRTTXo1MFZDRFFWTmd0OXg3ckMwTU1fREtFV3F5Rkw4czV1OFI4azJyRXlzQWxHQUlxNXltTTBITS0yQzlqOTJueDB2NjFrWnltM0UzVS1mUzMtYzF3OGM?oc=5",
+      "publishedAt": "2026-12-08T18:55:38.000Z",
+      "source": "Avi-Go",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 71,
+        "categories": [
+          "規制・政策",
+          "市場・資金",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "Google News (JP ドローン専門)",
-      "message": "HTTP 503"
+      "title": "マンホールにドローン搬入、重要管路にセンサー。国交省、改正下水道法の関係政令を閣議決定",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYMEZtbW13Wm1HX2RDODVyV054eHdHaTd5OXVaSkxBXzFNOXZPbWxoTUtjNlZlTjE3V1RUREkxajhQZ3ItX2otY2Jfb2hGdjFpVUhLLTFCS2Q5dkg5Q1BKdA?oc=5\" target=\"_blank\">マンホールにドローン搬入、重要管路にセンサー。国交省、改正下水道法の関係政令を閣議決定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">デジコン</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYMEZtbW13Wm1HX2RDODVyV054eHdHaTd5OXVaSkxBXzFNOXZPbWxoTUtjNlZlTjE3V1RUREkxajhQZ3ItX2otY2Jfb2hGdjFpVUhLLTFCS2Q5dkg5Q1BKdA?oc=5\" target=\"_blank\">マンホールにドローン搬入、重要管路にセンサー。国交省、改正下水道法の関係政令を閣議決定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">デジコン</font>",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYMEZtbW13Wm1HX2RDODVyV054eHdHaTd5OXVaSkxBXzFNOXZPbWxoTUtjNlZlTjE3V1RUREkxajhQZ3ItX2otY2Jfb2hGdjFpVUhLLTFCS2Q5dkg5Q1BKdA?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYMEZtbW13Wm1HX2RDODVyV054eHdHaTd5OXVaSkxBXzFNOXZPbWxoTUtjNlZlTjE3V1RUREkxajhQZ3ItX2otY2Jfb2hGdjFpVUhLLTFCS2Q5dkg5Q1BKdA?oc=5",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "source": "デジコン",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
+      "_scoring": {
+        "score": 70,
+        "categories": [
+          "規制・政策",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "Google News (JP 事業者/実装)",
-      "message": "HTTP 503"
+      "title": "災害 ドローンで確認 国交省 実証実験 那智勝浦 ／和歌山",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yY0lSU1hrMXVTU3VIMFJGb2x1dTdSRVVzM1d5SjJGN2VVWE11LUNMMWJOeHVmUDBMX3UxYVNyNERPZWh6N1FaUy1yNldxUF9JR2xKc2VTTVV1c0psV2czdldDdmJ2LVh0?oc=5\" target=\"_blank\">災害 ドローンで確認 国交省 実証実験 那智勝浦 ／和歌山</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yY0lSU1hrMXVTU3VIMFJGb2x1dTdSRVVzM1d5SjJGN2VVWE11LUNMMWJOeHVmUDBMX3UxYVNyNERPZWh6N1FaUy1yNldxUF9JR2xKc2VTTVV1c0psV2czdldDdmJ2LVh0?oc=5\" target=\"_blank\">災害 ドローンで確認 国交省 実証実験 那智勝浦 ／和歌山</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yY0lSU1hrMXVTU3VIMFJGb2x1dTdSRVVzM1d5SjJGN2VVWE11LUNMMWJOeHVmUDBMX3UxYVNyNERPZWh6N1FaUy1yNldxUF9JR2xKc2VTTVV1c0psV2czdldDdmJ2LVh0?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yY0lSU1hrMXVTU3VIMFJGb2x1dTdSRVVzM1d5SjJGN2VVWE11LUNMMWJOeHVmUDBMX3UxYVNyNERPZWh6N1FaUy1yNldxUF9JR2xKc2VTTVV1c0psV2czdldDdmJ2LVh0?oc=5",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "source": "毎日新聞",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
+      "_scoring": {
+        "score": 70,
+        "categories": [
+          "規制・政策",
+          "技術・製品"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "ASTM",
-      "message": "HTTP 503"
+      "title": "ダム工事現場をドローン撮影でリアルな3D空間に 国交省中部地方整備局、建設DXの最新技術を紹介（電波タイムズ）",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9qMnlqcjFaU1BiLXRKbnFCUnlUQ2l6X0xtZEQ0c2JkSUNFRnR1MXcxSFRhd05hRU9yMDc4V1IyRC1PcXIwN2FjeldSamVPYVMzaE03QUhkZG9WMG5POVIxc1dOVFlNZk1QaW1kZnRPSDRlUGk0c1FRN1BLS0NhZmM?oc=5\" target=\"_blank\">ダム工事現場をドローン撮影でリアルな3D空間に 国交省中部地方整備局、建設DXの最新技術を紹介（電波タイムズ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9qMnlqcjFaU1BiLXRKbnFCUnlUQ2l6X0xtZEQ0c2JkSUNFRnR1MXcxSFRhd05hRU9yMDc4V1IyRC1PcXIwN2FjeldSamVPYVMzaE03QUhkZG9WMG5POVIxc1dOVFlNZk1QaW1kZnRPSDRlUGk0c1FRN1BLS0NhZmM?oc=5\" target=\"_blank\">ダム工事現場をドローン撮影でリアルな3D空間に 国交省中部地方整備局、建設DXの最新技術を紹介（電波タイムズ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qMnlqcjFaU1BiLXRKbnFCUnlUQ2l6X0xtZEQ0c2JkSUNFRnR1MXcxSFRhd05hRU9yMDc4V1IyRC1PcXIwN2FjeldSamVPYVMzaE03QUhkZG9WMG5POVIxc1dOVFlNZk1QaW1kZnRPSDRlUGk0c1FRN1BLS0NhZmM?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qMnlqcjFaU1BiLXRKbnFCUnlUQ2l6X0xtZEQ0c2JkSUNFRnR1MXcxSFRhd05hRU9yMDc4V1IyRC1PcXIwN2FjeldSamVPYVMzaE03QUhkZG9WMG5POVIxc1dOVFlNZk1QaW1kZnRPSDRlUGk0c1FRN1BLS0NhZmM?oc=5",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "source": "Yahoo!ニュース",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
+      "_scoring": {
+        "score": 70,
+        "categories": [
+          "規制・政策",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "ISO TC20/SC16",
-      "message": "HTTP 503"
+      "title": "eve autonomyとブリヂストン、レベル4の自動運転技術と次世代タイヤ「AirFree」の組み合わせによる価値検証を推進",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZ01DQ2U0eVdmMldmbWxHWW10MnZpdXFJRUo3MGlMYm4yRWlPVFFQQWFoeklyV3BPdGlwVlVLZmhmZlJnOFBEazJHejlZQkhiTmJkZVR6b1pRclU?oc=5\" target=\"_blank\">eve autonomyとブリヂストン、レベル4の自動運転技術と次世代タイヤ「AirFree」の組み合わせによる価値検証を推進</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZ01DQ2U0eVdmMldmbWxHWW10MnZpdXFJRUo3MGlMYm4yRWlPVFFQQWFoeklyV3BPdGlwVlVLZmhmZlJnOFBEazJHejlZQkhiTmJkZVR6b1pRclU?oc=5\" target=\"_blank\">eve autonomyとブリヂストン、レベル4の自動運転技術と次世代タイヤ「AirFree」の組み合わせによる価値検証を推進</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZ01DQ2U0eVdmMldmbWxHWW10MnZpdXFJRUo3MGlMYm4yRWlPVFFQQWFoeklyV3BPdGlwVlVLZmhmZlJnOFBEazJHejlZQkhiTmJkZVR6b1pRclU?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZ01DQ2U0eVdmMldmbWxHWW10MnZpdXFJRUo3MGlMYm4yRWlPVFFQQWFoeklyV3BPdGlwVlVLZmhmZlJnOFBEazJHejlZQkhiTmJkZVR6b1pRclU?oc=5",
+      "publishedAt": "2026-10-30T07:00:00.000Z",
+      "source": "DRONE.jp",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP ドローン専門)",
+      "_scoring": {
+        "score": 70,
+        "categories": [
+          "規制・政策",
+          "技術・製品"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "EUROCAE",
-      "message": "HTTP 503"
+      "title": "Prodrone、18.4億円のシリーズD調達完了。デュアルユース技術開発と国産ドローン量産を加速",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtU0l0ejQ0MjVIMUl3VGs2MnF5RF9vZkJLcGh3M0xuU0NUZ3BDRUhrOFNPY2JfOFU0cmtCTHdVdUk3S3NBWUlJNTQtMkExd3JNWHAtSWQyMEJqYnM?oc=5\" target=\"_blank\">Prodrone、18.4億円のシリーズD調達完了。デュアルユース技術開発と国産ドローン量産を加速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtU0l0ejQ0MjVIMUl3VGs2MnF5RF9vZkJLcGh3M0xuU0NUZ3BDRUhrOFNPY2JfOFU0cmtCTHdVdUk3S3NBWUlJNTQtMkExd3JNWHAtSWQyMEJqYnM?oc=5\" target=\"_blank\">Prodrone、18.4億円のシリーズD調達完了。デュアルユース技術開発と国産ドローン量産を加速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtU0l0ejQ0MjVIMUl3VGs2MnF5RF9vZkJLcGh3M0xuU0NUZ3BDRUhrOFNPY2JfOFU0cmtCTHdVdUk3S3NBWUlJNTQtMkExd3JNWHAtSWQyMEJqYnM?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtU0l0ejQ0MjVIMUl3VGs2MnF5RF9vZkJLcGh3M0xuU0NUZ3BDRUhrOFNPY2JfOFU0cmtCTHdVdUk3S3NBWUlJNTQtMkExd3JNWHAtSWQyMEJqYnM?oc=5",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "source": "DRONE.jp",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP ドローン専門)",
+      "_scoring": {
+        "score": 69,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 2,
+            "catScore": 30
+          },
+          "market": {
+            "matches": 2,
+            "catScore": 25
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "RTCA",
-      "message": "HTTP 503"
+      "title": "ACSL、米USIと提携し「SOTEN」専用訓練・認証プログラム開発へ。ペイロードや関連機器の教育も整備",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FNndhZkVKblVNc2JxbVotcExuNjJCeWRMOXl1cHhiRThBeWtnem9LQ2h6azc1bmk0Q1B3UmhrbUNMdm1iNWk5eFdBREZfVlRSTlJHRmdkZ1pqdXM?oc=5\" target=\"_blank\">ACSL、米USIと提携し「SOTEN」専用訓練・認証プログラム開発へ。ペイロードや関連機器の教育も整備</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FNndhZkVKblVNc2JxbVotcExuNjJCeWRMOXl1cHhiRThBeWtnem9LQ2h6azc1bmk0Q1B3UmhrbUNMdm1iNWk5eFdBREZfVlRSTlJHRmdkZ1pqdXM?oc=5\" target=\"_blank\">ACSL、米USIと提携し「SOTEN」専用訓練・認証プログラム開発へ。ペイロードや関連機器の教育も整備</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FNndhZkVKblVNc2JxbVotcExuNjJCeWRMOXl1cHhiRThBeWtnem9LQ2h6azc1bmk0Q1B3UmhrbUNMdm1iNWk5eFdBREZfVlRSTlJHRmdkZ1pqdXM?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FNndhZkVKblVNc2JxbVotcExuNjJCeWRMOXl1cHhiRThBeWtnem9LQ2h6azc1bmk0Q1B3UmhrbUNMdm1iNWk5eFdBREZfVlRSTlJHRmdkZ1pqdXM?oc=5",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "source": "DRONE.jp",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP ドローン専門)",
+      "_scoring": {
+        "score": 69,
+        "categories": [
+          "技術・製品",
+          "市場・資金",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
     },
     {
-      "feed": "3GPP",
-      "message": "HTTP 503"
+      "title": "スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に１万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE83RnpEdXRUM2ZZVDZERVprY0pTMVUzd3plSE1MODJDOGdpYXVoak1vdTFHdHdTVE5sTWJmUjVpX2xTTlZMMFo2d3BYN08temtPcDdn0gFYQVVfeXFMT3JjX0lKck11WWY2U3hnSmFGb00ySHN0di1ES1UzTDR6aGlWeFlPWXpFQklVQ2EzdHUyeTVfMkQ1cWJPdlhvZ1hPVldYMUpyUlYzNGw0U1ZYRg?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に１万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WEB CARTOP</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE83RnpEdXRUM2ZZVDZERVprY0pTMVUzd3plSE1MODJDOGdpYXVoak1vdTFHdHdTVE5sTWJmUjVpX2xTTlZMMFo2d3BYN08temtPcDdn0gFYQVVfeXFMT3JjX0lKck11WWY2U3hnSmFGb00ySHN0di1ES1UzTDR6aGlWeFlPWXpFQklVQ2EzdHUyeTVfMkQ1cWJPdlhvZ1hPVldYMUpyUlYzNGw0U1ZYRg?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に１万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WEB CARTOP</font>",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83RnpEdXRUM2ZZVDZERVprY0pTMVUzd3plSE1MODJDOGdpYXVoak1vdTFHdHdTVE5sTWJmUjVpX2xTTlZMMFo2d3BYN08temtPcDdn0gFYQVVfeXFMT3JjX0lKck11WWY2U3hnSmFGb00ySHN0di1ES1UzTDR6aGlWeFlPWXpFQklVQ2EzdHUyeTVfMkQ1cWJPdlhvZ1hPVldYMUpyUlYzNGw0U1ZYRg?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83RnpEdXRUM2ZZVDZERVprY0pTMVUzd3plSE1MODJDOGdpYXVoak1vdTFHdHdTVE5sTWJmUjVpX2xTTlZMMFo2d3BYN08temtPcDdn0gFYQVVfeXFMT3JjX0lKck11WWY2U3hnSmFGb00ySHN0di1ES1UzTDR6aGlWeFlPWXpFQklVQ2EzdHUyeTVfMkQ1cWJPdlhvZ1hPVldYMUpyUlYzNGw0U1ZYRg?oc=5",
+      "publishedAt": "2026-12-19T04:00:58.000Z",
+      "source": "WEB CARTOP",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 68,
+        "categories": [
+          "技術・製品",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 5,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に1万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌 (WEB CARTOP)",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に1万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌 (WEB CARTOP)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に1万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌 (WEB CARTOP)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5",
+      "publishedAt": "2026-12-19T04:10:01.000Z",
+      "source": "Yahoo!ニュース",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 事業者/実装)",
+      "_scoring": {
+        "score": 68,
+        "categories": [
+          "技術・製品",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 5,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に１万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌（WEB CARTOP） | 自動車情報・ニュース",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFRQlQxdzk5MnM3Y1llQmNaZmhsQ1dVdmFOcXA4WXVQbGtlaV9WcGxwZTVhNEJIbFNhZXhIZGtnVGkxM3YwX1ljWFNGczJ0NDFERm1Xb0dLb3dpUjdtRnlFYjRUMlVpTnE2cGt3bDlqbXRnNGgycDEyYzZTWjhnODk0TS1Yblkx?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に１万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌（WEB CARTOP） | 自動車情報・ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFRQlQxdzk5MnM3Y1llQmNaZmhsQ1dVdmFOcXA4WXVQbGtlaV9WcGxwZTVhNEJIbFNhZXhIZGtnVGkxM3YwX1ljWFNGczJ0NDFERm1Xb0dLb3dpUjdtRnlFYjRUMlVpTnE2cGt3bDlqbXRnNGgycDEyYzZTWjhnODk0TS1Yblkx?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に１万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌（WEB CARTOP） | 自動車情報・ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFRQlQxdzk5MnM3Y1llQmNaZmhsQ1dVdmFOcXA4WXVQbGtlaV9WcGxwZTVhNEJIbFNhZXhIZGtnVGkxM3YwX1ljWFNGczJ0NDFERm1Xb0dLb3dpUjdtRnlFYjRUMlVpTnE2cGt3bDlqbXRnNGgycDEyYzZTWjhnODk0TS1Yblkx?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFRQlQxdzk5MnM3Y1llQmNaZmhsQ1dVdmFOcXA4WXVQbGtlaV9WcGxwZTVhNEJIbFNhZXhIZGtnVGkxM3YwX1ljWFNGczJ0NDFERm1Xb0dLb3dpUjdtRnlFYjRUMlVpTnE2cGt3bDlqbXRnNGgycDEyYzZTWjhnODk0TS1Yblkx?oc=5",
+      "publishedAt": "2026-12-19T04:00:58.000Z",
+      "source": "carview!",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 事業者/実装)",
+      "_scoring": {
+        "score": 68,
+        "categories": [
+          "技術・製品",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 5,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "Joby launches piloted flights between two Dubai vertiports",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOVFFPVlB0LWhvSGN6Vlp1Tk95bmVKWTR3NUxPTXBWeXY1cGkzTGNIR1pqMFVZall1TlRnR0o5WHdZVzhpY2Q4NzRLeVd6ZjNzNEZib0V5bWJZME42MHBZWHFOWFlqWjRQY010SWpVZGpLUl9tWlREeHJSM202R2RiclVtY0tGUUx0N0ZDSFV0R3EyWkRtbHVPU0xJREo5b3lLUUNvdHN4cEQ3RjVzRzR0V21BajNBOURhakZHcVZ0NA?oc=5\" target=\"_blank\">Joby launches piloted flights between two Dubai vertiports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FlightGlobal</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOVFFPVlB0LWhvSGN6Vlp1Tk95bmVKWTR3NUxPTXBWeXY1cGkzTGNIR1pqMFVZall1TlRnR0o5WHdZVzhpY2Q4NzRLeVd6ZjNzNEZib0V5bWJZME42MHBZWHFOWFlqWjRQY010SWpVZGpLUl9tWlREeHJSM202R2RiclVtY0tGUUx0N0ZDSFV0R3EyWkRtbHVPU0xJREo5b3lLUUNvdHN4cEQ3RjVzRzR0V21BajNBOURhakZHcVZ0NA?oc=5\" target=\"_blank\">Joby launches piloted flights between two Dubai vertiports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FlightGlobal</font>",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVFFPVlB0LWhvSGN6Vlp1Tk95bmVKWTR3NUxPTXBWeXY1cGkzTGNIR1pqMFVZall1TlRnR0o5WHdZVzhpY2Q4NzRLeVd6ZjNzNEZib0V5bWJZME42MHBZWHFOWFlqWjRQY010SWpVZGpLUl9tWlREeHJSM202R2RiclVtY0tGUUx0N0ZDSFV0R3EyWkRtbHVPU0xJREo5b3lLUUNvdHN4cEQ3RjVzRzR0V21BajNBOURhakZHcVZ0NA?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVFFPVlB0LWhvSGN6Vlp1Tk95bmVKWTR3NUxPTXBWeXY1cGkzTGNIR1pqMFVZall1TlRnR0o5WHdZVzhpY2Q4NzRLeVd6ZjNzNEZib0V5bWJZME42MHBZWHFOWFlqWjRQY010SWpVZGpLUl9tWlREeHJSM202R2RiclVtY0tGUUx0N0ZDSFV0R3EyWkRtbHVPU0xJREo5b3lLUUNvdHN4cEQ3RjVzRzR0V21BajNBOURhakZHcVZ0NA?oc=5",
+      "publishedAt": "2026-12-14T13:25:35.000Z",
+      "source": "FlightGlobal",
+      "_feedRegion": "global",
+      "_feedName": "Google News (Global)",
+      "_scoring": {
+        "score": 64,
+        "categories": [
+          "技術・製品",
+          "市場・資金",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "インドNewSpace社とAIで多数のドローンを自律制御する「スウォームドローン」の共同開発・提案に向けた協業契約を締結 ～少人数で多数のドローンを一つの群れとして運用。防衛省・自衛隊向けに、少人数での運用を支える次世代防衛技術の事業化を推進～ | Terra Drone株",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LTU5kdU00azE1SFUtZHdCVVdQOWU5MUg2cHdpek02MVE5aDZpbTV1T0U5SFBVVUFXaHI3TC05NVJzZHc?oc=5\" target=\"_blank\">インドNewSpace社とAIで多数のドローンを自律制御する「スウォームドローン」の共同開発・提案に向けた協業契約を締結 ～少人数で多数のドローンを一つの群れとして運用。防衛省・自衛隊向けに、少人数での運用を支える次世代防衛技術の事業化を推進～ | Terra Drone株</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Terra Drone株式会社</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LTU5kdU00azE1SFUtZHdCVVdQOWU5MUg2cHdpek02MVE5aDZpbTV1T0U5SFBVVUFXaHI3TC05NVJzZHc?oc=5\" target=\"_blank\">インドNewSpace社とAIで多数のドローンを自律制御する「スウォームドローン」の共同開発・提案に向けた協業契約を締結 ～少人数で多数のドローンを一つの群れとして運用。防衛省・自衛隊向けに、少人数での運用を支える次世代防衛技術の事業化を推進～ | Terra Drone株</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Terra Drone株式会社</font>",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LTU5kdU00azE1SFUtZHdCVVdQOWU5MUg2cHdpek02MVE5aDZpbTV1T0U5SFBVVUFXaHI3TC05NVJzZHc?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LTU5kdU00azE1SFUtZHdCVVdQOWU5MUg2cHdpek02MVE5aDZpbTV1T0U5SFBVVUFXaHI3TC05NVJzZHc?oc=5",
+      "publishedAt": "2026-12-15T10:34:55.000Z",
+      "source": "Terra Drone株式会社",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 64,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 2,
+            "catScore": 25
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "空飛ぶクルマを開発するSkyDrive、GMOインターネットグループから資金調達",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1wT0N3SDh2X1Y2SHJDMzIyTU1OX0ZoZzZYTnRxc3ZYTEo1THBpX3paenpDeU1oZ3hPaUVzOURzUjRUY0NuNURMZzE3WGNyNXhsRTJUZUlmQXJqd2ctX2FpdzNvZmlRSnRZSGQzTWFfenBrV1lqWlE?oc=5\" target=\"_blank\">空飛ぶクルマを開発するSkyDrive、GMOインターネットグループから資金調達</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BRIDGE（ブリッジ）</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1wT0N3SDh2X1Y2SHJDMzIyTU1OX0ZoZzZYTnRxc3ZYTEo1THBpX3paenpDeU1oZ3hPaUVzOURzUjRUY0NuNURMZzE3WGNyNXhsRTJUZUlmQXJqd2ctX2FpdzNvZmlRSnRZSGQzTWFfenBrV1lqWlE?oc=5\" target=\"_blank\">空飛ぶクルマを開発するSkyDrive、GMOインターネットグループから資金調達</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BRIDGE（ブリッジ）</font>",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wT0N3SDh2X1Y2SHJDMzIyTU1OX0ZoZzZYTnRxc3ZYTEo1THBpX3paenpDeU1oZ3hPaUVzOURzUjRUY0NuNURMZzE3WGNyNXhsRTJUZUlmQXJqd2ctX2FpdzNvZmlRSnRZSGQzTWFfenBrV1lqWlE?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wT0N3SDh2X1Y2SHJDMzIyTU1OX0ZoZzZYTnRxc3ZYTEo1THBpX3paenpDeU1oZ3hPaUVzOURzUjRUY0NuNURMZzE3WGNyNXhsRTJUZUlmQXJqd2ctX2FpdzNvZmlRSnRZSGQzTWFfenBrV1lqWlE?oc=5",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "source": "BRIDGE（ブリッジ）",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
+      "_scoring": {
+        "score": 64,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 2,
+            "catScore": 25
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "リョービとSkyDriveが資本・業務提携、「空飛ぶクルマ」の軽量化や量産コスト低減目指す - LOGI-BIZ online",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tZFJHcWZFalpjT0pobThpZzlHSkVPWE9HZTN1R21VV0pSOFV5aUJLNUN5V0Z2amdEeE9Pb1dSN0NuUVdBQ3V0cmNaTQ?oc=5\" target=\"_blank\">リョービとSkyDriveが資本・業務提携、「空飛ぶクルマ」の軽量化や量産コスト低減目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LOGI-BIZ online</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tZFJHcWZFalpjT0pobThpZzlHSkVPWE9HZTN1R21VV0pSOFV5aUJLNUN5V0Z2amdEeE9Pb1dSN0NuUVdBQ3V0cmNaTQ?oc=5\" target=\"_blank\">リョービとSkyDriveが資本・業務提携、「空飛ぶクルマ」の軽量化や量産コスト低減目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LOGI-BIZ online</font>",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tZFJHcWZFalpjT0pobThpZzlHSkVPWE9HZTN1R21VV0pSOFV5aUJLNUN5V0Z2amdEeE9Pb1dSN0NuUVdBQ3V0cmNaTQ?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tZFJHcWZFalpjT0pobThpZzlHSkVPWE9HZTN1R21VV0pSOFV5aUJLNUN5V0Z2amdEeE9Pb1dSN0NuUVdBQ3V0cmNaTQ?oc=5",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "source": "LOGI-BIZ online",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
+      "_scoring": {
+        "score": 64,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 2,
+            "catScore": 25
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "Ｔｅｒｒａ Ｄｒｏｎｅ[278A]：テラドローン、インドNewSpace社とAIで多数のドローンを自律制御する「スウォームドローン」の共同開発・提案に向けた協業契約を締結 2026年12月15日(適時開示) ：日経会社情報DIGITAL",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBhaWQzSkxRSUJQeGk5ZjdoaER2RTFjVWNNa0hrTkI1bzFrbzdEenFZWF9tVm4yZVBXd3NqSTZoZFdDQVZSa0tHUEJNVm5rS0RpWW1TeWp1dE1NNm9GMUhoazNZaDd2M01WRFE?oc=5\" target=\"_blank\">Ｔｅｒｒａ Ｄｒｏｎｅ[278A]：テラドローン、インドNewSpace社とAIで多数のドローンを自律制御する「スウォームドローン」の共同開発・提案に向けた協業契約を締結 2026年12月15日(適時開示) ：日経会社情報DIGITAL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBhaWQzSkxRSUJQeGk5ZjdoaER2RTFjVWNNa0hrTkI1bzFrbzdEenFZWF9tVm4yZVBXd3NqSTZoZFdDQVZSa0tHUEJNVm5rS0RpWW1TeWp1dE1NNm9GMUhoazNZaDd2M01WRFE?oc=5\" target=\"_blank\">Ｔｅｒｒａ Ｄｒｏｎｅ[278A]：テラドローン、インドNewSpace社とAIで多数のドローンを自律制御する「スウォームドローン」の共同開発・提案に向けた協業契約を締結 2026年12月15日(適時開示) ：日経会社情報DIGITAL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhaWQzSkxRSUJQeGk5ZjdoaER2RTFjVWNNa0hrTkI1bzFrbzdEenFZWF9tVm4yZVBXd3NqSTZoZFdDQVZSa0tHUEJNVm5rS0RpWW1TeWp1dE1NNm9GMUhoazNZaDd2M01WRFE?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhaWQzSkxRSUJQeGk5ZjdoaER2RTFjVWNNa0hrTkI1bzFrbzdEenFZWF9tVm4yZVBXd3NqSTZoZFdDQVZSa0tHUEJNVm5rS0RpWW1TeWp1dE1NNm9GMUhoazNZaDd2M01WRFE?oc=5",
+      "publishedAt": "2026-12-15T10:30:00.000Z",
+      "source": "日本経済新聞",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 経済メディア)",
+      "_scoring": {
+        "score": 64,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 2,
+            "catScore": 25
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "FAA Gives Contractor Cyberhawk a Four-Drone, One-Pilot BVLOS Waiver",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxONktqT2otQ2J6a1BkQnhNOWVsaWcyeVpodzA3dXNqM2xXVUFqTUFjT25WeUdxbklxZ1FLNnV3Q0VqZGFmYVpicTh5SVFqVzBqY2FCVTdwSjNoRTByd0xfSmt5UktmSTIxVnd2RzllR2dmQndJMWlWMDRNeXoySlFxVjVua1lONlpoX0RSMg?oc=5\" target=\"_blank\">FAA Gives Contractor Cyberhawk a Four-Drone, One-Pilot BVLOS Waiver</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DroneXL</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxONktqT2otQ2J6a1BkQnhNOWVsaWcyeVpodzA3dXNqM2xXVUFqTUFjT25WeUdxbklxZ1FLNnV3Q0VqZGFmYVpicTh5SVFqVzBqY2FCVTdwSjNoRTByd0xfSmt5UktmSTIxVnd2RzllR2dmQndJMWlWMDRNeXoySlFxVjVua1lONlpoX0RSMg?oc=5\" target=\"_blank\">FAA Gives Contractor Cyberhawk a Four-Drone, One-Pilot BVLOS Waiver</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DroneXL</font>",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONktqT2otQ2J6a1BkQnhNOWVsaWcyeVpodzA3dXNqM2xXVUFqTUFjT25WeUdxbklxZ1FLNnV3Q0VqZGFmYVpicTh5SVFqVzBqY2FCVTdwSjNoRTByd0xfSmt5UktmSTIxVnd2RzllR2dmQndJMWlWMDRNeXoySlFxVjVua1lONlpoX0RSMg?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONktqT2otQ2J6a1BkQnhNOWVsaWcyeVpodzA3dXNqM2xXVUFqTUFjT25WeUdxbklxZ1FLNnV3Q0VqZGFmYVpicTh5SVFqVzBqY2FCVTdwSjNoRTByd0xfSmt5UktmSTIxVnd2RzllR2dmQndJMWlWMDRNeXoySlFxVjVua1lONlpoX0RSMg?oc=5",
+      "publishedAt": "2026-12-18T12:59:00.000Z",
+      "source": "DroneXL",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 63,
+        "categories": [
+          "規制・政策",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 3,
+            "catScore": 40
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 5,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "ドローン映像→ＡＩが解析→クマ検知 五城目町で実証実験、２７年春の実用化目指す",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZVHpxWGloUEJERjVZaHlqZ2hIaXpfOFpxSXV0NXVDODNJWmhTb2lYYzlKTS02eFpiLXlaNGhfWEVkYTkyOUJlMENJME11YkppcnBuUTRNczBISWVpUVRmbXhR?oc=5\" target=\"_blank\">ドローン映像→ＡＩが解析→クマ検知 五城目町で実証実験、２７年春の実用化目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">秋田魁新報電子版</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZVHpxWGloUEJERjVZaHlqZ2hIaXpfOFpxSXV0NXVDODNJWmhTb2lYYzlKTS02eFpiLXlaNGhfWEVkYTkyOUJlMENJME11YkppcnBuUTRNczBISWVpUVRmbXhR?oc=5\" target=\"_blank\">ドローン映像→ＡＩが解析→クマ検知 五城目町で実証実験、２７年春の実用化目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">秋田魁新報電子版</font>",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZVHpxWGloUEJERjVZaHlqZ2hIaXpfOFpxSXV0NXVDODNJWmhTb2lYYzlKTS02eFpiLXlaNGhfWEVkYTkyOUJlMENJME11YkppcnBuUTRNczBISWVpUVRmbXhR?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZVHpxWGloUEJERjVZaHlqZ2hIaXpfOFpxSXV0NXVDODNJWmhTb2lYYzlKTS02eFpiLXlaNGhfWEVkYTkyOUJlMENJME11YkppcnBuUTRNczBISWVpUVRmbXhR?oc=5",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "source": "秋田魁新報電子版",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
+      "_scoring": {
+        "score": 63,
+        "categories": [
+          "技術・製品",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "NTTイードローン、ベトナムFPTとUAV分野の技術開発・事業化に向け協業。農業などの現場へ、市場展開で提携",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE11REQzd1Z2RnVvdWVFWW1vbWoxdjNmWU1OQ2lwaHdiWnRjSDQtQ3lGaFpYMll1bk0zZHEyS3NPTWZCd2xYb2NxdE9WNFZmcy1lbDZtdzduN1FhNHM?oc=5\" target=\"_blank\">NTTイードローン、ベトナムFPTとUAV分野の技術開発・事業化に向け協業。農業などの現場へ、市場展開で提携</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE11REQzd1Z2RnVvdWVFWW1vbWoxdjNmWU1OQ2lwaHdiWnRjSDQtQ3lGaFpYMll1bk0zZHEyS3NPTWZCd2xYb2NxdE9WNFZmcy1lbDZtdzduN1FhNHM?oc=5\" target=\"_blank\">NTTイードローン、ベトナムFPTとUAV分野の技術開発・事業化に向け協業。農業などの現場へ、市場展開で提携</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11REQzd1Z2RnVvdWVFWW1vbWoxdjNmWU1OQ2lwaHdiWnRjSDQtQ3lGaFpYMll1bk0zZHEyS3NPTWZCd2xYb2NxdE9WNFZmcy1lbDZtdzduN1FhNHM?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11REQzd1Z2RnVvdWVFWW1vbWoxdjNmWU1OQ2lwaHdiWnRjSDQtQ3lGaFpYMll1bk0zZHEyS3NPTWZCd2xYb2NxdE9WNFZmcy1lbDZtdzduN1FhNHM?oc=5",
+      "publishedAt": "2026-12-18T04:34:59.000Z",
+      "source": "DRONE.jp",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP ドローン専門)",
+      "_scoring": {
+        "score": 62,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 2,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "No eVTOL Wins FAA Type Certification in 2026 and No US Passenger Buys an Air-Taxi Ticket; Dubai Targets Q2 2027 Launch - Avi-Go",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5qWkJYSmxpSHZDVUR6Zk1ISUJHSFRzOC1fNnZPOUlrMUQ5TlgxaDFCZjhjcXlOU0tjZkpYVDcwM2cxb0czX3RmUXI4YUxqalplRGFSbVVDOU9uQUhkWHR5UVQtUXNUU0h1anlGTDlkOGdWdW8?oc=5\" target=\"_blank\">No eVTOL Wins FAA Type Certification in 2026 and No US Passenger Buys an Air-Taxi Ticket; Dubai Targets Q2 2027 Launch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5qWkJYSmxpSHZDVUR6Zk1ISUJHSFRzOC1fNnZPOUlrMUQ5TlgxaDFCZjhjcXlOU0tjZkpYVDcwM2cxb0czX3RmUXI4YUxqalplRGFSbVVDOU9uQUhkWHR5UVQtUXNUU0h1anlGTDlkOGdWdW8?oc=5\" target=\"_blank\">No eVTOL Wins FAA Type Certification in 2026 and No US Passenger Buys an Air-Taxi Ticket; Dubai Targets Q2 2027 Launch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qWkJYSmxpSHZDVUR6Zk1ISUJHSFRzOC1fNnZPOUlrMUQ5TlgxaDFCZjhjcXlOU0tjZkpYVDcwM2cxb0czX3RmUXI4YUxqalplRGFSbVVDOU9uQUhkWHR5UVQtUXNUU0h1anlGTDlkOGdWdW8?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qWkJYSmxpSHZDVUR6Zk1ISUJHSFRzOC1fNnZPOUlrMUQ5TlgxaDFCZjhjcXlOU0tjZkpYVDcwM2cxb0czX3RmUXI4YUxqalplRGFSbVVDOU9uQUhkWHR5UVQtUXNUU0h1anlGTDlkOGdWdW8?oc=5",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "source": "Avi-Go",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 61,
+        "categories": [
+          "規制・政策",
+          "技術・製品"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 2,
+            "catScore": 40
+          },
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "Cyberhawk secures nationwide FAA waiver to operate four inspection drones per pilot",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmI3Z2ZVSXVsdkh5RzdncndYcXVlSVhwYlZZQXRSVXZkREZacENNZVlPQ0N2bFFnbUFfUXdMUlFCT3owbEctMHdnMGc1MzdHd29hcE5XSzUydXZvc25NZGdaVG5xT0Y3dUpwbktic2RsNUpaellMOEV2OHVRS3I0MWZKa2lWSjllakNOSzhzOE1iRTR2TUlmTktYbUc2Sk1JalBIeFJaa0VYRVBJOG5JY2tMdGtlM0thcUpxa1ZSc2R4T0xKNGI3dktSX1g?oc=5\" target=\"_blank\">Cyberhawk secures nationwide FAA waiver to operate four inspection drones per pilot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmI3Z2ZVSXVsdkh5RzdncndYcXVlSVhwYlZZQXRSVXZkREZacENNZVlPQ0N2bFFnbUFfUXdMUlFCT3owbEctMHdnMGc1MzdHd29hcE5XSzUydXZvc25NZGdaVG5xT0Y3dUpwbktic2RsNUpaellMOEV2OHVRS3I0MWZKa2lWSjllakNOSzhzOE1iRTR2TUlmTktYbUc2Sk1JalBIeFJaa0VYRVBJOG5JY2tMdGtlM0thcUpxa1ZSc2R4T0xKNGI3dktSX1g?oc=5\" target=\"_blank\">Cyberhawk secures nationwide FAA waiver to operate four inspection drones per pilot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmI3Z2ZVSXVsdkh5RzdncndYcXVlSVhwYlZZQXRSVXZkREZacENNZVlPQ0N2bFFnbUFfUXdMUlFCT3owbEctMHdnMGc1MzdHd29hcE5XSzUydXZvc25NZGdaVG5xT0Y3dUpwbktic2RsNUpaellMOEV2OHVRS3I0MWZKa2lWSjllakNOSzhzOE1iRTR2TUlmTktYbUc2Sk1JalBIeFJaa0VYRVBJOG5JY2tMdGtlM0thcUpxa1ZSc2R4T0xKNGI3dktSX1g?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmI3Z2ZVSXVsdkh5RzdncndYcXVlSVhwYlZZQXRSVXZkREZacENNZVlPQ0N2bFFnbUFfUXdMUlFCT3owbEctMHdnMGc1MzdHd29hcE5XSzUydXZvc25NZGdaVG5xT0Y3dUpwbktic2RsNUpaellMOEV2OHVRS3I0MWZKa2lWSjllakNOSzhzOE1iRTR2TUlmTktYbUc2Sk1JalBIeFJaa0VYRVBJOG5JY2tMdGtlM0thcUpxa1ZSc2R4T0xKNGI3dktSX1g?oc=5",
+      "publishedAt": "2026-12-17T18:36:23.000Z",
+      "source": "Unmanned airspace",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 60,
+        "categories": [
+          "規制・政策",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 2,
+            "catScore": 40
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 2,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "ドローンとAIでインフラ点検を支えるセンシンロボティクス、ゼンリングループから出資",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE95WmJ5ZDhfQ0Y1NzVqNW03OTdjbjVEa09oeEN3QmN4UUtkcGg2bEtUdVNHVFBYYzZBWmVySm9tVUpsa0NlRlNYOHE5MTNtZFdtbUdMV0p2b2R2c3R3aXF6aA?oc=5\" target=\"_blank\">ドローンとAIでインフラ点検を支えるセンシンロボティクス、ゼンリングループから出資</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BRIDGE（ブリッジ）</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE95WmJ5ZDhfQ0Y1NzVqNW03OTdjbjVEa09oeEN3QmN4UUtkcGg2bEtUdVNHVFBYYzZBWmVySm9tVUpsa0NlRlNYOHE5MTNtZFdtbUdMV0p2b2R2c3R3aXF6aA?oc=5\" target=\"_blank\">ドローンとAIでインフラ点検を支えるセンシンロボティクス、ゼンリングループから出資</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BRIDGE（ブリッジ）</font>",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95WmJ5ZDhfQ0Y1NzVqNW03OTdjbjVEa09oeEN3QmN4UUtkcGg2bEtUdVNHVFBYYzZBWmVySm9tVUpsa0NlRlNYOHE5MTNtZFdtbUdMV0p2b2R2c3R3aXF6aA?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95WmJ5ZDhfQ0Y1NzVqNW03OTdjbjVEa09oeEN3QmN4UUtkcGg2bEtUdVNHVFBYYzZBWmVySm9tVUpsa0NlRlNYOHE5MTNtZFdtbUdMV0p2b2R2c3R3aXF6aA?oc=5",
+      "publishedAt": "2026-12-17T06:26:44.000Z",
+      "source": "BRIDGE（ブリッジ）",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 60,
+        "categories": [
+          "市場・資金",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "Wing、英Tescoと提携し食料品のドローン配送実証実験を開始へ。店舗から自宅へ直接空輸",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tTkNLQnlQNFFhZUQzM0tHalpGR182d2JSWUM4VzZRMUtpYU5GVll2eGhKWTVuQUJMa2FNZTg2bXZDYXlHNHNPSS1GRVlBVkJ3SWJmeU9WcV9EcUU?oc=5\" target=\"_blank\">Wing、英Tescoと提携し食料品のドローン配送実証実験を開始へ。店舗から自宅へ直接空輸</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tTkNLQnlQNFFhZUQzM0tHalpGR182d2JSWUM4VzZRMUtpYU5GVll2eGhKWTVuQUJMa2FNZTg2bXZDYXlHNHNPSS1GRVlBVkJ3SWJmeU9WcV9EcUU?oc=5\" target=\"_blank\">Wing、英Tescoと提携し食料品のドローン配送実証実験を開始へ。店舗から自宅へ直接空輸</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tTkNLQnlQNFFhZUQzM0tHalpGR182d2JSWUM4VzZRMUtpYU5GVll2eGhKWTVuQUJMa2FNZTg2bXZDYXlHNHNPSS1GRVlBVkJ3SWJmeU9WcV9EcUU?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tTkNLQnlQNFFhZUQzM0tHalpGR182d2JSWUM4VzZRMUtpYU5GVll2eGhKWTVuQUJMa2FNZTg2bXZDYXlHNHNPSS1GRVlBVkJ3SWJmeU9WcV9EcUU?oc=5",
+      "publishedAt": "2026-12-17T06:27:52.000Z",
+      "source": "DRONE.jp",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 政策/実証)",
+      "_scoring": {
+        "score": 60,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "トヨタ出資の米ジョビー、中東ドバイで「空飛ぶクルマ」試験飛行",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE85SkQ0ZllxTlRTVU45LUZHVDBKR2RLRXJ4bW5aWGN6TWpiMzQzeGdsd193X3VUOVFMSWcxS2lNNWNDSjVrQlEtdE8wSHhmSkt4M0pBa081XzA2MU10cXYyemhORWxtTmV4M0xnbQ?oc=5\" target=\"_blank\">トヨタ出資の米ジョビー、中東ドバイで「空飛ぶクルマ」試験飛行</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE85SkQ0ZllxTlRTVU45LUZHVDBKR2RLRXJ4bW5aWGN6TWpiMzQzeGdsd193X3VUOVFMSWcxS2lNNWNDSjVrQlEtdE8wSHhmSkt4M0pBa081XzA2MU10cXYyemhORWxtTmV4M0xnbQ?oc=5\" target=\"_blank\">トヨタ出資の米ジョビー、中東ドバイで「空飛ぶクルマ」試験飛行</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85SkQ0ZllxTlRTVU45LUZHVDBKR2RLRXJ4bW5aWGN6TWpiMzQzeGdsd193X3VUOVFMSWcxS2lNNWNDSjVrQlEtdE8wSHhmSkt4M0pBa081XzA2MU10cXYyemhORWxtTmV4M0xnbQ?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85SkQ0ZllxTlRTVU45LUZHVDBKR2RLRXJ4bW5aWGN6TWpiMzQzeGdsd193X3VUOVFMSWcxS2lNNWNDSjVrQlEtdE8wSHhmSkt4M0pBa081XzA2MU10cXYyemhORWxtTmV4M0xnbQ?oc=5",
+      "publishedAt": "2026-12-14T14:41:13.000Z",
+      "source": "日本経済新聞",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 経済メディア)",
+      "_scoring": {
+        "score": 60,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "ROBOZが韓国DRTと提携、国産ドローン開発へ。日本の営業力・現場力と、DRTの機体・ソフトウェア開発技術を融合",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdlA4ZVhKeGFURGlLMjBvQ0hUNjVOV1dEY0RvbHMwV1RDcmY5ODJTYm80anJrdVZ0ZlUwUnB6cVdlRjRxUEUtR3N6aFZwNkstb2dOSEpHclE0M3M?oc=5\" target=\"_blank\">ROBOZが韓国DRTと提携、国産ドローン開発へ。日本の営業力・現場力と、DRTの機体・ソフトウェア開発技術を融合</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdlA4ZVhKeGFURGlLMjBvQ0hUNjVOV1dEY0RvbHMwV1RDcmY5ODJTYm80anJrdVZ0ZlUwUnB6cVdlRjRxUEUtR3N6aFZwNkstb2dOSEpHclE0M3M?oc=5\" target=\"_blank\">ROBOZが韓国DRTと提携、国産ドローン開発へ。日本の営業力・現場力と、DRTの機体・ソフトウェア開発技術を融合</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdlA4ZVhKeGFURGlLMjBvQ0hUNjVOV1dEY0RvbHMwV1RDcmY5ODJTYm80anJrdVZ0ZlUwUnB6cVdlRjRxUEUtR3N6aFZwNkstb2dOSEpHclE0M3M?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdlA4ZVhKeGFURGlLMjBvQ0hUNjVOV1dEY0RvbHMwV1RDcmY5ODJTYm80anJrdVZ0ZlUwUnB6cVdlRjRxUEUtR3N6aFZwNkstb2dOSEpHclE0M3M?oc=5",
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "source": "DRONE.jp",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP ドローン専門)",
+      "_scoring": {
+        "score": 60,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "ティアフォーとミュンヘン工科大、NVIDIA HyperionとAutowareを統合。DRIVE AGX Thor搭載で自動運転レベル4開発を加速",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yY2c3d3U3RTV6XzlyX3B3SkNHYUc2ZGJ3NEttR1ZIODNKQmtqWnJqU084Q3Bza0ZZei05WTc2TG1MdzBCYjNhUTFqSEUtNmlOU3BPeG03NkIxRUk?oc=5\" target=\"_blank\">ティアフォーとミュンヘン工科大、NVIDIA HyperionとAutowareを統合。DRIVE AGX Thor搭載で自動運転レベル4開発を加速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yY2c3d3U3RTV6XzlyX3B3SkNHYUc2ZGJ3NEttR1ZIODNKQmtqWnJqU084Q3Bza0ZZei05WTc2TG1MdzBCYjNhUTFqSEUtNmlOU3BPeG03NkIxRUk?oc=5\" target=\"_blank\">ティアフォーとミュンヘン工科大、NVIDIA HyperionとAutowareを統合。DRIVE AGX Thor搭載で自動運転レベル4開発を加速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yY2c3d3U3RTV6XzlyX3B3SkNHYUc2ZGJ3NEttR1ZIODNKQmtqWnJqU084Q3Bza0ZZei05WTc2TG1MdzBCYjNhUTFqSEUtNmlOU3BPeG03NkIxRUk?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yY2c3d3U3RTV6XzlyX3B3SkNHYUc2ZGJ3NEttR1ZIODNKQmtqWnJqU084Q3Bza0ZZei05WTc2TG1MdzBCYjNhUTFqSEUtNmlOU3BPeG03NkIxRUk?oc=5",
+      "publishedAt": "2026-10-23T07:00:00.000Z",
+      "source": "DRONE.jp",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP ドローン専門)",
+      "_scoring": {
+        "score": 60,
+        "categories": [
+          "規制・政策",
+          "技術・製品"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
     }
-  ]
+  ],
+  "errors": []
 }
