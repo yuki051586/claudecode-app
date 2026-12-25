@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T23:22:26.552Z",
-  "rawCount": 742,
+  "generatedAt": "2026-12-25T05:20:10.542Z",
+  "rawCount": 739,
   "articles": [
     {
       "title": "eVTOL Air Taxis Face Certification, Battery, Funding and Vertiport Hurdles as First Limited Services Approach - Avi-Go",
@@ -59,7 +59,7 @@
       "_feedRegion": "jp",
       "_feedName": "Google News (JP)",
       "_scoring": {
-        "score": 91,
+        "score": 86,
         "categories": [
           "技術・製品",
           "事故・事件"
@@ -78,7 +78,7 @@
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 20,
+          "freshness": 15,
           "titleBonus": 10,
           "jpRegionBonus": 15
         },
@@ -86,26 +86,26 @@
       }
     },
     {
-      "title": "医薬品、ドローンで配送 足利・佐野で実証実験 山越え4.5キロを9分",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KUWR1c3AtR2JrZWxwUHZmdFJWbTN0WWNPcDV2TGQ3eF9aUUJoTHl3cmEwUUNqcmYwR18yRlh6a2ROY2NxQUdodU5zVTV6d3lVRjM4?oc=5\" target=\"_blank\">医薬品、ドローンで配送 足利・佐野で実証実験 山越え4.5キロを9分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東京新聞</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KUWR1c3AtR2JrZWxwUHZmdFJWbTN0WWNPcDV2TGQ3eF9aUUJoTHl3cmEwUUNqcmYwR18yRlh6a2ROY2NxQUdodU5zVTV6d3lVRjM4?oc=5\" target=\"_blank\">医薬品、ドローンで配送 足利・佐野で実証実験 山越え4.5キロを9分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東京新聞</font>",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KUWR1c3AtR2JrZWxwUHZmdFJWbTN0WWNPcDV2TGQ3eF9aUUJoTHl3cmEwUUNqcmYwR18yRlh6a2ROY2NxQUdodU5zVTV6d3lVRjM4?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KUWR1c3AtR2JrZWxwUHZmdFJWbTN0WWNPcDV2TGQ3eF9aUUJoTHl3cmEwUUNqcmYwR18yRlh6a2ROY2NxQUdodU5zVTV6d3lVRjM4?oc=5",
-      "publishedAt": "2026-12-24T23:14:10.000Z",
-      "source": "東京新聞",
+      "title": "ブルーイノベーション、Elith社と業務提携しインフラ点検の省人化を推進。ドローンが集めた現場データを、AIで判断支援へ",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zRUZDbV8tM0tQMVZVZ2EzazRDdEh1bUZGOXBGYnlqVXFfdDVhc0xhZ3JiQXZQSjdKbmtVT1JIeUsxLTZTZUsxLW9KY3BNakVTZW5F?oc=5\" target=\"_blank\">ブルーイノベーション、Elith社と業務提携しインフラ点検の省人化を推進。ドローンが集めた現場データを、AIで判断支援へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">デジコン</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zRUZDbV8tM0tQMVZVZ2EzazRDdEh1bUZGOXBGYnlqVXFfdDVhc0xhZ3JiQXZQSjdKbmtVT1JIeUsxLTZTZUsxLW9KY3BNakVTZW5F?oc=5\" target=\"_blank\">ブルーイノベーション、Elith社と業務提携しインフラ点検の省人化を推進。ドローンが集めた現場データを、AIで判断支援へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">デジコン</font>",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zRUZDbV8tM0tQMVZVZ2EzazRDdEh1bUZGOXBGYnlqVXFfdDVhc0xhZ3JiQXZQSjdKbmtVT1JIeUsxLTZTZUsxLW9KY3BNakVTZW5F?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zRUZDbV8tM0tQMVZVZ2EzazRDdEh1bUZGOXBGYnlqVXFfdDVhc0xhZ3JiQXZQSjdKbmtVT1JIeUsxLTZTZUsxLW9KY3BNakVTZW5F?oc=5",
+      "publishedAt": "2026-12-25T03:02:26.000Z",
+      "source": "デジコン",
       "_feedRegion": "jp",
       "_feedName": "Google News (JP 政策/実証)",
       "_scoring": {
-        "score": 83,
+        "score": 84,
         "categories": [
-          "技術・製品",
+          "市場・資金",
           "政策・インフラ"
         ],
         "breakdown": {
           "required": true,
-          "technology": {
-            "matches": 1,
-            "catScore": 24
+          "market": {
+            "matches": 2,
+            "catScore": 25
           },
           "policy": {
             "matches": 1,
@@ -159,6 +159,80 @@
           },
           "freshness": 5,
           "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "1人で複数のドローンを飛ばす基盤を開発するエアロネクスト、マゼックスと資本業務提携",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE8zMVZtd0xFbWVyYXNBYXhHS1c2ancxbmJJWlF0LVh3a3FBMTlLdWZ3MWpiVkV2NldvMkhzc09fUGRQUkdDR2szalA0VWxRaXBLSkgyajk1WllLY1VSQ0YtMllQcTg2aVlTX2loYg?oc=5\" target=\"_blank\">1人で複数のドローンを飛ばす基盤を開発するエアロネクスト、マゼックスと資本業務提携</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BRIDGE（ブリッジ）</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE8zMVZtd0xFbWVyYXNBYXhHS1c2ancxbmJJWlF0LVh3a3FBMTlLdWZ3MWpiVkV2NldvMkhzc09fUGRQUkdDR2szalA0VWxRaXBLSkgyajk1WllLY1VSQ0YtMllQcTg2aVlTX2loYg?oc=5\" target=\"_blank\">1人で複数のドローンを飛ばす基盤を開発するエアロネクスト、マゼックスと資本業務提携</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BRIDGE（ブリッジ）</font>",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zMVZtd0xFbWVyYXNBYXhHS1c2ancxbmJJWlF0LVh3a3FBMTlLdWZ3MWpiVkV2NldvMkhzc09fUGRQUkdDR2szalA0VWxRaXBLSkgyajk1WllLY1VSQ0YtMllQcTg2aVlTX2loYg?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zMVZtd0xFbWVyYXNBYXhHS1c2ancxbmJJWlF0LVh3a3FBMTlLdWZ3MWpiVkV2NldvMkhzc09fUGRQUkdDR2szalA0VWxRaXBLSkgyajk1WllLY1VSQ0YtMllQcTg2aVlTX2loYg?oc=5",
+      "publishedAt": "2026-12-24T23:25:48.000Z",
+      "source": "BRIDGE（ブリッジ）",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 79,
+        "categories": [
+          "技術・製品",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "market": {
+            "matches": 2,
+            "catScore": 25
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 15,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "医薬品、ドローンで配送 足利・佐野で実証実験 山越え4.5キロを9分",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KUWR1c3AtR2JrZWxwUHZmdFJWbTN0WWNPcDV2TGQ3eF9aUUJoTHl3cmEwUUNqcmYwR18yRlh6a2ROY2NxQUdodU5zVTV6d3lVRjM4?oc=5\" target=\"_blank\">医薬品、ドローンで配送 足利・佐野で実証実験 山越え4.5キロを9分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東京新聞</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KUWR1c3AtR2JrZWxwUHZmdFJWbTN0WWNPcDV2TGQ3eF9aUUJoTHl3cmEwUUNqcmYwR18yRlh6a2ROY2NxQUdodU5zVTV6d3lVRjM4?oc=5\" target=\"_blank\">医薬品、ドローンで配送 足利・佐野で実証実験 山越え4.5キロを9分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東京新聞</font>",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KUWR1c3AtR2JrZWxwUHZmdFJWbTN0WWNPcDV2TGQ3eF9aUUJoTHl3cmEwUUNqcmYwR18yRlh6a2ROY2NxQUdodU5zVTV6d3lVRjM4?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KUWR1c3AtR2JrZWxwUHZmdFJWbTN0WWNPcDV2TGQ3eF9aUUJoTHl3cmEwUUNqcmYwR18yRlh6a2ROY2NxQUdodU5zVTV6d3lVRjM4?oc=5",
+      "publishedAt": "2026-12-24T23:14:10.000Z",
+      "source": "東京新聞",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 78,
+        "categories": [
+          "技術・製品",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 15,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
         },
         "pass": true
       }
@@ -281,79 +355,6 @@
             "multiplier": 0.8
           },
           "freshness": 0,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "スペースX、ウクライナでのスターリンク制限を認める 契約違反のドローン使用あったと",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNTJZVm1fcXNSbEo3d2NBYXFyMUZpZlM3S1Fza21VeXp6VVJoODBWRklqVzB2TjhwSExzcGZmQ0lMQk5QcTVxSms1V3NRMjRCUVJrZzFWRjllTlRfQlRpT9IBZkFVX3lxTFAzaDhGQ1ltX0N5cDNWbXgyZDlqR1FVdTNtVGVsTWdXYU9NX0Uxam9mVjdqb2ZCSlpwRl8tYWJtdVJuck9ZQmhyU2NJVXFROVRqZzlTMmVPdWlHbGJXeXFfVnlKSkRhZw?oc=5\" target=\"_blank\">スペースX、ウクライナでのスターリンク制限を認める 契約違反のドローン使用あったと</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNTJZVm1fcXNSbEo3d2NBYXFyMUZpZlM3S1Fza21VeXp6VVJoODBWRklqVzB2TjhwSExzcGZmQ0lMQk5QcTVxSms1V3NRMjRCUVJrZzFWRjllTlRfQlRpT9IBZkFVX3lxTFAzaDhGQ1ltX0N5cDNWbXgyZDlqR1FVdTNtVGVsTWdXYU9NX0Uxam9mVjdqb2ZCSlpwRl8tYWJtdVJuck9ZQmhyU2NJVXFROVRqZzlTMmVPdWlHbGJXeXFfVnlKSkRhZw?oc=5\" target=\"_blank\">スペースX、ウクライナでのスターリンク制限を認める 契約違反のドローン使用あったと</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNTJZVm1fcXNSbEo3d2NBYXFyMUZpZlM3S1Fza21VeXp6VVJoODBWRklqVzB2TjhwSExzcGZmQ0lMQk5QcTVxSms1V3NRMjRCUVJrZzFWRjllTlRfQlRpT9IBZkFVX3lxTFAzaDhGQ1ltX0N5cDNWbXgyZDlqR1FVdTNtVGVsTWdXYU9NX0Uxam9mVjdqb2ZCSlpwRl8tYWJtdVJuck9ZQmhyU2NJVXFROVRqZzlTMmVPdWlHbGJXeXFfVnlKSkRhZw?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNTJZVm1fcXNSbEo3d2NBYXFyMUZpZlM3S1Fza21VeXp6VVJoODBWRklqVzB2TjhwSExzcGZmQ0lMQk5QcTVxSms1V3NRMjRCUVJrZzFWRjllTlRfQlRpT9IBZkFVX3lxTFAzaDhGQ1ltX0N5cDNWbXgyZDlqR1FVdTNtVGVsTWdXYU9NX0Uxam9mVjdqb2ZCSlpwRl8tYWJtdVJuck9ZQmhyU2NJVXFROVRqZzlTMmVPdWlHbGJXeXFfVnlKSkRhZw?oc=5",
-      "publishedAt": "2026-12-24T03:28:05.000Z",
-      "source": "BBC",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP)",
-      "_scoring": {
-        "score": 73,
-        "categories": [
-          "市場・資金",
-          "事故・事件"
-        ],
-        "breakdown": {
-          "required": true,
-          "market": {
-            "matches": 1,
-            "catScore": 20
-          },
-          "incident": {
-            "matches": 1,
-            "catScore": 28
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 10,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "New EU aviation safety plan targets rising risks, from drone conflicts to battery fires",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVhkYTRIbEs4LU9aUVVyTWJjOWJZa2dXVTlnY2ZoNGZVSVBxRmJLdXBvOXFvMXp6Xzg2N25FNHVlNGVTa3BtdmFSeGFzcGMyRXJCMndMWm44VGdDRXBrMjB6alQ4dDhucjNZdE5zRHIzSVdsT2FRblhROWFRcmhQS0dyNkJTVlN0VVFQNS1DQ3k1MDItbUcxRXowdWVmSWxUYUFyRXpYNnBhZ0F5bzNndEdocmFQSVpzSUU2Z1ZNa0tZSEdQY0Z5V2hGMjhjb01z?oc=5\" target=\"_blank\">New EU aviation safety plan targets rising risks, from drone conflicts to battery fires</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Brussels Times</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVhkYTRIbEs4LU9aUVVyTWJjOWJZa2dXVTlnY2ZoNGZVSVBxRmJLdXBvOXFvMXp6Xzg2N25FNHVlNGVTa3BtdmFSeGFzcGMyRXJCMndMWm44VGdDRXBrMjB6alQ4dDhucjNZdE5zRHIzSVdsT2FRblhROWFRcmhQS0dyNkJTVlN0VVFQNS1DQ3k1MDItbUcxRXowdWVmSWxUYUFyRXpYNnBhZ0F5bzNndEdocmFQSVpzSUU2Z1ZNa0tZSEdQY0Z5V2hGMjhjb01z?oc=5\" target=\"_blank\">New EU aviation safety plan targets rising risks, from drone conflicts to battery fires</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Brussels Times</font>",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVhkYTRIbEs4LU9aUVVyTWJjOWJZa2dXVTlnY2ZoNGZVSVBxRmJLdXBvOXFvMXp6Xzg2N25FNHVlNGVTa3BtdmFSeGFzcGMyRXJCMndMWm44VGdDRXBrMjB6alQ4dDhucjNZdE5zRHIzSVdsT2FRblhROWFRcmhQS0dyNkJTVlN0VVFQNS1DQ3k1MDItbUcxRXowdWVmSWxUYUFyRXpYNnBhZ0F5bzNndEdocmFQSVpzSUU2Z1ZNa0tZSEdQY0Z5V2hGMjhjb01z?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVhkYTRIbEs4LU9aUVVyTWJjOWJZa2dXVTlnY2ZoNGZVSVBxRmJLdXBvOXFvMXp6Xzg2N25FNHVlNGVTa3BtdmFSeGFzcGMyRXJCMndMWm44VGdDRXBrMjB6alQ4dDhucjNZdE5zRHIzSVdsT2FRblhROWFRcmhQS0dyNkJTVlN0VVFQNS1DQ3k1MDItbUcxRXowdWVmSWxUYUFyRXpYNnBhZ0F5bzNndEdocmFQSVpzSUU2Z1ZNa0tZSEdQY0Z5V2hGMjhjb01z?oc=5",
-      "publishedAt": "2026-12-24T20:31:32.000Z",
-      "source": "The Brussels Times",
-      "_feedRegion": "eu",
-      "_feedName": "EASA",
-      "_scoring": {
-        "score": 72,
-        "categories": [
-          "技術・製品",
-          "事故・事件"
-        ],
-        "breakdown": {
-          "required": true,
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "incident": {
-            "matches": 1,
-            "catScore": 28
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 20,
           "titleBonus": 10
         },
         "pass": true
@@ -512,6 +513,43 @@
       }
     },
     {
+      "title": "スペースX、ウクライナでのスターリンク制限を認める 契約違反のドローン使用あったと",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNTJZVm1fcXNSbEo3d2NBYXFyMUZpZlM3S1Fza21VeXp6VVJoODBWRklqVzB2TjhwSExzcGZmQ0lMQk5QcTVxSms1V3NRMjRCUVJrZzFWRjllTlRfQlRpT9IBZkFVX3lxTFAzaDhGQ1ltX0N5cDNWbXgyZDlqR1FVdTNtVGVsTWdXYU9NX0Uxam9mVjdqb2ZCSlpwRl8tYWJtdVJuck9ZQmhyU2NJVXFROVRqZzlTMmVPdWlHbGJXeXFfVnlKSkRhZw?oc=5\" target=\"_blank\">スペースX、ウクライナでのスターリンク制限を認める 契約違反のドローン使用あったと</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNTJZVm1fcXNSbEo3d2NBYXFyMUZpZlM3S1Fza21VeXp6VVJoODBWRklqVzB2TjhwSExzcGZmQ0lMQk5QcTVxSms1V3NRMjRCUVJrZzFWRjllTlRfQlRpT9IBZkFVX3lxTFAzaDhGQ1ltX0N5cDNWbXgyZDlqR1FVdTNtVGVsTWdXYU9NX0Uxam9mVjdqb2ZCSlpwRl8tYWJtdVJuck9ZQmhyU2NJVXFROVRqZzlTMmVPdWlHbGJXeXFfVnlKSkRhZw?oc=5\" target=\"_blank\">スペースX、ウクライナでのスターリンク制限を認める 契約違反のドローン使用あったと</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNTJZVm1fcXNSbEo3d2NBYXFyMUZpZlM3S1Fza21VeXp6VVJoODBWRklqVzB2TjhwSExzcGZmQ0lMQk5QcTVxSms1V3NRMjRCUVJrZzFWRjllTlRfQlRpT9IBZkFVX3lxTFAzaDhGQ1ltX0N5cDNWbXgyZDlqR1FVdTNtVGVsTWdXYU9NX0Uxam9mVjdqb2ZCSlpwRl8tYWJtdVJuck9ZQmhyU2NJVXFROVRqZzlTMmVPdWlHbGJXeXFfVnlKSkRhZw?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNTJZVm1fcXNSbEo3d2NBYXFyMUZpZlM3S1Fza21VeXp6VVJoODBWRklqVzB2TjhwSExzcGZmQ0lMQk5QcTVxSms1V3NRMjRCUVJrZzFWRjllTlRfQlRpT9IBZkFVX3lxTFAzaDhGQ1ltX0N5cDNWbXgyZDlqR1FVdTNtVGVsTWdXYU9NX0Uxam9mVjdqb2ZCSlpwRl8tYWJtdVJuck9ZQmhyU2NJVXFROVRqZzlTMmVPdWlHbGJXeXFfVnlKSkRhZw?oc=5",
+      "publishedAt": "2026-12-24T03:28:05.000Z",
+      "source": "BBC",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 68,
+        "categories": [
+          "市場・資金",
+          "事故・事件"
+        ],
+        "breakdown": {
+          "required": true,
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "incident": {
+            "matches": 1,
+            "catScore": 28
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 5,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
       "title": "スペースX、ウクライナのドローンに衛星網利用｢契約違反｣ 通信制限で",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNC1WRzl5blJ2bXpuZmk5ODhXeUQ1dVFTNGtBX3RpYy1aeTdLSGZ2Y28zSVBpNXEtOEdvUmc3OXk5aXE5dzhvcG9CNk5Ib09IZGNwZGwwT05nclBjRmR6dS1MaFpDRUNKQ1BJSg?oc=5\" target=\"_blank\">スペースX、ウクライナのドローンに衛星網利用｢契約違反｣ 通信制限で</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNC1WRzl5blJ2bXpuZmk5ODhXeUQ1dVFTNGtBX3RpYy1aeTdLSGZ2Y28zSVBpNXEtOEdvUmc3OXk5aXE5dzhvcG9CNk5Ib09IZGNwZGwwT05nclBjRmR6dS1MaFpDRUNKQ1BJSg?oc=5\" target=\"_blank\">スペースX、ウクライナのドローンに衛星網利用｢契約違反｣ 通信制限で</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
@@ -549,6 +587,42 @@
       }
     },
     {
+      "title": "New EU aviation safety plan targets rising risks, from drone conflicts to battery fires",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVhkYTRIbEs4LU9aUVVyTWJjOWJZa2dXVTlnY2ZoNGZVSVBxRmJLdXBvOXFvMXp6Xzg2N25FNHVlNGVTa3BtdmFSeGFzcGMyRXJCMndMWm44VGdDRXBrMjB6alQ4dDhucjNZdE5zRHIzSVdsT2FRblhROWFRcmhQS0dyNkJTVlN0VVFQNS1DQ3k1MDItbUcxRXowdWVmSWxUYUFyRXpYNnBhZ0F5bzNndEdocmFQSVpzSUU2Z1ZNa0tZSEdQY0Z5V2hGMjhjb01z?oc=5\" target=\"_blank\">New EU aviation safety plan targets rising risks, from drone conflicts to battery fires</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Brussels Times</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVhkYTRIbEs4LU9aUVVyTWJjOWJZa2dXVTlnY2ZoNGZVSVBxRmJLdXBvOXFvMXp6Xzg2N25FNHVlNGVTa3BtdmFSeGFzcGMyRXJCMndMWm44VGdDRXBrMjB6alQ4dDhucjNZdE5zRHIzSVdsT2FRblhROWFRcmhQS0dyNkJTVlN0VVFQNS1DQ3k1MDItbUcxRXowdWVmSWxUYUFyRXpYNnBhZ0F5bzNndEdocmFQSVpzSUU2Z1ZNa0tZSEdQY0Z5V2hGMjhjb01z?oc=5\" target=\"_blank\">New EU aviation safety plan targets rising risks, from drone conflicts to battery fires</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Brussels Times</font>",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVhkYTRIbEs4LU9aUVVyTWJjOWJZa2dXVTlnY2ZoNGZVSVBxRmJLdXBvOXFvMXp6Xzg2N25FNHVlNGVTa3BtdmFSeGFzcGMyRXJCMndMWm44VGdDRXBrMjB6alQ4dDhucjNZdE5zRHIzSVdsT2FRblhROWFRcmhQS0dyNkJTVlN0VVFQNS1DQ3k1MDItbUcxRXowdWVmSWxUYUFyRXpYNnBhZ0F5bzNndEdocmFQSVpzSUU2Z1ZNa0tZSEdQY0Z5V2hGMjhjb01z?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVhkYTRIbEs4LU9aUVVyTWJjOWJZa2dXVTlnY2ZoNGZVSVBxRmJLdXBvOXFvMXp6Xzg2N25FNHVlNGVTa3BtdmFSeGFzcGMyRXJCMndMWm44VGdDRXBrMjB6alQ4dDhucjNZdE5zRHIzSVdsT2FRblhROWFRcmhQS0dyNkJTVlN0VVFQNS1DQ3k1MDItbUcxRXowdWVmSWxUYUFyRXpYNnBhZ0F5bzNndEdocmFQSVpzSUU2Z1ZNa0tZSEdQY0Z5V2hGMjhjb01z?oc=5",
+      "publishedAt": "2026-12-24T21:36:13.000Z",
+      "source": "The Brussels Times",
+      "_feedRegion": "eu",
+      "_feedName": "EASA",
+      "_scoring": {
+        "score": 67,
+        "categories": [
+          "技術・製品",
+          "事故・事件"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "incident": {
+            "matches": 1,
+            "catScore": 28
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 15,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
       "title": "Auterion、1億5,000万ドルのシリーズC資金調達を実施。複数社ドローンを単一部隊化するOS開発へ",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UaGcydFVzbTZRb3JtSlgwU1RXVl9FcE81TjFodmdrT2RWOEZZMTNxM0psNUt4LWExZEtjc0FXa1dRaTBVbERMUW5Md3dNaG9KNU9wWjRaN0xDVEE?oc=5\" target=\"_blank\">Auterion、1億5,000万ドルのシリーズC資金調達を実施。複数社ドローンを単一部隊化するOS開発へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UaGcydFVzbTZRb3JtSlgwU1RXVl9FcE81TjFodmdrT2RWOEZZMTNxM0psNUt4LWExZEtjc0FXa1dRaTBVbERMUW5Md3dNaG9KNU9wWjRaN0xDVEE?oc=5\" target=\"_blank\">Auterion、1億5,000万ドルのシリーズC資金調達を実施。複数社ドローンを単一部隊化するOS開発へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
@@ -579,6 +653,38 @@
             "multiplier": 0.8
           },
           "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "NASA、月面ドローンミッション「MoonFall」の設計を完了。2028年に3機の推進式ドローンで月の南極を偵察へ",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BaEtsOTFiV2dVcXpwTEp5dmRJS09SeUlyVUJ0UHYwREVjVFdzZl9mMlV6R0U1T2N0cHBBcjNwYlJxV3FrN0UyOG4tTHVWU19FWi10Q2daSHd3bzQ?oc=5\" target=\"_blank\">NASA、月面ドローンミッション「MoonFall」の設計を完了。2028年に3機の推進式ドローンで月の南極を偵察へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BaEtsOTFiV2dVcXpwTEp5dmRJS09SeUlyVUJ0UHYwREVjVFdzZl9mMlV6R0U1T2N0cHBBcjNwYlJxV3FrN0UyOG4tTHVWU19FWi10Q2daSHd3bzQ?oc=5\" target=\"_blank\">NASA、月面ドローンミッション「MoonFall」の設計を完了。2028年に3機の推進式ドローンで月の南極を偵察へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BaEtsOTFiV2dVcXpwTEp5dmRJS09SeUlyVUJ0UHYwREVjVFdzZl9mMlV6R0U1T2N0cHBBcjNwYlJxV3FrN0UyOG4tTHVWU19FWi10Q2daSHd3bzQ?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BaEtsOTFiV2dVcXpwTEp5dmRJS09SeUlyVUJ0UHYwREVjVFdzZl9mMlV6R0U1T2N0cHBBcjNwYlJxV3FrN0UyOG4tTHVWU19FWi10Q2daSHd3bzQ?oc=5",
+      "publishedAt": "2026-12-25T02:35:43.000Z",
+      "source": "DRONE.jp",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP ドローン専門)",
+      "_scoring": {
+        "score": 64,
+        "categories": [
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 20,
           "titleBonus": 10,
           "jpRegionBonus": 15
         },
@@ -660,43 +766,6 @@
       }
     },
     {
-      "title": "スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に1万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌 (WEB CARTOP)",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に1万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌 (WEB CARTOP)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に1万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌 (WEB CARTOP)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5",
-      "publishedAt": "2026-12-19T04:10:01.000Z",
-      "source": "Yahoo!ニュース",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP 事業者/実装)",
-      "_scoring": {
-        "score": 63,
-        "categories": [
-          "技術・製品",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 0,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
       "title": "スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に１万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌（WEB CARTOP） | 自動車情報・ニュース",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFRQlQxdzk5MnM3Y1llQmNaZmhsQ1dVdmFOcXA4WXVQbGtlaV9WcGxwZTVhNEJIbFNhZXhIZGtnVGkxM3YwX1ljWFNGczJ0NDFERm1Xb0dLb3dpUjdtRnlFYjRUMlVpTnE2cGt3bDlqbXRnNGgycDEyYzZTWjhnODk0TS1Yblkx?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に１万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌（WEB CARTOP） | 自動車情報・ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFRQlQxdzk5MnM3Y1llQmNaZmhsQ1dVdmFOcXA4WXVQbGtlaV9WcGxwZTVhNEJIbFNhZXhIZGtnVGkxM3YwX1ljWFNGczJ0NDFERm1Xb0dLb3dpUjdtRnlFYjRUMlVpTnE2cGt3bDlqbXRnNGgycDEyYzZTWjhnODk0TS1Yblkx?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に１万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌（WEB CARTOP） | 自動車情報・ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
@@ -734,20 +803,57 @@
       }
     },
     {
-      "title": "Checkride107 Shows Part 107 Students and Instructors Where They Stand Before the FAA Drone Pilot Exam",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2kxXy1DUm1lUWdkUGRIZFdselplR0R5ZXBYNUNsNHZteXpaX2N3TktoWkhBWl80cm8ybks1UFpqWkR5UUZVX1FPcldRLVF5UTF1RTNlTnRpa1ZhUzVFVGhDRkJCemtSR0pKdGhnZk91M3l5aS15LTl6WkRQNmYtdmEweU1nX3JTMmNvRG90dlRTQVFlemk5UGxQMll6SlFmVnU3V3F2Njh5VjZYQ3JuTmYzX2J0SVdYbkJTWVpWbFFvVDl1eUZzM3JneU1xRjBqc0ZMQWUtb3g5a0pJM29kSzFxalFHdw?oc=5\" target=\"_blank\">Checkride107 Shows Part 107 Students and Instructors Where They Stand Before the FAA Drone Pilot Exam</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Detroit Free Press</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2kxXy1DUm1lUWdkUGRIZFdselplR0R5ZXBYNUNsNHZteXpaX2N3TktoWkhBWl80cm8ybks1UFpqWkR5UUZVX1FPcldRLVF5UTF1RTNlTnRpa1ZhUzVFVGhDRkJCemtSR0pKdGhnZk91M3l5aS15LTl6WkRQNmYtdmEweU1nX3JTMmNvRG90dlRTQVFlemk5UGxQMll6SlFmVnU3V3F2Njh5VjZYQ3JuTmYzX2J0SVdYbkJTWVpWbFFvVDl1eUZzM3JneU1xRjBqc0ZMQWUtb3g5a0pJM29kSzFxalFHdw?oc=5\" target=\"_blank\">Checkride107 Shows Part 107 Students and Instructors Where They Stand Before the FAA Drone Pilot Exam</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Detroit Free Press</font>",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2kxXy1DUm1lUWdkUGRIZFdselplR0R5ZXBYNUNsNHZteXpaX2N3TktoWkhBWl80cm8ybks1UFpqWkR5UUZVX1FPcldRLVF5UTF1RTNlTnRpa1ZhUzVFVGhDRkJCemtSR0pKdGhnZk91M3l5aS15LTl6WkRQNmYtdmEweU1nX3JTMmNvRG90dlRTQVFlemk5UGxQMll6SlFmVnU3V3F2Njh5VjZYQ3JuTmYzX2J0SVdYbkJTWVpWbFFvVDl1eUZzM3JneU1xRjBqc0ZMQWUtb3g5a0pJM29kSzFxalFHdw?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2kxXy1DUm1lUWdkUGRIZFdselplR0R5ZXBYNUNsNHZteXpaX2N3TktoWkhBWl80cm8ybks1UFpqWkR5UUZVX1FPcldRLVF5UTF1RTNlTnRpa1ZhUzVFVGhDRkJCemtSR0pKdGhnZk91M3l5aS15LTl6WkRQNmYtdmEweU1nX3JTMmNvRG90dlRTQVFlemk5UGxQMll6SlFmVnU3V3F2Njh5VjZYQ3JuTmYzX2J0SVdYbkJTWVpWbFFvVDl1eUZzM3JneU1xRjBqc0ZMQWUtb3g5a0pJM29kSzFxalFHdw?oc=5",
-      "publishedAt": "2026-12-15T18:31:18.000Z",
-      "source": "Detroit Free Press",
+      "title": "スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に1万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌 (WEB CARTOP)",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に1万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌 (WEB CARTOP)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5\" target=\"_blank\">スズキが「空飛ぶクルマ」と「軽サイズ自動運転EV」を本気で量産へ！ 2040年に1万機規模を目標に“小・少・軽・短・美”で挑む次世代インフラの全貌 (WEB CARTOP)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0tDdUttdlVGYnQ4QXhobV9YaF93QU1raU96cmhBTk1zSUVDaThBRWN5LVl0Z0tyLXNUVVlpd0JfOUdLSnBrV21QUVFwVjFiMHFxdVVJT0RsVUc3bEh0Wld4dC13dGJTdnFNZHhyZ2E4NVlKekltcEhnaXFjUWVINWZvS2JfUF9ibWJDMExn?oc=5",
+      "publishedAt": "2026-12-19T04:10:01.000Z",
+      "source": "Yahoo!ニュース",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 事業者/実装)",
+      "_scoring": {
+        "score": 63,
+        "categories": [
+          "技術・製品",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "Ondas Rises 8.7% on FAA Multi-Drone Waiver and Sector Defense Momentum",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlemZvanFiallBUmlTQmpDejNyWjdVZkkxdzBxRUtKaHpXVnRyZlZfZ0dtem52STBMb2VhVmFNTFlVV3BRVjZ3cDRyLUIwaVQtQl9Pc2RJdEhHZkJ4UWM4NG1B?oc=5\" target=\"_blank\">Ondas Rises 8.7% on FAA Multi-Drone Waiver and Sector Defense Momentum</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">재경일보</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlemZvanFiallBUmlTQmpDejNyWjdVZkkxdzBxRUtKaHpXVnRyZlZfZ0dtem52STBMb2VhVmFNTFlVV3BRVjZ3cDRyLUIwaVQtQl9Pc2RJdEhHZkJ4UWM4NG1B?oc=5\" target=\"_blank\">Ondas Rises 8.7% on FAA Multi-Drone Waiver and Sector Defense Momentum</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">재경일보</font>",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlemZvanFiallBUmlTQmpDejNyWjdVZkkxdzBxRUtKaHpXVnRyZlZfZ0dtem52STBMb2VhVmFNTFlVV3BRVjZ3cDRyLUIwaVQtQl9Pc2RJdEhHZkJ4UWM4NG1B?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlemZvanFiallBUmlTQmpDejNyWjdVZkkxdzBxRUtKaHpXVnRyZlZfZ0dtem52STBMb2VhVmFNTFlVV3BRVjZ3cDRyLUIwaVQtQl9Pc2RJdEhHZkJ4UWM4NG1B?oc=5",
+      "publishedAt": "2026-12-17T15:25:00.000Z",
+      "source": "재경일보",
       "_feedRegion": "us",
       "_feedName": "FAA",
       "_scoring": {
         "score": 61,
         "categories": [
           "規制・政策",
-          "技術・製品"
+          "政策・インフラ"
         ],
         "breakdown": {
           "required": true,
@@ -755,7 +861,7 @@
             "matches": 2,
             "catScore": 40
           },
-          "technology": {
+          "policy": {
             "matches": 1,
             "catScore": 24
           },
@@ -880,6 +986,70 @@
       }
     },
     {
+      "title": "インフラ点検のドローン拠点で、茂みのヒグマを発見。KDDIスマートドローン、北海道で常設ドローンポートによるクマの定期パトロールを推進",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlV1lQVHhrX09XMnd0T1JMU19NQVo3T1dackNOMjJvWUdDTHNIZzNzRlNibDJZOXhuVjVLb2VHRmhsV1JCN1FabjVsTm5XX0Z4QVhz?oc=5\" target=\"_blank\">インフラ点検のドローン拠点で、茂みのヒグマを発見。KDDIスマートドローン、北海道で常設ドローンポートによるクマの定期パトロールを推進</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">デジコン</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlV1lQVHhrX09XMnd0T1JMU19NQVo3T1dackNOMjJvWUdDTHNIZzNzRlNibDJZOXhuVjVLb2VHRmhsV1JCN1FabjVsTm5XX0Z4QVhz?oc=5\" target=\"_blank\">インフラ点検のドローン拠点で、茂みのヒグマを発見。KDDIスマートドローン、北海道で常設ドローンポートによるクマの定期パトロールを推進</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">デジコン</font>",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlV1lQVHhrX09XMnd0T1JMU19NQVo3T1dackNOMjJvWUdDTHNIZzNzRlNibDJZOXhuVjVLb2VHRmhsV1JCN1FabjVsTm5XX0Z4QVhz?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlV1lQVHhrX09XMnd0T1JMU19NQVo3T1dackNOMjJvWUdDTHNIZzNzRlNibDJZOXhuVjVLb2VHRmhsV1JCN1FabjVsTm5XX0Z4QVhz?oc=5",
+      "publishedAt": "2026-12-25T02:02:24.000Z",
+      "source": "デジコン",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 59,
+        "categories": [
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 15,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "NASA、月面を跳んで移動するドローンの設計完了 1機当たり約5kmの移動目指す",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kcG9CbV9hT3c2T0ZhQmRmYkwzZF8zR1Y0V2hLRTFhemNtTkh3dy04ZXFYTWRab2N6U2VabklaUlloRzMyY0ZSZGdybll6UEI5Zmc?oc=5\" target=\"_blank\">NASA、月面を跳んで移動するドローンの設計完了 1機当たり約5kmの移動目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNET Japan</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kcG9CbV9hT3c2T0ZhQmRmYkwzZF8zR1Y0V2hLRTFhemNtTkh3dy04ZXFYTWRab2N6U2VabklaUlloRzMyY0ZSZGdybll6UEI5Zmc?oc=5\" target=\"_blank\">NASA、月面を跳んで移動するドローンの設計完了 1機当たり約5kmの移動目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNET Japan</font>",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kcG9CbV9hT3c2T0ZhQmRmYkwzZF8zR1Y0V2hLRTFhemNtTkh3dy04ZXFYTWRab2N6U2VabklaUlloRzMyY0ZSZGdybll6UEI5Zmc?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kcG9CbV9hT3c2T0ZhQmRmYkwzZF8zR1Y0V2hLRTFhemNtTkh3dy04ZXFYTWRab2N6U2VabklaUlloRzMyY0ZSZGdybll6UEI5Zmc?oc=5",
+      "publishedAt": "2026-12-24T23:15:00.000Z",
+      "source": "CNET Japan",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 59,
+        "categories": [
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 15,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
       "title": "Cyberhawk secures nationwide FAA waiver to operate four inspection drones per pilot",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmI3Z2ZVSXVsdkh5RzdncndYcXVlSVhwYlZZQXRSVXZkREZacENNZVlPQ0N2bFFnbUFfUXdMUlFCT3owbEctMHdnMGc1MzdHd29hcE5XSzUydXZvc25NZGdaVG5xT0Y3dUpwbktic2RsNUpaellMOEV2OHVRS3I0MWZKa2lWSjllakNOSzhzOE1iRTR2TUlmTktYbUc2Sk1JalBIeFJaa0VYRVBJOG5JY2tMdGtlM0thcUpxa1ZSc2R4T0xKNGI3dktSX1g?oc=5\" target=\"_blank\">Cyberhawk secures nationwide FAA waiver to operate four inspection drones per pilot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmI3Z2ZVSXVsdkh5RzdncndYcXVlSVhwYlZZQXRSVXZkREZacENNZVlPQ0N2bFFnbUFfUXdMUlFCT3owbEctMHdnMGc1MzdHd29hcE5XSzUydXZvc25NZGdaVG5xT0Y3dUpwbktic2RsNUpaellMOEV2OHVRS3I0MWZKa2lWSjllakNOSzhzOE1iRTR2TUlmTktYbUc2Sk1JalBIeFJaa0VYRVBJOG5JY2tMdGtlM0thcUpxa1ZSc2R4T0xKNGI3dktSX1g?oc=5\" target=\"_blank\">Cyberhawk secures nationwide FAA waiver to operate four inspection drones per pilot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
@@ -916,37 +1086,6 @@
       }
     },
     {
-      "title": "FAA’s Part 108 Drone Rule Clears White House Review",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1VeHNvR2tEb01WaHViaFpDNnhZelJ0WnlPaVlkZWJUTnJoTU1XNjREWmxsSndjN1pZempVelhmenY2YXJ5WS1mb2laczRjbTI5WFVzdk1fd2Nfc3pqYUFDSlhLN0FRSVpFMGVWMlEwYXlzVVBjR0E?oc=5\" target=\"_blank\">FAA’s Part 108 Drone Rule Clears White House Review</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AVweb</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1VeHNvR2tEb01WaHViaFpDNnhZelJ0WnlPaVlkZWJUTnJoTU1XNjREWmxsSndjN1pZempVelhmenY2YXJ5WS1mb2laczRjbTI5WFVzdk1fd2Nfc3pqYUFDSlhLN0FRSVpFMGVWMlEwYXlzVVBjR0E?oc=5\" target=\"_blank\">FAA’s Part 108 Drone Rule Clears White House Review</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AVweb</font>",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VeHNvR2tEb01WaHViaFpDNnhZelJ0WnlPaVlkZWJUTnJoTU1XNjREWmxsSndjN1pZempVelhmenY2YXJ5WS1mb2laczRjbTI5WFVzdk1fd2Nfc3pqYUFDSlhLN0FRSVpFMGVWMlEwYXlzVVBjR0E?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VeHNvR2tEb01WaHViaFpDNnhZelJ0WnlPaVlkZWJUTnJoTU1XNjREWmxsSndjN1pZempVelhmenY2YXJ5WS1mb2laczRjbTI5WFVzdk1fd2Nfc3pqYUFDSlhLN0FRSVpFMGVWMlEwYXlzVVBjR0E?oc=5",
-      "publishedAt": "2026-12-24T16:54:39.000Z",
-      "source": "AVweb",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 57,
-        "categories": [
-          "規制・政策"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 2,
-            "catScore": 40
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 15,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
       "title": "Meridian Police report 4 encounters with Amazon delivery drones to FAA",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFNVTXZqdnN3RmlwaklfLXcwMGF0VWpZOU82MGxYR2hzYWMtQmsxOUlNdVJyakZGZWpRT1VLUzZKZE5YUTRNUXY2YlBlczhCcl9acExxZ096OVZ1Y3RFVUN1azIxVWsyUnhBVUJBWWY1WkJZY3B4RnNBbUdBTmFGVGt6ZEZPNW50bnBjbl9pMGNDeC1neUtFQldCcEZLRnJTM3c?oc=5\" target=\"_blank\">Meridian Police report 4 encounters with Amazon delivery drones to FAA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Idaho News 6</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFNVTXZqdnN3RmlwaklfLXcwMGF0VWpZOU82MGxYR2hzYWMtQmsxOUlNdVJyakZGZWpRT1VLUzZKZE5YUTRNUXY2YlBlczhCcl9acExxZ096OVZ1Y3RFVUN1azIxVWsyUnhBVUJBWWY1WkJZY3B4RnNBbUdBTmFGVGt6ZEZPNW50bnBjbl9pMGNDeC1neUtFQldCcEZLRnJTM3c?oc=5\" target=\"_blank\">Meridian Police report 4 encounters with Amazon delivery drones to FAA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Idaho News 6</font>",
@@ -977,141 +1116,6 @@
             "multiplier": 0.8
           },
           "freshness": 2,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "Sheriff: 300 Amazon Drone Flights a Day Expected, Complaints to FAA",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3lCQVl5Y2VuVVZGTDdmUWtFZU1Mc0t0UzNRSTEzUmNIbjg5amMwM3A1TmZSU3J1cGtaUS1YenhrYlp1S2U1ODVXVHZ4aDJ1dk1telpDaDM1NVd3NVJVX1N3aGlNN3pIMkZUUHdQTTlmY3p0azRBSUh6OXJYQzJtTkFtNlVIbmNobnlGX05JR1hFdUE?oc=5\" target=\"_blank\">Sheriff: 300 Amazon Drone Flights a Day Expected, Complaints to FAA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DroneXL</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3lCQVl5Y2VuVVZGTDdmUWtFZU1Mc0t0UzNRSTEzUmNIbjg5amMwM3A1TmZSU3J1cGtaUS1YenhrYlp1S2U1ODVXVHZ4aDJ1dk1telpDaDM1NVd3NVJVX1N3aGlNN3pIMkZUUHdQTTlmY3p0azRBSUh6OXJYQzJtTkFtNlVIbmNobnlGX05JR1hFdUE?oc=5\" target=\"_blank\">Sheriff: 300 Amazon Drone Flights a Day Expected, Complaints to FAA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DroneXL</font>",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3lCQVl5Y2VuVVZGTDdmUWtFZU1Mc0t0UzNRSTEzUmNIbjg5amMwM3A1TmZSU3J1cGtaUS1YenhrYlp1S2U1ODVXVHZ4aDJ1dk1telpDaDM1NVd3NVJVX1N3aGlNN3pIMkZUUHdQTTlmY3p0azRBSUh6OXJYQzJtTkFtNlVIbmNobnlGX05JR1hFdUE?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3lCQVl5Y2VuVVZGTDdmUWtFZU1Mc0t0UzNRSTEzUmNIbjg5amMwM3A1TmZSU3J1cGtaUS1YenhrYlp1S2U1ODVXVHZ4aDJ1dk1telpDaDM1NVd3NVJVX1N3aGlNN3pIMkZUUHdQTTlmY3p0azRBSUh6OXJYQzJtTkFtNlVIbmNobnlGX05JR1hFdUE?oc=5",
-      "publishedAt": "2026-12-24T22:14:00.000Z",
-      "source": "DroneXL",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 56,
-        "categories": [
-          "規制・政策"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 20,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "空飛ぶクルマを活用した新たな観光の価値の創出",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dacGROckRfT2YxRUlJMmc4cTZQMlFJRllCS3I0WmRUaDJ5VzhDdFBvZXdOY1FPT1pPd0IyY1ZKcVVGRW0tSTVSeHJrZzRYcm5IdkMwdk9UekV4R1piYmdfZEF1MFVTSlZwd21vYzhhbU9OTUExcEZULUJiUUlRRmtfMHVqd25tM0VBWHF3?oc=5\" target=\"_blank\">空飛ぶクルマを活用した新たな観光の価値の創出</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">国土交通省</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dacGROckRfT2YxRUlJMmc4cTZQMlFJRllCS3I0WmRUaDJ5VzhDdFBvZXdOY1FPT1pPd0IyY1ZKcVVGRW0tSTVSeHJrZzRYcm5IdkMwdk9UekV4R1piYmdfZEF1MFVTSlZwd21vYzhhbU9OTUExcEZULUJiUUlRRmtfMHVqd25tM0VBWHF3?oc=5\" target=\"_blank\">空飛ぶクルマを活用した新たな観光の価値の創出</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">国土交通省</font>",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dacGROckRfT2YxRUlJMmc4cTZQMlFJRllCS3I0WmRUaDJ5VzhDdFBvZXdOY1FPT1pPd0IyY1ZKcVVGRW0tSTVSeHJrZzRYcm5IdkMwdk9UekV4R1piYmdfZEF1MFVTSlZwd21vYzhhbU9OTUExcEZULUJiUUlRRmtfMHVqd25tM0VBWHF3?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dacGROckRfT2YxRUlJMmc4cTZQMlFJRllCS3I0WmRUaDJ5VzhDdFBvZXdOY1FPT1pPd0IyY1ZKcVVGRW0tSTVSeHJrZzRYcm5IdkMwdk9UekV4R1piYmdfZEF1MFVTSlZwd21vYzhhbU9OTUExcEZULUJiUUlRRmtfMHVqd25tM0VBWHF3?oc=5",
-      "publishedAt": "2026-12-23T14:35:04.000Z",
-      "source": "国土交通省",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP)",
-      "_scoring": {
-        "score": 56,
-        "categories": [
-          "規制・政策"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 5,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones — 347 DroneAware nodes log 63,000+ detections posted to publicly available live maps",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5AJBVV95cUxOV3Q4Vmo4Qkc4WHBzbTJjUFhUUEdCM2NZd19oYWNKQWZKRFduT2F0THBwekdrOVlwZzBXRlZ3WE02a2E5aVg5YU5tRzB6cWVObENER3RPNmpERHFtUjlQNWxHV0RBamtoZnZwbkFEVTlqbTJScGF6bUpnV0FCRXBHQk9JYkl2TGRmR3d0Y19Eb0MzMFNkTmxQVUo2OVNaaXhNU0xFSE5VYVoyMGFCd1ZIdEJMUWVzeGRNRGFIc0Y3MjByX2dWZmZ2anBLMVRpdUd6S1g3ZWpxNEcwRFFmSmI5UnFpNEdkTHJDNFRFTnl3OHRMNnZubXY4bjhXUGdiUDBvcFRJMVdYQ3A2N0JERVMyeUNHcFpWZWh1d2lBNF80VGR2VmJWSk9GcG4xZ2c0bFVlT3dCXzB4dEMteUt0TFNnbXU1VkQ2V3JmZk4tSjVQQ3pyeEh4bm9NVnZJamQ3UDVkOVVuSQ?oc=5\" target=\"_blank\">FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones — 347 DroneAware nodes log 63,000+ detections posted to publicly available live maps</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tom's Hardware</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMi5AJBVV95cUxOV3Q4Vmo4Qkc4WHBzbTJjUFhUUEdCM2NZd19oYWNKQWZKRFduT2F0THBwekdrOVlwZzBXRlZ3WE02a2E5aVg5YU5tRzB6cWVObENER3RPNmpERHFtUjlQNWxHV0RBamtoZnZwbkFEVTlqbTJScGF6bUpnV0FCRXBHQk9JYkl2TGRmR3d0Y19Eb0MzMFNkTmxQVUo2OVNaaXhNU0xFSE5VYVoyMGFCd1ZIdEJMUWVzeGRNRGFIc0Y3MjByX2dWZmZ2anBLMVRpdUd6S1g3ZWpxNEcwRFFmSmI5UnFpNEdkTHJDNFRFTnl3OHRMNnZubXY4bjhXUGdiUDBvcFRJMVdYQ3A2N0JERVMyeUNHcFpWZWh1d2lBNF80VGR2VmJWSk9GcG4xZ2c0bFVlT3dCXzB4dEMteUt0TFNnbXU1VkQ2V3JmZk4tSjVQQ3pyeEh4bm9NVnZJamQ3UDVkOVVuSQ?oc=5\" target=\"_blank\">FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones — 347 DroneAware nodes log 63,000+ detections posted to publicly available live maps</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tom's Hardware</font>",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOV3Q4Vmo4Qkc4WHBzbTJjUFhUUEdCM2NZd19oYWNKQWZKRFduT2F0THBwekdrOVlwZzBXRlZ3WE02a2E5aVg5YU5tRzB6cWVObENER3RPNmpERHFtUjlQNWxHV0RBamtoZnZwbkFEVTlqbTJScGF6bUpnV0FCRXBHQk9JYkl2TGRmR3d0Y19Eb0MzMFNkTmxQVUo2OVNaaXhNU0xFSE5VYVoyMGFCd1ZIdEJMUWVzeGRNRGFIc0Y3MjByX2dWZmZ2anBLMVRpdUd6S1g3ZWpxNEcwRFFmSmI5UnFpNEdkTHJDNFRFTnl3OHRMNnZubXY4bjhXUGdiUDBvcFRJMVdYQ3A2N0JERVMyeUNHcFpWZWh1d2lBNF80VGR2VmJWSk9GcG4xZ2c0bFVlT3dCXzB4dEMteUt0TFNnbXU1VkQ2V3JmZk4tSjVQQ3pyeEh4bm9NVnZJamQ3UDVkOVVuSQ?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOV3Q4Vmo4Qkc4WHBzbTJjUFhUUEdCM2NZd19oYWNKQWZKRFduT2F0THBwekdrOVlwZzBXRlZ3WE02a2E5aVg5YU5tRzB6cWVObENER3RPNmpERHFtUjlQNWxHV0RBamtoZnZwbkFEVTlqbTJScGF6bUpnV0FCRXBHQk9JYkl2TGRmR3d0Y19Eb0MzMFNkTmxQVUo2OVNaaXhNU0xFSE5VYVoyMGFCd1ZIdEJMUWVzeGRNRGFIc0Y3MjByX2dWZmZ2anBLMVRpdUd6S1g3ZWpxNEcwRFFmSmI5UnFpNEdkTHJDNFRFTnl3OHRMNnZubXY4bjhXUGdiUDBvcFRJMVdYQ3A2N0JERVMyeUNHcFpWZWh1d2lBNF80VGR2VmJWSk9GcG4xZ2c0bFVlT3dCXzB4dEMteUt0TFNnbXU1VkQ2V3JmZk4tSjVQQ3pyeEh4bm9NVnZJamQ3UDVkOVVuSQ?oc=5",
-      "publishedAt": "2026-12-12T08:00:00.000Z",
-      "source": "Tom's Hardware",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 55,
-        "categories": [
-          "規制・政策",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 0,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNallVUUdLSENHR3BURmNYTGtyVHdBakM4S0VkQ2NXLU81S0Z0U3ZxQWFRUko1MW9US3pIVnpJT2pIOHdnSFA1ZHJRZUcxOEw5VXFhSzJJUzZjOXk2emRQVUJsOXBRcDdrcHRieWxHc2p0QXNYMXc0OGpyQWxlVlBPV1NqOW9vMzAwMUY3STZsUG15Ql9YWk9yaFhZVE9EQmNiRkctX0FwZGY0VVlkMEhFLWxJTVRpY01H?oc=5\" target=\"_blank\">Noise complaints soar as delivery drones reach more US cities, FAA data shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ars Technica</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNallVUUdLSENHR3BURmNYTGtyVHdBakM4S0VkQ2NXLU81S0Z0U3ZxQWFRUko1MW9US3pIVnpJT2pIOHdnSFA1ZHJRZUcxOEw5VXFhSzJJUzZjOXk2emRQVUJsOXBRcDdrcHRieWxHc2p0QXNYMXc0OGpyQWxlVlBPV1NqOW9vMzAwMUY3STZsUG15Ql9YWk9yaFhZVE9EQmNiRkctX0FwZGY0VVlkMEhFLWxJTVRpY01H?oc=5\" target=\"_blank\">Noise complaints soar as delivery drones reach more US cities, FAA data shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ars Technica</font>",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNallVUUdLSENHR3BURmNYTGtyVHdBakM4S0VkQ2NXLU81S0Z0U3ZxQWFRUko1MW9US3pIVnpJT2pIOHdnSFA1ZHJRZUcxOEw5VXFhSzJJUzZjOXk2emRQVUJsOXBRcDdrcHRieWxHc2p0QXNYMXc0OGpyQWxlVlBPV1NqOW9vMzAwMUY3STZsUG15Ql9YWk9yaFhZVE9EQmNiRkctX0FwZGY0VVlkMEhFLWxJTVRpY01H?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNallVUUdLSENHR3BURmNYTGtyVHdBakM4S0VkQ2NXLU81S0Z0U3ZxQWFRUko1MW9US3pIVnpJT2pIOHdnSFA1ZHJRZUcxOEw5VXFhSzJJUzZjOXk2emRQVUJsOXBRcDdrcHRieWxHc2p0QXNYMXc0OGpyQWxlVlBPV1NqOW9vMzAwMUY3STZsUG15Ql9YWk9yaFhZVE9EQmNiRkctX0FwZGY0VVlkMEhFLWxJTVRpY01H?oc=5",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "source": "Ars Technica",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 55,
-        "categories": [
-          "規制・政策",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 0,
           "titleBonus": 10
         },
         "pass": true
