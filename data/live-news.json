@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T02:14:57.682Z",
-  "rawCount": 702,
+  "generatedAt": "2026-12-29T10:38:55.971Z",
+  "rawCount": 698,
   "articles": [
     {
       "title": "US DOT launches USD 9 million drone infrastructure inspection grant programme",
@@ -13,7 +13,7 @@
       "_feedRegion": "global",
       "_feedName": "Google News (Global)",
       "_scoring": {
-        "score": 83,
+        "score": 78,
         "categories": [
           "技術・製品",
           "市場・資金",
@@ -37,7 +37,7 @@
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 15,
+          "freshness": 10,
           "titleBonus": 10
         },
         "pass": true
@@ -291,43 +291,6 @@
       "source": "毎日新聞",
       "_feedRegion": "jp",
       "_feedName": "Google News (JP 政策/実証)",
-      "_scoring": {
-        "score": 70,
-        "categories": [
-          "規制・政策",
-          "技術・製品"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 0,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "eve autonomyとブリヂストン、レベル4の自動運転技術と次世代タイヤ「AirFree」の組み合わせによる価値検証を推進",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZ01DQ2U0eVdmMldmbWxHWW10MnZpdXFJRUo3MGlMYm4yRWlPVFFQQWFoeklyV3BPdGlwVlVLZmhmZlJnOFBEazJHejlZQkhiTmJkZVR6b1pRclU?oc=5\" target=\"_blank\">eve autonomyとブリヂストン、レベル4の自動運転技術と次世代タイヤ「AirFree」の組み合わせによる価値検証を推進</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZ01DQ2U0eVdmMldmbWxHWW10MnZpdXFJRUo3MGlMYm4yRWlPVFFQQWFoeklyV3BPdGlwVlVLZmhmZlJnOFBEazJHejlZQkhiTmJkZVR6b1pRclU?oc=5\" target=\"_blank\">eve autonomyとブリヂストン、レベル4の自動運転技術と次世代タイヤ「AirFree」の組み合わせによる価値検証を推進</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZ01DQ2U0eVdmMldmbWxHWW10MnZpdXFJRUo3MGlMYm4yRWlPVFFQQWFoeklyV3BPdGlwVlVLZmhmZlJnOFBEazJHejlZQkhiTmJkZVR6b1pRclU?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZ01DQ2U0eVdmMldmbWxHWW10MnZpdXFJRUo3MGlMYm4yRWlPVFFQQWFoeklyV3BPdGlwVlVLZmhmZlJnOFBEazJHejlZQkhiTmJkZVR6b1pRclU?oc=5",
-      "publishedAt": "2026-10-30T07:00:00.000Z",
-      "source": "DRONE.jp",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP ドローン専門)",
       "_scoring": {
         "score": 70,
         "categories": [
@@ -804,6 +767,42 @@
       }
     },
     {
+      "title": "Checkride107 Shows Part 107 Students and Instructors Where They Stand Before the FAA Drone Pilot Exam",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2kxXy1DUm1lUWdkUGRIZFdselplR0R5ZXBYNUNsNHZteXpaX2N3TktoWkhBWl80cm8ybks1UFpqWkR5UUZVX1FPcldRLVF5UTF1RTNlTnRpa1ZhUzVFVGhDRkJCemtSR0pKdGhnZk91M3l5aS15LTl6WkRQNmYtdmEweU1nX3JTMmNvRG90dlRTQVFlemk5UGxQMll6SlFmVnU3V3F2Njh5VjZYQ3JuTmYzX2J0SVdYbkJTWVpWbFFvVDl1eUZzM3JneU1xRjBqc0ZMQWUtb3g5a0pJM29kSzFxalFHdw?oc=5\" target=\"_blank\">Checkride107 Shows Part 107 Students and Instructors Where They Stand Before the FAA Drone Pilot Exam</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Detroit Free Press</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2kxXy1DUm1lUWdkUGRIZFdselplR0R5ZXBYNUNsNHZteXpaX2N3TktoWkhBWl80cm8ybks1UFpqWkR5UUZVX1FPcldRLVF5UTF1RTNlTnRpa1ZhUzVFVGhDRkJCemtSR0pKdGhnZk91M3l5aS15LTl6WkRQNmYtdmEweU1nX3JTMmNvRG90dlRTQVFlemk5UGxQMll6SlFmVnU3V3F2Njh5VjZYQ3JuTmYzX2J0SVdYbkJTWVpWbFFvVDl1eUZzM3JneU1xRjBqc0ZMQWUtb3g5a0pJM29kSzFxalFHdw?oc=5\" target=\"_blank\">Checkride107 Shows Part 107 Students and Instructors Where They Stand Before the FAA Drone Pilot Exam</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Detroit Free Press</font>",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2kxXy1DUm1lUWdkUGRIZFdselplR0R5ZXBYNUNsNHZteXpaX2N3TktoWkhBWl80cm8ybks1UFpqWkR5UUZVX1FPcldRLVF5UTF1RTNlTnRpa1ZhUzVFVGhDRkJCemtSR0pKdGhnZk91M3l5aS15LTl6WkRQNmYtdmEweU1nX3JTMmNvRG90dlRTQVFlemk5UGxQMll6SlFmVnU3V3F2Njh5VjZYQ3JuTmYzX2J0SVdYbkJTWVpWbFFvVDl1eUZzM3JneU1xRjBqc0ZMQWUtb3g5a0pJM29kSzFxalFHdw?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2kxXy1DUm1lUWdkUGRIZFdselplR0R5ZXBYNUNsNHZteXpaX2N3TktoWkhBWl80cm8ybks1UFpqWkR5UUZVX1FPcldRLVF5UTF1RTNlTnRpa1ZhUzVFVGhDRkJCemtSR0pKdGhnZk91M3l5aS15LTl6WkRQNmYtdmEweU1nX3JTMmNvRG90dlRTQVFlemk5UGxQMll6SlFmVnU3V3F2Njh5VjZYQ3JuTmYzX2J0SVdYbkJTWVpWbFFvVDl1eUZzM3JneU1xRjBqc0ZMQWUtb3g5a0pJM29kSzFxalFHdw?oc=5",
+      "publishedAt": "2026-12-15T18:31:18.000Z",
+      "source": "Detroit Free Press",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 61,
+        "categories": [
+          "規制・政策",
+          "技術・製品"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 2,
+            "catScore": 40
+          },
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
       "title": "Archer could launch limited Abu Dhabi air taxi service before U.S. certification, but profitability remains uncertain.",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmFTSGF1V2w3UGRmdEtIN3J0a0NGMHhHVVdEeG9Ob2FNcThOYldseU9oNWtrYXIzbHYwdE9nb2MtXzFYMnV0V056NC1ZSVh3c2VKSlBGN0J4a2pVUDNYeWZKMmJtV3hUSjF2V2dYQ05BMHQ2Wk1lQWZtano5RnJ0azRHb1k3dmV2WW93?oc=5\" target=\"_blank\">Archer could launch limited Abu Dhabi air taxi service before U.S. certification, but profitability remains uncertain.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pluang</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmFTSGF1V2w3UGRmdEtIN3J0a0NGMHhHVVdEeG9Ob2FNcThOYldseU9oNWtrYXIzbHYwdE9nb2MtXzFYMnV0V056NC1ZSVh3c2VKSlBGN0J4a2pVUDNYeWZKMmJtV3hUSjF2V2dYQ05BMHQ2Wk1lQWZtano5RnJ0azRHb1k3dmV2WW93?oc=5\" target=\"_blank\">Archer could launch limited Abu Dhabi air taxi service before U.S. certification, but profitability remains uncertain.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pluang</font>",
@@ -835,6 +834,38 @@
           },
           "freshness": 5,
           "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "ドローンスクール東京のハミングバード、駅探と業務提携 ドローンの人材育成と法人向け活用支援を共同展開",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBHMDdGU0JjQlVkOThCczdFRGdtazhxRlc5cHE5eTA0dm15eVoxdkxIZlBBdm51VkloeTVES1RZZVowYTBycUNEcGctNDg3Y0d2SHJjaTBfLXZoTHpJQXphcjl1V3ktcXhtNkww?oc=5\" target=\"_blank\">ドローンスクール東京のハミングバード、駅探と業務提携 ドローンの人材育成と法人向け活用支援を共同展開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBHMDdGU0JjQlVkOThCczdFRGdtazhxRlc5cHE5eTA0dm15eVoxdkxIZlBBdm51VkloeTVES1RZZVowYTBycUNEcGctNDg3Y0d2SHJjaTBfLXZoTHpJQXphcjl1V3ktcXhtNkww?oc=5\" target=\"_blank\">ドローンスクール東京のハミングバード、駅探と業務提携 ドローンの人材育成と法人向け活用支援を共同展開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHMDdGU0JjQlVkOThCczdFRGdtazhxRlc5cHE5eTA0dm15eVoxdkxIZlBBdm51VkloeTVES1RZZVowYTBycUNEcGctNDg3Y0d2SHJjaTBfLXZoTHpJQXphcjl1V3ktcXhtNkww?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHMDdGU0JjQlVkOThCczdFRGdtazhxRlc5cHE5eTA0dm15eVoxdkxIZlBBdm51VkloeTVES1RZZVowYTBycUNEcGctNDg3Y0d2SHJjaTBfLXZoTHpJQXphcjl1V3ktcXhtNkww?oc=5",
+      "publishedAt": "2026-12-29T07:25:12.000Z",
+      "source": "PR TIMES",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 60,
+        "categories": [
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "market": {
+            "matches": 2,
+            "catScore": 25
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 15,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
         },
         "pass": true
       }
@@ -877,15 +908,47 @@
       }
     },
     {
-      "title": "トランプ氏 キューバ攻撃「完全な成功」ドローン開発「到底容認できず」と攻撃正当化",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5nZzRWRXNfd1Z6SUthSXVvaXBrWTJoUmx3VGdJUUNFbm1kLUo5WWo3NUlYd1Mwb1ZyZDl0RjI3cS1Ia1BJRlRYQVRKTlpVNTV6aUFQVzNxSzl0MzdVSlhDT05mQjJZNllXdVBNTWozWnhYTjVFMjczYl93?oc=5\" target=\"_blank\">トランプ氏 キューバ攻撃「完全な成功」ドローン開発「到底容認できず」と攻撃正当化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">テレ朝NEWS</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5nZzRWRXNfd1Z6SUthSXVvaXBrWTJoUmx3VGdJUUNFbm1kLUo5WWo3NUlYd1Mwb1ZyZDl0RjI3cS1Ia1BJRlRYQVRKTlpVNTV6aUFQVzNxSzl0MzdVSlhDT05mQjJZNllXdVBNTWozWnhYTjVFMjczYl93?oc=5\" target=\"_blank\">トランプ氏 キューバ攻撃「完全な成功」ドローン開発「到底容認できず」と攻撃正当化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">テレ朝NEWS</font>",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nZzRWRXNfd1Z6SUthSXVvaXBrWTJoUmx3VGdJUUNFbm1kLUo5WWo3NUlYd1Mwb1ZyZDl0RjI3cS1Ia1BJRlRYQVRKTlpVNTV6aUFQVzNxSzl0MzdVSlhDT05mQjJZNllXdVBNTWozWnhYTjVFMjczYl93?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nZzRWRXNfd1Z6SUthSXVvaXBrWTJoUmx3VGdJUUNFbm1kLUo5WWo3NUlYd1Mwb1ZyZDl0RjI3cS1Ia1BJRlRYQVRKTlpVNTV6aUFQVzNxSzl0MzdVSlhDT05mQjJZNllXdVBNTWozWnhYTjVFMjczYl93?oc=5",
-      "publishedAt": "2026-12-28T17:26:03.000Z",
-      "source": "テレ朝NEWS",
+      "title": "空飛ぶクルマを都市インフラに 日建設計が東京都・大阪府と展望を探る",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uY2M0ZWxvUGlob0k0YXR5VVhNcnJYWjFtN1lJckVfOVVBVnFZTGpWSERYZGExMnl2YkNZaWpRNC1sUE45Ny1LcENkcmFSMzZyNlBDQTB4dENPbTNpWDdV?oc=5\" target=\"_blank\">空飛ぶクルマを都市インフラに 日建設計が東京都・大阪府と展望を探る</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LIGARE（リガーレ）</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uY2M0ZWxvUGlob0k0YXR5VVhNcnJYWjFtN1lJckVfOVVBVnFZTGpWSERYZGExMnl2YkNZaWpRNC1sUE45Ny1LcENkcmFSMzZyNlBDQTB4dENPbTNpWDdV?oc=5\" target=\"_blank\">空飛ぶクルマを都市インフラに 日建設計が東京都・大阪府と展望を探る</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LIGARE（リガーレ）</font>",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uY2M0ZWxvUGlob0k0YXR5VVhNcnJYWjFtN1lJckVfOVVBVnFZTGpWSERYZGExMnl2YkNZaWpRNC1sUE45Ny1LcENkcmFSMzZyNlBDQTB4dENPbTNpWDdV?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uY2M0ZWxvUGlob0k0YXR5VVhNcnJYWjFtN1lJckVfOVVBVnFZTGpWSERYZGExMnl2YkNZaWpRNC1sUE45Ny1LcENkcmFSMzZyNlBDQTB4dENPbTNpWDdV?oc=5",
+      "publishedAt": "2026-12-29T02:34:37.000Z",
+      "source": "LIGARE（リガーレ）",
       "_feedRegion": "jp",
       "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 59,
+        "categories": [
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 15,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "Ｌｉｂｅｒａｗａｒｅ－8日続伸 鉄道点検ドローンの開発で補助金収入2.47億円を計上",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBFRnZmWlRQOE1Sc0d0dlRSeUJqaGdBM0JPS2EtSTZxWnhhM0hIcjN6c3AzQklrUHFHUTNZQkhmNUpCTklkdnl5b08wZnhxc3JaYTFzUXhtcHVfQlM2a2ZPb2ZFSnhETVNybFRVM3o0Zw?oc=5\" target=\"_blank\">Ｌｉｂｅｒａｗａｒｅ－8日続伸 鉄道点検ドローンの開発で補助金収入2.47億円を計上</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBFRnZmWlRQOE1Sc0d0dlRSeUJqaGdBM0JPS2EtSTZxWnhhM0hIcjN6c3AzQklrUHFHUTNZQkhmNUpCTklkdnl5b08wZnhxc3JaYTFzUXhtcHVfQlM2a2ZPb2ZFSnhETVNybFRVM3o0Zw?oc=5\" target=\"_blank\">Ｌｉｂｅｒａｗａｒｅ－8日続伸 鉄道点検ドローンの開発で補助金収入2.47億円を計上</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFRnZmWlRQOE1Sc0d0dlRSeUJqaGdBM0JPS2EtSTZxWnhhM0hIcjN6c3AzQklrUHFHUTNZQkhmNUpCTklkdnl5b08wZnhxc3JaYTFzUXhtcHVfQlM2a2ZPb2ZFSnhETVNybFRVM3o0Zw?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFRnZmWlRQOE1Sc0d0dlRSeUJqaGdBM0JPS2EtSTZxWnhhM0hIcjN6c3AzQklrUHFHUTNZQkhmNUpCTklkdnl5b08wZnhxc3JaYTFzUXhtcHVfQlM2a2ZPb2ZFSnhETVNybFRVM3o0Zw?oc=5",
+      "publishedAt": "2026-12-29T00:23:27.000Z",
+      "source": "TradingView",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 事業者/実装)",
       "_scoring": {
         "score": 59,
         "categories": [
@@ -909,20 +972,20 @@
       }
     },
     {
-      "title": "China's Dragonfly Wing raises tens of millions RMB for Joby-style eVTOL",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzlfSlNmN25nUzFGUm00QUdya201UVNUM3lETzVNLXBDMDJuRXpEWm1SVXlOQnlRMWpDbzJ1bUhUZ3ktMzJOaGdVQ3hWeWxNeFlPLWZnXzNUSkRqX0NST0xKVV9qc2hKcmtxbVZab3lNVUtzc2FaaUpVY1ZSZHNTa0RqMmp3LXF0VU9QNk91Wk00TTI4bGpwRUVaOU5mcGtmUUQ4V2J4Zko?oc=5\" target=\"_blank\">China's Dragonfly Wing raises tens of millions RMB for Joby-style eVTOL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dealroom</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzlfSlNmN25nUzFGUm00QUdya201UVNUM3lETzVNLXBDMDJuRXpEWm1SVXlOQnlRMWpDbzJ1bUhUZ3ktMzJOaGdVQ3hWeWxNeFlPLWZnXzNUSkRqX0NST0xKVV9qc2hKcmtxbVZab3lNVUtzc2FaaUpVY1ZSZHNTa0RqMmp3LXF0VU9QNk91Wk00TTI4bGpwRUVaOU5mcGtmUUQ4V2J4Zko?oc=5\" target=\"_blank\">China's Dragonfly Wing raises tens of millions RMB for Joby-style eVTOL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dealroom</font>",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzlfSlNmN25nUzFGUm00QUdya201UVNUM3lETzVNLXBDMDJuRXpEWm1SVXlOQnlRMWpDbzJ1bUhUZ3ktMzJOaGdVQ3hWeWxNeFlPLWZnXzNUSkRqX0NST0xKVV9qc2hKcmtxbVZab3lNVUtzc2FaaUpVY1ZSZHNTa0RqMmp3LXF0VU9QNk91Wk00TTI4bGpwRUVaOU5mcGtmUUQ4V2J4Zko?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzlfSlNmN25nUzFGUm00QUdya201UVNUM3lETzVNLXBDMDJuRXpEWm1SVXlOQnlRMWpDbzJ1bUhUZ3ktMzJOaGdVQ3hWeWxNeFlPLWZnXzNUSkRqX0NST0xKVV9qc2hKcmtxbVZab3lNVUtzc2FaaUpVY1ZSZHNTa0RqMmp3LXF0VU9QNk91Wk00TTI4bGpwRUVaOU5mcGtmUUQ4V2J4Zko?oc=5",
-      "publishedAt": "2026-12-27T03:24:26.000Z",
-      "source": "Dealroom",
-      "_feedRegion": "global",
-      "_feedName": "Google News (Global)",
+      "title": "Councilwoman Laura Pastor Calls on FAA to Extend Public Comment Period and Address Community Concerns Over Proposed Drone Delivery Operations",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFJ1UERXVHFxX0FnZk9fZy1BSFM4NVVFam8yZTBxbXBaeTBUcG9fNndrMEVsRjUzRF91QWswWXY4SlVMWjNXbmxuNW4wNXVMdHJmTG5EV2ZfVzZ1WVYzcXhFZVZoQXVmYWdiUjdKdFJhd1RaaHNtSVZyUDBCOEZBcENBV1ZfZHFmMDlab0RjTjJxdm15N3dlQnhTc1pHbjI1SFZuR0hOamljX2Y1NDlIeUx5YldsclI4SXc?oc=5\" target=\"_blank\">Councilwoman Laura Pastor Calls on FAA to Extend Public Comment Period and Address Community Concerns Over Proposed Drone Delivery Operations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">City of Phoenix (.gov)</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFJ1UERXVHFxX0FnZk9fZy1BSFM4NVVFam8yZTBxbXBaeTBUcG9fNndrMEVsRjUzRF91QWswWXY4SlVMWjNXbmxuNW4wNXVMdHJmTG5EV2ZfVzZ1WVYzcXhFZVZoQXVmYWdiUjdKdFJhd1RaaHNtSVZyUDBCOEZBcENBV1ZfZHFmMDlab0RjTjJxdm15N3dlQnhTc1pHbjI1SFZuR0hOamljX2Y1NDlIeUx5YldsclI4SXc?oc=5\" target=\"_blank\">Councilwoman Laura Pastor Calls on FAA to Extend Public Comment Period and Address Community Concerns Over Proposed Drone Delivery Operations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">City of Phoenix (.gov)</font>",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFJ1UERXVHFxX0FnZk9fZy1BSFM4NVVFam8yZTBxbXBaeTBUcG9fNndrMEVsRjUzRF91QWswWXY4SlVMWjNXbmxuNW4wNXVMdHJmTG5EV2ZfVzZ1WVYzcXhFZVZoQXVmYWdiUjdKdFJhd1RaaHNtSVZyUDBCOEZBcENBV1ZfZHFmMDlab0RjTjJxdm15N3dlQnhTc1pHbjI1SFZuR0hOamljX2Y1NDlIeUx5YldsclI4SXc?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFJ1UERXVHFxX0FnZk9fZy1BSFM4NVVFam8yZTBxbXBaeTBUcG9fNndrMEVsRjUzRF91QWswWXY4SlVMWjNXbmxuNW4wNXVMdHJmTG5EV2ZfVzZ1WVYzcXhFZVZoQXVmYWdiUjdKdFJhd1RaaHNtSVZyUDBCOEZBcENBV1ZfZHFmMDlab0RjTjJxdm15N3dlQnhTc1pHbjI1SFZuR0hOamljX2Y1NDlIeUx5YldsclI4SXc?oc=5",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "source": "City of Phoenix (.gov)",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
       "_scoring": {
-        "score": 57,
+        "score": 55,
         "categories": [
           "規制・政策",
-          "市場・資金"
+          "政策・インフラ"
         ],
         "breakdown": {
           "required": true,
@@ -930,15 +993,15 @@
             "matches": 1,
             "catScore": 32
           },
-          "market": {
+          "policy": {
             "matches": 1,
-            "catScore": 20
+            "catScore": 24
           },
           "sourceTrust": {
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 5,
+          "freshness": 0,
           "titleBonus": 10
         },
         "pass": true
@@ -1017,101 +1080,37 @@
       }
     },
     {
-      "title": "BAE Systems wins second delivery order under $145 million U.S. Air Force IDIQ contract for low-cost, dual-mode APKWS counter-UAS solution",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxQTktINGZpb2s3R3BQVUVzZXhWRHJtdEVhdE1TYlFBUTJlS0dibkNqRV82YnNEcFdTdkVWei0zX2JlSGRRQkhsV292YlpWeWh5YlN5T041c3RNbUhpZm51NS1vQzY3V3VmWWNiMncwYzl4WWg3WFJsS3ZDN192T21WWGY3WlV6SEVELXlnalJEdFpIZndmd3ZQYW1nMzJsMk9SdU5SVjRhaGVjRDZFUkt0dUY4QW0tU2dwQjV1TWFMNnA0WE82MWEtXy1FYWZ1ODItelpqUE8zbWhaUUxQdnpuc2JBejBUd0kwREp1dFR3TE9lbVZpbENtMV9TSlR2X2t5MGY4aFd5OTdTWkViMFJR?oc=5\" target=\"_blank\">BAE Systems wins second delivery order under $145 million U.S. Air Force IDIQ contract for low-cost, dual-mode APKWS counter-UAS solution</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Defense and Munitions</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxQTktINGZpb2s3R3BQVUVzZXhWRHJtdEVhdE1TYlFBUTJlS0dibkNqRV82YnNEcFdTdkVWei0zX2JlSGRRQkhsV292YlpWeWh5YlN5T041c3RNbUhpZm51NS1vQzY3V3VmWWNiMncwYzl4WWg3WFJsS3ZDN192T21WWGY3WlV6SEVELXlnalJEdFpIZndmd3ZQYW1nMzJsMk9SdU5SVjRhaGVjRDZFUkt0dUY4QW0tU2dwQjV1TWFMNnA0WE82MWEtXy1FYWZ1ODItelpqUE8zbWhaUUxQdnpuc2JBejBUd0kwREp1dFR3TE9lbVZpbENtMV9TSlR2X2t5MGY4aFd5OTdTWkViMFJR?oc=5\" target=\"_blank\">BAE Systems wins second delivery order under $145 million U.S. Air Force IDIQ contract for low-cost, dual-mode APKWS counter-UAS solution</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Defense and Munitions</font>",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTktINGZpb2s3R3BQVUVzZXhWRHJtdEVhdE1TYlFBUTJlS0dibkNqRV82YnNEcFdTdkVWei0zX2JlSGRRQkhsV292YlpWeWh5YlN5T041c3RNbUhpZm51NS1vQzY3V3VmWWNiMncwYzl4WWg3WFJsS3ZDN192T21WWGY3WlV6SEVELXlnalJEdFpIZndmd3ZQYW1nMzJsMk9SdU5SVjRhaGVjRDZFUkt0dUY4QW0tU2dwQjV1TWFMNnA0WE82MWEtXy1FYWZ1ODItelpqUE8zbWhaUUxQdnpuc2JBejBUd0kwREp1dFR3TE9lbVZpbENtMV9TSlR2X2t5MGY4aFd5OTdTWkViMFJR?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTktINGZpb2s3R3BQVUVzZXhWRHJtdEVhdE1TYlFBUTJlS0dibkNqRV82YnNEcFdTdkVWei0zX2JlSGRRQkhsV292YlpWeWh5YlN5T041c3RNbUhpZm51NS1vQzY3V3VmWWNiMncwYzl4WWg3WFJsS3ZDN192T21WWGY3WlV6SEVELXlnalJEdFpIZndmd3ZQYW1nMzJsMk9SdU5SVjRhaGVjRDZFUkt0dUY4QW0tU2dwQjV1TWFMNnA0WE82MWEtXy1FYWZ1ODItelpqUE8zbWhaUUxQdnpuc2JBejBUd0kwREp1dFR3TE9lbVZpbENtMV9TSlR2X2t5MGY4aFd5OTdTWkViMFJR?oc=5",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "source": "Defense and Munitions",
+      "title": "China's Dragonfly Wing raises tens of millions RMB for Joby-style eVTOL",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzlfSlNmN25nUzFGUm00QUdya201UVNUM3lETzVNLXBDMDJuRXpEWm1SVXlOQnlRMWpDbzJ1bUhUZ3ktMzJOaGdVQ3hWeWxNeFlPLWZnXzNUSkRqX0NST0xKVV9qc2hKcmtxbVZab3lNVUtzc2FaaUpVY1ZSZHNTa0RqMmp3LXF0VU9QNk91Wk00TTI4bGpwRUVaOU5mcGtmUUQ4V2J4Zko?oc=5\" target=\"_blank\">China's Dragonfly Wing raises tens of millions RMB for Joby-style eVTOL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dealroom</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzlfSlNmN25nUzFGUm00QUdya201UVNUM3lETzVNLXBDMDJuRXpEWm1SVXlOQnlRMWpDbzJ1bUhUZ3ktMzJOaGdVQ3hWeWxNeFlPLWZnXzNUSkRqX0NST0xKVV9qc2hKcmtxbVZab3lNVUtzc2FaaUpVY1ZSZHNTa0RqMmp3LXF0VU9QNk91Wk00TTI4bGpwRUVaOU5mcGtmUUQ4V2J4Zko?oc=5\" target=\"_blank\">China's Dragonfly Wing raises tens of millions RMB for Joby-style eVTOL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dealroom</font>",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzlfSlNmN25nUzFGUm00QUdya201UVNUM3lETzVNLXBDMDJuRXpEWm1SVXlOQnlRMWpDbzJ1bUhUZ3ktMzJOaGdVQ3hWeWxNeFlPLWZnXzNUSkRqX0NST0xKVV9qc2hKcmtxbVZab3lNVUtzc2FaaUpVY1ZSZHNTa0RqMmp3LXF0VU9QNk91Wk00TTI4bGpwRUVaOU5mcGtmUUQ4V2J4Zko?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzlfSlNmN25nUzFGUm00QUdya201UVNUM3lETzVNLXBDMDJuRXpEWm1SVXlOQnlRMWpDbzJ1bUhUZ3ktMzJOaGdVQ3hWeWxNeFlPLWZnXzNUSkRqX0NST0xKVV9qc2hKcmtxbVZab3lNVUtzc2FaaUpVY1ZSZHNTa0RqMmp3LXF0VU9QNk91Wk00TTI4bGpwRUVaOU5mcGtmUUQ4V2J4Zko?oc=5",
+      "publishedAt": "2026-12-27T03:24:26.000Z",
+      "source": "Dealroom",
       "_feedRegion": "global",
       "_feedName": "Google News (Global)",
       "_scoring": {
         "score": 54,
         "categories": [
-          "市場・資金",
-          "政策・インフラ"
+          "規制・政策",
+          "市場・資金"
         ],
         "breakdown": {
           "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
           "market": {
-            "matches": 3,
-            "catScore": 25
-          },
-          "policy": {
-            "matches": 2,
-            "catScore": 30
+            "matches": 1,
+            "catScore": 20
           },
           "sourceTrust": {
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 0,
+          "freshness": 2,
           "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "キューバの兵器開発計画、分かっていることは イラン製ドローンに旧ソ連製ミサイルか",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE11elFyb3FsOXhhRlBJT1IxOXJjX014NG9oRG02Z1dyMGZXZEEzVUF4VHZzVXFHU3B3VnZNdWhvRXU5ZXg0VDNva296OGxXbVI2dHF3?oc=5\" target=\"_blank\">キューバの兵器開発計画、分かっていることは イラン製ドローンに旧ソ連製ミサイルか</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN.co.jp</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE11elFyb3FsOXhhRlBJT1IxOXJjX014NG9oRG02Z1dyMGZXZEEzVUF4VHZzVXFHU3B3VnZNdWhvRXU5ZXg0VDNva296OGxXbVI2dHF3?oc=5\" target=\"_blank\">キューバの兵器開発計画、分かっていることは イラン製ドローンに旧ソ連製ミサイルか</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN.co.jp</font>",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11elFyb3FsOXhhRlBJT1IxOXJjX014NG9oRG02Z1dyMGZXZEEzVUF4VHZzVXFHU3B3VnZNdWhvRXU5ZXg0VDNva296OGxXbVI2dHF3?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11elFyb3FsOXhhRlBJT1IxOXJjX014NG9oRG02Z1dyMGZXZEEzVUF4VHZzVXFHU3B3VnZNdWhvRXU5ZXg0VDNva296OGxXbVI2dHF3?oc=5",
-      "publishedAt": "2026-12-28T11:45:00.000Z",
-      "source": "CNN.co.jp",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP)",
-      "_scoring": {
-        "score": 54,
-        "categories": [
-          "技術・製品"
-        ],
-        "breakdown": {
-          "required": true,
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 10,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "トランプ米大統領による声明 キューバの攻撃型ドローン・ミサイル開発計画を排除するため精密攻撃を実施",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XZVZ4Nk9oM2VkZmVKeWk4VkRIVVl0ODZ3alJWLTlIYWFBZEpSamNyb3RYRnZ6d0h4VDVBTkl2STlKMUFUaUhVTw?oc=5\" target=\"_blank\">トランプ米大統領による声明 キューバの攻撃型ドローン・ミサイル開発計画を排除するため精密攻撃を実施</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">みんかぶ FX/為替</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XZVZ4Nk9oM2VkZmVKeWk4VkRIVVl0ODZ3alJWLTlIYWFBZEpSamNyb3RYRnZ6d0h4VDVBTkl2STlKMUFUaUhVTw?oc=5\" target=\"_blank\">トランプ米大統領による声明 キューバの攻撃型ドローン・ミサイル開発計画を排除するため精密攻撃を実施</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">みんかぶ FX/為替</font>",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XZVZ4Nk9oM2VkZmVKeWk4VkRIVVl0ODZ3alJWLTlIYWFBZEpSamNyb3RYRnZ6d0h4VDVBTkl2STlKMUFUaUhVTw?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XZVZ4Nk9oM2VkZmVKeWk4VkRIVVl0ODZ3alJWLTlIYWFBZEpSamNyb3RYRnZ6d0h4VDVBTkl2STlKMUFUaUhVTw?oc=5",
-      "publishedAt": "2026-12-28T08:53:11.000Z",
-      "source": "みんかぶ FX/為替",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP)",
-      "_scoring": {
-        "score": 54,
-        "categories": [
-          "技術・製品"
-        ],
-        "breakdown": {
-          "required": true,
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 10,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
         },
         "pass": true
       }
