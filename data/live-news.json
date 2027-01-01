@@ -1,48 +1,7 @@
 {
-  "generatedAt": "2027-01-01T07:58:03.241Z",
-  "rawCount": 719,
+  "generatedAt": "2027-01-01T16:32:19.892Z",
+  "rawCount": 715,
   "articles": [
-    {
-      "title": "Central New York Airport Gets FAA Vertiport Approval",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFZfR3lHUjVKSndRc3JPX0gydmo0LWdBNVBhQ1FIVUNkUTNBRG5hZWc4VjhvS2dzbkVWM2dmVmo3a2xlUHZzZG4zOUJIei1ldHR5UWU0NUNyY1JLQTk0MTNNbXF6LWVEdjZZZ2llekN2WkVkWGVGQlYydk1fXzhtanlSdjJDWFJmQktmUHh3RTk5a3ZPQzNKVkZjQ1lfZlNXZjRHdHBCODY5MXNtdTcyRm1tajhKU2FB?oc=5\" target=\"_blank\">Central New York Airport Gets FAA Vertiport Approval</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aviation International News</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFZfR3lHUjVKSndRc3JPX0gydmo0LWdBNVBhQ1FIVUNkUTNBRG5hZWc4VjhvS2dzbkVWM2dmVmo3a2xlUHZzZG4zOUJIei1ldHR5UWU0NUNyY1JLQTk0MTNNbXF6LWVEdjZZZ2llekN2WkVkWGVGQlYydk1fXzhtanlSdjJDWFJmQktmUHh3RTk5a3ZPQzNKVkZjQ1lfZlNXZjRHdHBCODY5MXNtdTcyRm1tajhKU2FB?oc=5\" target=\"_blank\">Central New York Airport Gets FAA Vertiport Approval</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aviation International News</font>",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFZfR3lHUjVKSndRc3JPX0gydmo0LWdBNVBhQ1FIVUNkUTNBRG5hZWc4VjhvS2dzbkVWM2dmVmo3a2xlUHZzZG4zOUJIei1ldHR5UWU0NUNyY1JLQTk0MTNNbXF6LWVEdjZZZ2llekN2WkVkWGVGQlYydk1fXzhtanlSdjJDWFJmQktmUHh3RTk5a3ZPQzNKVkZjQ1lfZlNXZjRHdHBCODY5MXNtdTcyRm1tajhKU2FB?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFZfR3lHUjVKSndRc3JPX0gydmo0LWdBNVBhQ1FIVUNkUTNBRG5hZWc4VjhvS2dzbkVWM2dmVmo3a2xlUHZzZG4zOUJIei1ldHR5UWU0NUNyY1JLQTk0MTNNbXF6LWVEdjZZZ2llekN2WkVkWGVGQlYydk1fXzhtanlSdjJDWFJmQktmUHh3RTk5a3ZPQzNKVkZjQ1lfZlNXZjRHdHBCODY5MXNtdTcyRm1tajhKU2FB?oc=5",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "source": "Aviation International News",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
-      "_scoring": {
-        "score": 76,
-        "categories": [
-          "規制・政策",
-          "市場・資金",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "market": {
-            "matches": 1,
-            "catScore": 20
-          },
-          "policy": {
-            "matches": 2,
-            "catScore": 30
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 0,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
     {
       "title": "FAA Issues Two Airspace Warnings in Florida Region: Drone Activity Near Tampa and Military Warning Zone North of Cuba - Avi-Go",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9SMzEtUGY1SDBpZ3lWRDI1NFhpNG9ZOThkVUM4Si05TnV4N01Kb3hFdS1GTmFtUHEwaktuaWJQZWs3dTZqcDFiamZrLXFaVjI3Zmo3eWRMV1dPZmxCY0lfQnpxS1JZc3RES2RIcDIwOEpuTEE?oc=5\" target=\"_blank\">FAA Issues Two Airspace Warnings in Florida Region: Drone Activity Near Tampa and Military Warning Zone North of Cuba</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
@@ -79,6 +38,47 @@
             "multiplier": 0.8
           },
           "freshness": 5,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "Central New York Airport Gets FAA Vertiport Approval",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFZfR3lHUjVKSndRc3JPX0gydmo0LWdBNVBhQ1FIVUNkUTNBRG5hZWc4VjhvS2dzbkVWM2dmVmo3a2xlUHZzZG4zOUJIei1ldHR5UWU0NUNyY1JLQTk0MTNNbXF6LWVEdjZZZ2llekN2WkVkWGVGQlYydk1fXzhtanlSdjJDWFJmQktmUHh3RTk5a3ZPQzNKVkZjQ1lfZlNXZjRHdHBCODY5MXNtdTcyRm1tajhKU2FB?oc=5\" target=\"_blank\">Central New York Airport Gets FAA Vertiport Approval</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aviation International News</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFZfR3lHUjVKSndRc3JPX0gydmo0LWdBNVBhQ1FIVUNkUTNBRG5hZWc4VjhvS2dzbkVWM2dmVmo3a2xlUHZzZG4zOUJIei1ldHR5UWU0NUNyY1JLQTk0MTNNbXF6LWVEdjZZZ2llekN2WkVkWGVGQlYydk1fXzhtanlSdjJDWFJmQktmUHh3RTk5a3ZPQzNKVkZjQ1lfZlNXZjRHdHBCODY5MXNtdTcyRm1tajhKU2FB?oc=5\" target=\"_blank\">Central New York Airport Gets FAA Vertiport Approval</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aviation International News</font>",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFZfR3lHUjVKSndRc3JPX0gydmo0LWdBNVBhQ1FIVUNkUTNBRG5hZWc4VjhvS2dzbkVWM2dmVmo3a2xlUHZzZG4zOUJIei1ldHR5UWU0NUNyY1JLQTk0MTNNbXF6LWVEdjZZZ2llekN2WkVkWGVGQlYydk1fXzhtanlSdjJDWFJmQktmUHh3RTk5a3ZPQzNKVkZjQ1lfZlNXZjRHdHBCODY5MXNtdTcyRm1tajhKU2FB?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFZfR3lHUjVKSndRc3JPX0gydmo0LWdBNVBhQ1FIVUNkUTNBRG5hZWc4VjhvS2dzbkVWM2dmVmo3a2xlUHZzZG4zOUJIei1ldHR5UWU0NUNyY1JLQTk0MTNNbXF6LWVEdjZZZ2llekN2WkVkWGVGQlYydk1fXzhtanlSdjJDWFJmQktmUHh3RTk5a3ZPQzNKVkZjQ1lfZlNXZjRHdHBCODY5MXNtdTcyRm1tajhKU2FB?oc=5",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "source": "Aviation International News",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 76,
+        "categories": [
+          "規制・政策",
+          "市場・資金",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "policy": {
+            "matches": 2,
+            "catScore": 30
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
           "titleBonus": 10
         },
         "pass": true
@@ -172,7 +172,7 @@
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVhCb2NZTXdHWFg0bDZRRUJveDc4Tk9RLU9WMm1xamZ6dEgwemE5bTNWRUc0cHJwN2k5X1VuUGM3bWtjWTZVZjRfQkdOQXg4WGp5SWU2NnY3cVBSdURTbHNmNC0xRDhMN1F3bHg1TFBPdGpOa3ZsZ2xPbkhpak5kVEdHdkt2TmdlbF9SVDYzdnhnYm5aY1Ztd0ZnUkIxajdodkJjbGtma3BrVVNMcW9fUWJiMU0yOURJNThIRXB1WVl2QQ?oc=5\" target=\"_blank\">New EU aviation safety plan targets rising risks, from drone conflicts to battery fires</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Brussels Times</font>",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVhCb2NZTXdHWFg0bDZRRUJveDc4Tk9RLU9WMm1xamZ6dEgwemE5bTNWRUc0cHJwN2k5X1VuUGM3bWtjWTZVZjRfQkdOQXg4WGp5SWU2NnY3cVBSdURTbHNmNC0xRDhMN1F3bHg1TFBPdGpOa3ZsZ2xPbkhpak5kVEdHdkt2TmdlbF9SVDYzdnhnYm5aY1Ztd0ZnUkIxajdodkJjbGtma3BrVVNMcW9fUWJiMU0yOURJNThIRXB1WVl2QQ?oc=5",
       "googleNewsUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVhCb2NZTXdHWFg0bDZRRUJveDc4Tk9RLU9WMm1xamZ6dEgwemE5bTNWRUc0cHJwN2k5X1VuUGM3bWtjWTZVZjRfQkdOQXg4WGp5SWU2NnY3cVBSdURTbHNmNC0xRDhMN1F3bHg1TFBPdGpOa3ZsZ2xPbkhpak5kVEdHdkt2TmdlbF9SVDYzdnhnYm5aY1Ztd0ZnUkIxajdodkJjbGtma3BrVVNMcW9fUWJiMU0yOURJNThIRXB1WVl2QQ?oc=5",
-      "publishedAt": "2026-12-25T01:19:54.000Z",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
       "source": "The Brussels Times",
       "_feedRegion": "eu",
       "_feedName": "EASA",
@@ -282,43 +282,6 @@
       }
     },
     {
-      "title": "災害 ドローンで確認 国交省 実証実験 那智勝浦 ／和歌山",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yY0lSU1hrMXVTU3VIMFJGb2x1dTdSRVVzM1d5SjJGN2VVWE11LUNMMWJOeHVmUDBMX3UxYVNyNERPZWh6N1FaUy1yNldxUF9JR2xKc2VTTVV1c0psV2czdldDdmJ2LVh0?oc=5\" target=\"_blank\">災害 ドローンで確認 国交省 実証実験 那智勝浦 ／和歌山</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yY0lSU1hrMXVTU3VIMFJGb2x1dTdSRVVzM1d5SjJGN2VVWE11LUNMMWJOeHVmUDBMX3UxYVNyNERPZWh6N1FaUy1yNldxUF9JR2xKc2VTTVV1c0psV2czdldDdmJ2LVh0?oc=5\" target=\"_blank\">災害 ドローンで確認 国交省 実証実験 那智勝浦 ／和歌山</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yY0lSU1hrMXVTU3VIMFJGb2x1dTdSRVVzM1d5SjJGN2VVWE11LUNMMWJOeHVmUDBMX3UxYVNyNERPZWh6N1FaUy1yNldxUF9JR2xKc2VTTVV1c0psV2czdldDdmJ2LVh0?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yY0lSU1hrMXVTU3VIMFJGb2x1dTdSRVVzM1d5SjJGN2VVWE11LUNMMWJOeHVmUDBMX3UxYVNyNERPZWh6N1FaUy1yNldxUF9JR2xKc2VTTVV1c0psV2czdldDdmJ2LVh0?oc=5",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "source": "毎日新聞",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP 政策/実証)",
-      "_scoring": {
-        "score": 70,
-        "categories": [
-          "規制・政策",
-          "技術・製品"
-        ],
-        "breakdown": {
-          "required": true,
-          "regulation": {
-            "matches": 1,
-            "catScore": 32
-          },
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 0,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
       "title": "Prodrone、18.4億円のシリーズD調達完了。デュアルユース技術開発と国産ドローン量産を加速",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtU0l0ejQ0MjVIMUl3VGs2MnF5RF9vZkJLcGh3M0xuU0NUZ3BDRUhrOFNPY2JfOFU0cmtCTHdVdUk3S3NBWUlJNTQtMkExd3JNWHAtSWQyMEJqYnM?oc=5\" target=\"_blank\">Prodrone、18.4億円のシリーズD調達完了。デュアルユース技術開発と国産ドローン量産を加速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtU0l0ejQ0MjVIMUl3VGs2MnF5RF9vZkJLcGh3M0xuU0NUZ3BDRUhrOFNPY2JfOFU0cmtCTHdVdUk3S3NBWUlJNTQtMkExd3JNWHAtSWQyMEJqYnM?oc=5\" target=\"_blank\">Prodrone、18.4億円のシリーズD調達完了。デュアルユース技術開発と国産ドローン量産を加速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DRONE.jp</font>",
@@ -397,47 +360,6 @@
       }
     },
     {
-      "title": "US DOT launches USD 9 million drone infrastructure inspection grant programme",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWhZeGt6RFBIenRqcF9Bc0NoZ3lzY083MGMyeHZhSEwxQ2ctc3pVU0tWZWlUaWliRUVzU1FNYUdITnRJYTUxWUdaRjk5SWF2c2Rtbm1RblAyOE1TMi1zTkpKOHdkUjZBUWRKdXZabERDTWtxX19lLUpUV01MT2FBRU1JZDhYNXlCN1ctcmdnVklCTlZ5cmpHSF82cjBOUG13eGoyaUFVM0thR2Y0US1FUHZSS2VUMmUzRmVHRXIxbC1ZVlNo?oc=5\" target=\"_blank\">US DOT launches USD 9 million drone infrastructure inspection grant programme</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWhZeGt6RFBIenRqcF9Bc0NoZ3lzY083MGMyeHZhSEwxQ2ctc3pVU0tWZWlUaWliRUVzU1FNYUdITnRJYTUxWUdaRjk5SWF2c2Rtbm1RblAyOE1TMi1zTkpKOHdkUjZBUWRKdXZabERDTWtxX19lLUpUV01MT2FBRU1JZDhYNXlCN1ctcmdnVklCTlZ5cmpHSF82cjBOUG13eGoyaUFVM0thR2Y0US1FUHZSS2VUMmUzRmVHRXIxbC1ZVlNo?oc=5\" target=\"_blank\">US DOT launches USD 9 million drone infrastructure inspection grant programme</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWhZeGt6RFBIenRqcF9Bc0NoZ3lzY083MGMyeHZhSEwxQ2ctc3pVU0tWZWlUaWliRUVzU1FNYUdITnRJYTUxWUdaRjk5SWF2c2Rtbm1RblAyOE1TMi1zTkpKOHdkUjZBUWRKdXZabERDTWtxX19lLUpUV01MT2FBRU1JZDhYNXlCN1ctcmdnVklCTlZ5cmpHSF82cjBOUG13eGoyaUFVM0thR2Y0US1FUHZSS2VUMmUzRmVHRXIxbC1ZVlNo?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWhZeGt6RFBIenRqcF9Bc0NoZ3lzY083MGMyeHZhSEwxQ2ctc3pVU0tWZWlUaWliRUVzU1FNYUdITnRJYTUxWUdaRjk5SWF2c2Rtbm1RblAyOE1TMi1zTkpKOHdkUjZBUWRKdXZabERDTWtxX19lLUpUV01MT2FBRU1JZDhYNXlCN1ctcmdnVklCTlZ5cmpHSF82cjBOUG13eGoyaUFVM0thR2Y0US1FUHZSS2VUMmUzRmVHRXIxbC1ZVlNo?oc=5",
-      "publishedAt": "2026-12-28T16:14:32.000Z",
-      "source": "Unmanned airspace",
-      "_feedRegion": "global",
-      "_feedName": "Google News (Global)",
-      "_scoring": {
-        "score": 68,
-        "categories": [
-          "技術・製品",
-          "市場・資金",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "market": {
-            "matches": 2,
-            "catScore": 25
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 0,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
       "title": "US military strike on Cuba – identifying the dividing line between low-risk and high-risk drone threats",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQ0pRM0l3dGNSNUtSQVBhM2gxVFZ3MkhDM2wzcTdOQktTN1BkQ0w0WXNoWVRKM0FqNkZGdVJUNWM0ekNXdkJBdjJFcG1WRnR5UmtSbW1RekI5UUFXdjY5bEs3Tld2NWxNSmpXd2hkb2ZEQmxrZEhRTDRBYm56MlA5cUZOVGdhYTRKYnFobHZiODJkNVIzREpDSHY4ZVVGTE5kenVtVjNEejE2c3JRckYtZXhfNmlja0lkQkFLVnhrQkJVcnljQ1VMWVpBUVdaaG9nWlZsUHM1Sy1RR3p6a0d1QmJtaXNqNjBrQmZwejc3dUpmUGFhb2VxTVJrc1owQQ?oc=5\" target=\"_blank\">US military strike on Cuba – identifying the dividing line between low-risk and high-risk drone threats</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQ0pRM0l3dGNSNUtSQVBhM2gxVFZ3MkhDM2wzcTdOQktTN1BkQ0w0WXNoWVRKM0FqNkZGdVJUNWM0ekNXdkJBdjJFcG1WRnR5UmtSbW1RekI5UUFXdjY5bEs3Tld2NWxNSmpXd2hkb2ZEQmxrZEhRTDRBYm56MlA5cUZOVGdhYTRKYnFobHZiODJkNVIzREpDSHY4ZVVGTE5kenVtVjNEejE2c3JRckYtZXhfNmlja0lkQkFLVnhrQkJVcnljQ1VMWVpBUVdaaG9nWlZsUHM1Sy1RR3p6a0d1QmJtaXNqNjBrQmZwejc3dUpmUGFhb2VxTVJrc1owQQ?oc=5\" target=\"_blank\">US military strike on Cuba – identifying the dividing line between low-risk and high-risk drone threats</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unmanned airspace</font>",
@@ -448,7 +370,7 @@
       "_feedRegion": "global",
       "_feedName": "Google News (Global)",
       "_scoring": {
-        "score": 66,
+        "score": 64,
         "categories": [
           "技術・製品",
           "市場・資金",
@@ -472,45 +394,8 @@
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 2,
+          "freshness": 0,
           "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "DJI、ドローンの検知技術をロボット掃除機に AI・LiDAR搭載の「ROMO P2」を発売",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EWldodUpwTC1OYkFKY3lwTlBjT0xLZlE2b2NLSFhfbk5qNU1SelF4czRTSEFGZ2pwYW1WYVM5S0NpWV9LQ0t4UzhzZUk2UTRuTVdQWXN5dEluU0U?oc=5\" target=\"_blank\">DJI、ドローンの検知技術をロボット掃除機に AI・LiDAR搭載の「ROMO P2」を発売</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">電波タイムズ</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EWldodUpwTC1OYkFKY3lwTlBjT0xLZlE2b2NLSFhfbk5qNU1SelF4czRTSEFGZ2pwYW1WYVM5S0NpWV9LQ0t4UzhzZUk2UTRuTVdQWXN5dEluU0U?oc=5\" target=\"_blank\">DJI、ドローンの検知技術をロボット掃除機に AI・LiDAR搭載の「ROMO P2」を発売</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">電波タイムズ</font>",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EWldodUpwTC1OYkFKY3lwTlBjT0xLZlE2b2NLSFhfbk5qNU1SelF4czRTSEFGZ2pwYW1WYVM5S0NpWV9LQ0t4UzhzZUk2UTRuTVdQWXN5dEluU0U?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EWldodUpwTC1OYkFKY3lwTlBjT0xLZlE2b2NLSFhfbk5qNU1SelF4czRTSEFGZ2pwYW1WYVM5S0NpWV9LQ0t4UzhzZUk2UTRuTVdQWXN5dEluU0U?oc=5",
-      "publishedAt": "2026-12-30T00:48:32.000Z",
-      "source": "電波タイムズ",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP)",
-      "_scoring": {
-        "score": 65,
-        "categories": [
-          "技術・製品",
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 2,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
         },
         "pass": true
       }
@@ -595,8 +480,45 @@
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNTJZVm1fcXNSbEo3d2NBYXFyMUZpZlM3S1Fza21VeXp6VVJoODBWRklqVzB2TjhwSExzcGZmQ0lMQk5QcTVxSms1V3NRMjRCUVJrZzFWRjllTlRfQlRpT9IBZkFVX3lxTFAzaDhGQ1ltX0N5cDNWbXgyZDlqR1FVdTNtVGVsTWdXYU9NX0Uxam9mVjdqb2ZCSlpwRl8tYWJtdVJuck9ZQmhyU2NJVXFROVRqZzlTMmVPdWlHbGJXeXFfVnlKSkRhZw?oc=5\" target=\"_blank\">スペースX、ウクライナでのスターリンク制限を認める 契約違反のドローン使用あったと</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNTJZVm1fcXNSbEo3d2NBYXFyMUZpZlM3S1Fza21VeXp6VVJoODBWRklqVzB2TjhwSExzcGZmQ0lMQk5QcTVxSms1V3NRMjRCUVJrZzFWRjllTlRfQlRpT9IBZkFVX3lxTFAzaDhGQ1ltX0N5cDNWbXgyZDlqR1FVdTNtVGVsTWdXYU9NX0Uxam9mVjdqb2ZCSlpwRl8tYWJtdVJuck9ZQmhyU2NJVXFROVRqZzlTMmVPdWlHbGJXeXFfVnlKSkRhZw?oc=5",
       "googleNewsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNTJZVm1fcXNSbEo3d2NBYXFyMUZpZlM3S1Fza21VeXp6VVJoODBWRklqVzB2TjhwSExzcGZmQ0lMQk5QcTVxSms1V3NRMjRCUVJrZzFWRjllTlRfQlRpT9IBZkFVX3lxTFAzaDhGQ1ltX0N5cDNWbXgyZDlqR1FVdTNtVGVsTWdXYU9NX0Uxam9mVjdqb2ZCSlpwRl8tYWJtdVJuck9ZQmhyU2NJVXFROVRqZzlTMmVPdWlHbGJXeXFfVnlKSkRhZw?oc=5",
-      "publishedAt": "2026-12-24T03:28:05.000Z",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
       "source": "BBC",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
+      "_scoring": {
+        "score": 63,
+        "categories": [
+          "市場・資金",
+          "事故・事件"
+        ],
+        "breakdown": {
+          "required": true,
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "incident": {
+            "matches": 1,
+            "catScore": 28
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 0,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "スペースX、ウクライナのドローンに衛星網利用｢契約違反｣ 通信制限で",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNC1WRzl5blJ2bXpuZmk5ODhXeUQ1dVFTNGtBX3RpYy1aeTdLSGZ2Y28zSVBpNXEtOEdvUmc3OXk5aXE5dzhvcG9CNk5Ib09IZGNwZGwwT05nclBjRmR6dS1MaFpDRUNKQ1BJSg?oc=5\" target=\"_blank\">スペースX、ウクライナのドローンに衛星網利用｢契約違反｣ 通信制限で</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNC1WRzl5blJ2bXpuZmk5ODhXeUQ1dVFTNGtBX3RpYy1aeTdLSGZ2Y28zSVBpNXEtOEdvUmc3OXk5aXE5dzhvcG9CNk5Ib09IZGNwZGwwT05nclBjRmR6dS1MaFpDRUNKQ1BJSg?oc=5\" target=\"_blank\">スペースX、ウクライナのドローンに衛星網利用｢契約違反｣ 通信制限で</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNC1WRzl5blJ2bXpuZmk5ODhXeUQ1dVFTNGtBX3RpYy1aeTdLSGZ2Y28zSVBpNXEtOEdvUmc3OXk5aXE5dzhvcG9CNk5Ib09IZGNwZGwwT05nclBjRmR6dS1MaFpDRUNKQ1BJSg?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNC1WRzl5blJ2bXpuZmk5ODhXeUQ1dVFTNGtBX3RpYy1aeTdLSGZ2Y28zSVBpNXEtOEdvUmc3OXk5aXE5dzhvcG9CNk5Ib09IZGNwZGwwT05nclBjRmR6dS1MaFpDRUNKQ1BJSg?oc=5",
+      "publishedAt": "2026-12-23T20:25:19.000Z",
+      "source": "日本経済新聞",
       "_feedRegion": "jp",
       "_feedName": "Google News (JP)",
       "_scoring": {
@@ -812,20 +734,19 @@
       }
     },
     {
-      "title": "FAA issues warning over Florida as unidentified drones and military hazards raise alarms",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenMzVWg3dTNYRVludDR0N2xkVFZ1T09KN1g0eEtfRE93M3FUTDUxSWJEWDkwc3ZwTGl1UzBDSGJjR044TnUySjk2WWxXbi1OZ2EweGZKLU1QLW1ESUJjaGotV0o4RV9kZkNOQjFVRk9WSDZYMlpqMEN4QmNfV2U5MmJ3Ri1XZEpDRkEySVcyMkwzTVpzQmE4SGtLU05hOUVWck5sQ3VBa3Zrdw?oc=5\" target=\"_blank\">FAA issues warning over Florida as unidentified drones and military hazards raise alarms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Mail</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenMzVWg3dTNYRVludDR0N2xkVFZ1T09KN1g0eEtfRE93M3FUTDUxSWJEWDkwc3ZwTGl1UzBDSGJjR044TnUySjk2WWxXbi1OZ2EweGZKLU1QLW1ESUJjaGotV0o4RV9kZkNOQjFVRk9WSDZYMlpqMEN4QmNfV2U5MmJ3Ri1XZEpDRkEySVcyMkwzTVpzQmE4SGtLU05hOUVWck5sQ3VBa3Zrdw?oc=5\" target=\"_blank\">FAA issues warning over Florida as unidentified drones and military hazards raise alarms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Mail</font>",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenMzVWg3dTNYRVludDR0N2xkVFZ1T09KN1g0eEtfRE93M3FUTDUxSWJEWDkwc3ZwTGl1UzBDSGJjR044TnUySjk2WWxXbi1OZ2EweGZKLU1QLW1ESUJjaGotV0o4RV9kZkNOQjFVRk9WSDZYMlpqMEN4QmNfV2U5MmJ3Ri1XZEpDRkEySVcyMkwzTVpzQmE4SGtLU05hOUVWck5sQ3VBa3Zrdw?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenMzVWg3dTNYRVludDR0N2xkVFZ1T09KN1g0eEtfRE93M3FUTDUxSWJEWDkwc3ZwTGl1UzBDSGJjR044TnUySjk2WWxXbi1OZ2EweGZKLU1QLW1ESUJjaGotV0o4RV9kZkNOQjFVRk9WSDZYMlpqMEN4QmNfV2U5MmJ3Ri1XZEpDRkEySVcyMkwzTVpzQmE4SGtLU05hOUVWck5sQ3VBa3Zrdw?oc=5",
-      "publishedAt": "2026-12-30T13:15:37.000Z",
-      "source": "Daily Mail",
-      "_feedRegion": "us",
-      "_feedName": "FAA",
+      "title": "ホテルの部屋を狙われ…アルジャジーラのカメラマンがドローン攻撃で死亡 スーダン",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE4wN1llX2FMT3BLOUpRZWROS1hoYU1ORHVNMnBLTThqODk2ZklvbG1XNXNCNTRGMS1PUThPcUhYTEFaa2U5T21iZjlPM3Job09CZzlQbnp1bllEOXVadGdSYi0yU3IyZ0VzRkRhZVNoWGhEM2VwaXVwVTVR?oc=5\" target=\"_blank\">ホテルの部屋を狙われ…アルジャジーラのカメラマンがドローン攻撃で死亡 スーダン</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">テレ朝NEWS</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE4wN1llX2FMT3BLOUpRZWROS1hoYU1ORHVNMnBLTThqODk2ZklvbG1XNXNCNTRGMS1PUThPcUhYTEFaa2U5T21iZjlPM3Job09CZzlQbnp1bllEOXVadGdSYi0yU3IyZ0VzRkRhZVNoWGhEM2VwaXVwVTVR?oc=5\" target=\"_blank\">ホテルの部屋を狙われ…アルジャジーラのカメラマンがドローン攻撃で死亡 スーダン</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">テレ朝NEWS</font>",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wN1llX2FMT3BLOUpRZWROS1hoYU1ORHVNMnBLTThqODk2ZklvbG1XNXNCNTRGMS1PUThPcUhYTEFaa2U5T21iZjlPM3Job09CZzlQbnp1bllEOXVadGdSYi0yU3IyZ0VzRkRhZVNoWGhEM2VwaXVwVTVR?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wN1llX2FMT3BLOUpRZWROS1hoYU1ORHVNMnBLTThqODk2ZklvbG1XNXNCNTRGMS1PUThPcUhYTEFaa2U5T21iZjlPM3Job09CZzlQbnp1bllEOXVadGdSYi0yU3IyZ0VzRkRhZVNoWGhEM2VwaXVwVTVR?oc=5",
+      "publishedAt": "2026-12-31T18:00:10.000Z",
+      "source": "テレ朝NEWS",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP)",
       "_scoring": {
-        "score": 60,
+        "score": 61,
         "categories": [
-          "規制・政策",
-          "政策・インフラ"
+          "規制・政策"
         ],
         "breakdown": {
           "required": true,
@@ -833,51 +754,11 @@
             "matches": 1,
             "catScore": 32
           },
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
           "sourceTrust": {
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 5,
-          "titleBonus": 10
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPTzI0VjZ5X09GQThSZ1lSYW4wMGdPREFlcmlJRTRheUxMaUtHQkR3Z0N3RGVzWDRiVlpnZWd2TU0yMjlPcDU2bzd5R09XMWkycHBDcTZwUTMySWFTUjM2Z2t1eEFENXFJTWVBNkhQSUo4VDF0T2ltZ2RQd1FUSDRIdFlPM1BxNUk?oc=5\" target=\"_blank\">Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GIGAZINE</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPTzI0VjZ5X09GQThSZ1lSYW4wMGdPREFlcmlJRTRheUxMaUtHQkR3Z0N3RGVzWDRiVlpnZWd2TU0yMjlPcDU2bzd5R09XMWkycHBDcTZwUTMySWFTUjM2Z2t1eEFENXFJTWVBNkhQSUo4VDF0T2ltZ2RQd1FUSDRIdFlPM1BxNUk?oc=5\" target=\"_blank\">Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GIGAZINE</font>",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTzI0VjZ5X09GQThSZ1lSYW4wMGdPREFlcmlJRTRheUxMaUtHQkR3Z0N3RGVzWDRiVlpnZWd2TU0yMjlPcDU2bzd5R09XMWkycHBDcTZwUTMySWFTUjM2Z2t1eEFENXFJTWVBNkhQSUo4VDF0T2ltZ2RQd1FUSDRIdFlPM1BxNUk?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTzI0VjZ5X09GQThSZ1lSYW4wMGdPREFlcmlJRTRheUxMaUtHQkR3Z0N3RGVzWDRiVlpnZWd2TU0yMjlPcDU2bzd5R09XMWkycHBDcTZwUTMySWFTUjM2Z2t1eEFENXFJTWVBNkhQSUo4VDF0T2ltZ2RQd1FUSDRIdFlPM1BxNUk?oc=5",
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "source": "GIGAZINE",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP 政策/実証)",
-      "_scoring": {
-        "score": 60,
-        "categories": [
-          "技術・製品",
-          "市場・資金"
-        ],
-        "breakdown": {
-          "required": true,
-          "technology": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "market": {
-            "matches": 1,
-            "catScore": 20
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 0,
+          "freshness": 10,
           "titleBonus": 10,
           "jpRegionBonus": 15
         },
@@ -1033,81 +914,53 @@
       }
     },
     {
-      "title": "愛知県が空飛ぶクルマの拠点整備へ。名古屋駅～セントレアが9.5分で移動可能に？リニア新幹線との連携も視野",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wd0tBUnBQbkNpNWZNbzJiem45RlUzRlQ0YUdIQmNxbkRWQld1SU9reUZJcERmNHh4VmNoV09PMlFvUm1MMWNHZWcyVGtrWHdIVUYxRDkwNDNWMWg5V1REdHdNaDE?oc=5\" target=\"_blank\">愛知県が空飛ぶクルマの拠点整備へ。名古屋駅～セントレアが9.5分で移動可能に？リニア新幹線との連携も視野</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">健美家</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wd0tBUnBQbkNpNWZNbzJiem45RlUzRlQ0YUdIQmNxbkRWQld1SU9reUZJcERmNHh4VmNoV09PMlFvUm1MMWNHZWcyVGtrWHdIVUYxRDkwNDNWMWg5V1REdHdNaDE?oc=5\" target=\"_blank\">愛知県が空飛ぶクルマの拠点整備へ。名古屋駅～セントレアが9.5分で移動可能に？リニア新幹線との連携も視野</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">健美家</font>",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wd0tBUnBQbkNpNWZNbzJiem45RlUzRlQ0YUdIQmNxbkRWQld1SU9reUZJcERmNHh4VmNoV09PMlFvUm1MMWNHZWcyVGtrWHdIVUYxRDkwNDNWMWg5V1REdHdNaDE?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wd0tBUnBQbkNpNWZNbzJiem45RlUzRlQ0YUdIQmNxbkRWQld1SU9reUZJcERmNHh4VmNoV09PMlFvUm1MMWNHZWcyVGtrWHdIVUYxRDkwNDNWMWg5V1REdHdNaDE?oc=5",
-      "publishedAt": "2027-01-01T03:05:31.000Z",
-      "source": "健美家",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP)",
-      "_scoring": {
-        "score": 59,
-        "categories": [
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 15,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "空港とリゾートを「空飛ぶクルマ」で。SkyDrive、タイ・サムイ島でエアシャトル構想を推進",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OMExuZEhKUjVTX2VtWDJNeDhjV0lIcDFDd0tyMkxLVkNyM0RzY01UZ3VBNGUyMWxoeEFhdVltOWlwZEJLMDBBSmZKRzdlUHBDQ21N?oc=5\" target=\"_blank\">空港とリゾートを「空飛ぶクルマ」で。SkyDrive、タイ・サムイ島でエアシャトル構想を推進</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">デジコン</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OMExuZEhKUjVTX2VtWDJNeDhjV0lIcDFDd0tyMkxLVkNyM0RzY01UZ3VBNGUyMWxoeEFhdVltOWlwZEJLMDBBSmZKRzdlUHBDQ21N?oc=5\" target=\"_blank\">空港とリゾートを「空飛ぶクルマ」で。SkyDrive、タイ・サムイ島でエアシャトル構想を推進</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">デジコン</font>",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OMExuZEhKUjVTX2VtWDJNeDhjV0lIcDFDd0tyMkxLVkNyM0RzY01UZ3VBNGUyMWxoeEFhdVltOWlwZEJLMDBBSmZKRzdlUHBDQ21N?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OMExuZEhKUjVTX2VtWDJNeDhjV0lIcDFDd0tyMkxLVkNyM0RzY01UZ3VBNGUyMWxoeEFhdVltOWlwZEJLMDBBSmZKRzdlUHBDQ21N?oc=5",
-      "publishedAt": "2027-01-01T00:01:48.000Z",
-      "source": "デジコン",
-      "_feedRegion": "jp",
-      "_feedName": "Google News (JP)",
-      "_scoring": {
-        "score": 59,
-        "categories": [
-          "政策・インフラ"
-        ],
-        "breakdown": {
-          "required": true,
-          "policy": {
-            "matches": 1,
-            "catScore": 24
-          },
-          "sourceTrust": {
-            "domain": "news.google.com",
-            "multiplier": 0.8
-          },
-          "freshness": 15,
-          "titleBonus": 10,
-          "jpRegionBonus": 15
-        },
-        "pass": true
-      }
-    },
-    {
-      "title": "FAA Gives Contractor Cyberhawk a Four-Drone, One-Pilot BVLOS Waiver",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxONktqT2otQ2J6a1BkQnhNOWVsaWcyeVpodzA3dXNqM2xXVUFqTUFjT25WeUdxbklxZ1FLNnV3Q0VqZGFmYVpicTh5SVFqVzBqY2FCVTdwSjNoRTByd0xfSmt5UktmSTIxVnd2RzllR2dmQndJMWlWMDRNeXoySlFxVjVua1lONlpoX0RSMg?oc=5\" target=\"_blank\">FAA Gives Contractor Cyberhawk a Four-Drone, One-Pilot BVLOS Waiver</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DroneXL</font>",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxONktqT2otQ2J6a1BkQnhNOWVsaWcyeVpodzA3dXNqM2xXVUFqTUFjT25WeUdxbklxZ1FLNnV3Q0VqZGFmYVpicTh5SVFqVzBqY2FCVTdwSjNoRTByd0xfSmt5UktmSTIxVnd2RzllR2dmQndJMWlWMDRNeXoySlFxVjVua1lONlpoX0RSMg?oc=5\" target=\"_blank\">FAA Gives Contractor Cyberhawk a Four-Drone, One-Pilot BVLOS Waiver</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DroneXL</font>",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONktqT2otQ2J6a1BkQnhNOWVsaWcyeVpodzA3dXNqM2xXVUFqTUFjT25WeUdxbklxZ1FLNnV3Q0VqZGFmYVpicTh5SVFqVzBqY2FCVTdwSjNoRTByd0xfSmt5UktmSTIxVnd2RzllR2dmQndJMWlWMDRNeXoySlFxVjVua1lONlpoX0RSMg?oc=5",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONktqT2otQ2J6a1BkQnhNOWVsaWcyeVpodzA3dXNqM2xXVUFqTUFjT25WeUdxbklxZ1FLNnV3Q0VqZGFmYVpicTh5SVFqVzBqY2FCVTdwSjNoRTByd0xfSmt5UktmSTIxVnd2RzllR2dmQndJMWlWMDRNeXoySlFxVjVua1lONlpoX0RSMg?oc=5",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "title": "S4B Defense Launches Counter-UAS Accelerator Consortium",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNdjNxTTZNbWVkY2RkWWUyVm83LVl2bHBZSlEwaVNoSmc1dHU1ZlRIdlNWRjJpaFBhbWt1RGtpNFVKTlVNbUFtbDE5QmhfM2d3M2J4S3J3TncwS2VGc3VTOUNXV3h5X2s0ZmNIZEZrR1FIcjRLWjBYbFFQaTBEVGc0N2R2YTk4dUk4emFDa2VaWQ?oc=5\" target=\"_blank\">S4B Defense Launches Counter-UAS Accelerator Consortium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DroneXL</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNdjNxTTZNbWVkY2RkWWUyVm83LVl2bHBZSlEwaVNoSmc1dHU1ZlRIdlNWRjJpaFBhbWt1RGtpNFVKTlVNbUFtbDE5QmhfM2d3M2J4S3J3TncwS2VGc3VTOUNXV3h5X2s0ZmNIZEZrR1FIcjRLWjBYbFFQaTBEVGc0N2R2YTk4dUk4emFDa2VaWQ?oc=5\" target=\"_blank\">S4B Defense Launches Counter-UAS Accelerator Consortium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DroneXL</font>",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdjNxTTZNbWVkY2RkWWUyVm83LVl2bHBZSlEwaVNoSmc1dHU1ZlRIdlNWRjJpaFBhbWt1RGtpNFVKTlVNbUFtbDE5QmhfM2d3M2J4S3J3TncwS2VGc3VTOUNXV3h5X2s0ZmNIZEZrR1FIcjRLWjBYbFFQaTBEVGc0N2R2YTk4dUk4emFDa2VaWQ?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdjNxTTZNbWVkY2RkWWUyVm83LVl2bHBZSlEwaVNoSmc1dHU1ZlRIdlNWRjJpaFBhbWt1RGtpNFVKTlVNbUFtbDE5QmhfM2d3M2J4S3J3TncwS2VGc3VTOUNXV3h5X2s0ZmNIZEZrR1FIcjRLWjBYbFFQaTBEVGc0N2R2YTk4dUk4emFDa2VaWQ?oc=5",
+      "publishedAt": "2026-12-31T17:39:00.000Z",
       "source": "DroneXL",
+      "_feedRegion": "global",
+      "_feedName": "Google News (Global)",
+      "_scoring": {
+        "score": 58,
+        "categories": [
+          "技術・製品",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "technology": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 10,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "Five News Organizations Ask Federal Appeals Court to Overturn FAA Drone Flight Restrictions Along U.S.-Mexico Border - Avi-Go",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBab1ktUFdQeV80NnlJMERmWnhvUVU0QW83ckRqcmVncmpHOTc1LTJHU1R2QWN6LWNFSm03T1VYdnJuaU42bFBaZFd0bnR0V21JbTJMek9uaXQ5YVI1dHlFR2Y1bUpydWpaMzBPdTFTcmtackE?oc=5\" target=\"_blank\">Five News Organizations Ask Federal Appeals Court to Overturn FAA Drone Flight Restrictions Along U.S.-Mexico Border</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBab1ktUFdQeV80NnlJMERmWnhvUVU0QW83ckRqcmVncmpHOTc1LTJHU1R2QWN6LWNFSm03T1VYdnJuaU42bFBaZFd0bnR0V21JbTJMek9uaXQ5YVI1dHlFR2Y1bUpydWpaMzBPdTFTcmtackE?oc=5\" target=\"_blank\">Five News Organizations Ask Federal Appeals Court to Overturn FAA Drone Flight Restrictions Along U.S.-Mexico Border</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBab1ktUFdQeV80NnlJMERmWnhvUVU0QW83ckRqcmVncmpHOTc1LTJHU1R2QWN6LWNFSm03T1VYdnJuaU42bFBaZFd0bnR0V21JbTJMek9uaXQ5YVI1dHlFR2Y1bUpydWpaMzBPdTFTcmtackE?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBab1ktUFdQeV80NnlJMERmWnhvUVU0QW83ckRqcmVncmpHOTc1LTJHU1R2QWN6LWNFSm03T1VYdnJuaU42bFBaZFd0bnR0V21JbTJMek9uaXQ5YVI1dHlFR2Y1bUpydWpaMzBPdTFTcmtackE?oc=5",
+      "publishedAt": "2026-12-31T05:18:44.000Z",
+      "source": "Avi-Go",
       "_feedRegion": "us",
       "_feedName": "FAA",
       "_scoring": {
-        "score": 58,
+        "score": 57,
         "categories": [
           "規制・政策",
           "市場・資金"
@@ -1115,8 +968,8 @@
         "breakdown": {
           "required": true,
           "regulation": {
-            "matches": 3,
-            "catScore": 40
+            "matches": 1,
+            "catScore": 32
           },
           "market": {
             "matches": 1,
@@ -1126,7 +979,147 @@
             "domain": "news.google.com",
             "multiplier": 0.8
           },
-          "freshness": 0,
+          "freshness": 5,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "FAA issues warning over Florida as unidentified drones and military hazards raise alarms",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenMzVWg3dTNYRVludDR0N2xkVFZ1T09KN1g0eEtfRE93M3FUTDUxSWJEWDkwc3ZwTGl1UzBDSGJjR044TnUySjk2WWxXbi1OZ2EweGZKLU1QLW1ESUJjaGotV0o4RV9kZkNOQjFVRk9WSDZYMlpqMEN4QmNfV2U5MmJ3Ri1XZEpDRkEySVcyMkwzTVpzQmE4SGtLU05hOUVWck5sQ3VBa3Zrdw?oc=5\" target=\"_blank\">FAA issues warning over Florida as unidentified drones and military hazards raise alarms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Mail</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenMzVWg3dTNYRVludDR0N2xkVFZ1T09KN1g0eEtfRE93M3FUTDUxSWJEWDkwc3ZwTGl1UzBDSGJjR044TnUySjk2WWxXbi1OZ2EweGZKLU1QLW1ESUJjaGotV0o4RV9kZkNOQjFVRk9WSDZYMlpqMEN4QmNfV2U5MmJ3Ri1XZEpDRkEySVcyMkwzTVpzQmE4SGtLU05hOUVWck5sQ3VBa3Zrdw?oc=5\" target=\"_blank\">FAA issues warning over Florida as unidentified drones and military hazards raise alarms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Mail</font>",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenMzVWg3dTNYRVludDR0N2xkVFZ1T09KN1g0eEtfRE93M3FUTDUxSWJEWDkwc3ZwTGl1UzBDSGJjR044TnUySjk2WWxXbi1OZ2EweGZKLU1QLW1ESUJjaGotV0o4RV9kZkNOQjFVRk9WSDZYMlpqMEN4QmNfV2U5MmJ3Ri1XZEpDRkEySVcyMkwzTVpzQmE4SGtLU05hOUVWck5sQ3VBa3Zrdw?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenMzVWg3dTNYRVludDR0N2xkVFZ1T09KN1g0eEtfRE93M3FUTDUxSWJEWDkwc3ZwTGl1UzBDSGJjR044TnUySjk2WWxXbi1OZ2EweGZKLU1QLW1ESUJjaGotV0o4RV9kZkNOQjFVRk9WSDZYMlpqMEN4QmNfV2U5MmJ3Ri1XZEpDRkEySVcyMkwzTVpzQmE4SGtLU05hOUVWck5sQ3VBa3Zrdw?oc=5",
+      "publishedAt": "2026-12-30T13:15:37.000Z",
+      "source": "Daily Mail",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 57,
+        "categories": [
+          "規制・政策",
+          "政策・インフラ"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "policy": {
+            "matches": 1,
+            "catScore": 24
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 2,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "【過去の人気記事】リアルタイム撮影可能なカメラ付きドローンが2,200円",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB5azhXUDNfb1RTdW5raUM2M3ZFTUZ5Z1E5ZU91Tl9MNHYxYkFJUy1GVWl3cnlIb3FaaERNOFMwSy1sZFZXNVdmQVVDd3NYWU85bDVWUEhscU9SbWxKaV9iLXZNblBBMlRKYVBGV3dBU2lTRXZMdEhF?oc=5\" target=\"_blank\">【過去の人気記事】リアルタイム撮影可能なカメラ付きドローンが2,200円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AKIBA PC Hotline!</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB5azhXUDNfb1RTdW5raUM2M3ZFTUZ5Z1E5ZU91Tl9MNHYxYkFJUy1GVWl3cnlIb3FaaERNOFMwSy1sZFZXNVdmQVVDd3NYWU85bDVWUEhscU9SbWxKaV9iLXZNblBBMlRKYVBGV3dBU2lTRXZMdEhF?oc=5\" target=\"_blank\">【過去の人気記事】リアルタイム撮影可能なカメラ付きドローンが2,200円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AKIBA PC Hotline!</font>",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5azhXUDNfb1RTdW5raUM2M3ZFTUZ5Z1E5ZU91Tl9MNHYxYkFJUy1GVWl3cnlIb3FaaERNOFMwSy1sZFZXNVdmQVVDd3NYWU85bDVWUEhscU9SbWxKaV9iLXZNblBBMlRKYVBGV3dBU2lTRXZMdEhF?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5azhXUDNfb1RTdW5raUM2M3ZFTUZ5Z1E5ZU91Tl9MNHYxYkFJUy1GVWl3cnlIb3FaaERNOFMwSy1sZFZXNVdmQVVDd3NYWU85bDVWUEhscU9SbWxKaV9iLXZNblBBMlRKYVBGV3dBU2lTRXZMdEhF?oc=5",
+      "publishedAt": "2026-12-31T01:05:00.000Z",
+      "source": "AKIBA PC Hotline!",
+      "_feedRegion": "jp",
+      "_feedName": "Google News (JP 経済メディア)",
+      "_scoring": {
+        "score": 56,
+        "categories": [
+          "規制・政策"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 5,
+          "titleBonus": 10,
+          "jpRegionBonus": 15
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "New York Times, Reuters, and ProPublica Sue FAA Over Border Drone Ban",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUpsRUFVWk4yZEQ5MDlGZ2VfcWdUbWFjYnQyVGZkcWo2dEYzQ1c4X0NRYmJJSkUzR3YzNTVCVHFDY2xOSFZTNU51bHBiY1haNFo4NTcyVm55clMzTFQteHFNRkJjRGlvem9yWE9QNDVRYjFrZWNwd0E4ZTlpOVhTVUJEemZEcVc0OHBWMmJfbDBBUVZJY0VCdG1JRVp2T1NJZmZwbw?oc=5\" target=\"_blank\">New York Times, Reuters, and ProPublica Sue FAA Over Border Drone Ban</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fstoppers</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUpsRUFVWk4yZEQ5MDlGZ2VfcWdUbWFjYnQyVGZkcWo2dEYzQ1c4X0NRYmJJSkUzR3YzNTVCVHFDY2xOSFZTNU51bHBiY1haNFo4NTcyVm55clMzTFQteHFNRkJjRGlvem9yWE9QNDVRYjFrZWNwd0E4ZTlpOVhTVUJEemZEcVc0OHBWMmJfbDBBUVZJY0VCdG1JRVp2T1NJZmZwbw?oc=5\" target=\"_blank\">New York Times, Reuters, and ProPublica Sue FAA Over Border Drone Ban</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fstoppers</font>",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUpsRUFVWk4yZEQ5MDlGZ2VfcWdUbWFjYnQyVGZkcWo2dEYzQ1c4X0NRYmJJSkUzR3YzNTVCVHFDY2xOSFZTNU51bHBiY1haNFo4NTcyVm55clMzTFQteHFNRkJjRGlvem9yWE9QNDVRYjFrZWNwd0E4ZTlpOVhTVUJEemZEcVc0OHBWMmJfbDBBUVZJY0VCdG1JRVp2T1NJZmZwbw?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUpsRUFVWk4yZEQ5MDlGZ2VfcWdUbWFjYnQyVGZkcWo2dEYzQ1c4X0NRYmJJSkUzR3YzNTVCVHFDY2xOSFZTNU51bHBiY1haNFo4NTcyVm55clMzTFQteHFNRkJjRGlvem9yWE9QNDVRYjFrZWNwd0E4ZTlpOVhTVUJEemZEcVc0OHBWMmJfbDBBUVZJY0VCdG1JRVp2T1NJZmZwbw?oc=5",
+      "publishedAt": "2026-12-30T00:35:54.000Z",
+      "source": "Fstoppers",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 54,
+        "categories": [
+          "規制・政策",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 2,
+          "titleBonus": 10
+        },
+        "pass": true
+      }
+    },
+    {
+      "title": "FAA border drone ban lawsuit: what the petition seeks",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0wtWnZHY1pfTDJsbEwtZlNva2owU3Q0dVY4VjZhR1hrSzZlbW55US16VmZ1aURRYUQyZU8wbC1xdkhsZ3p5OEdoTzdkckJ1cnpDdzNyRXFJRUdhMjhFWmd4Y2JtMUdRUFlETHNNa0IyeGJ0X0J5cklHUXczOUZXWEJISE9FYkI2NXFBd3h0MXltcjA?oc=5\" target=\"_blank\">FAA border drone ban lawsuit: what the petition seeks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NeoTeo</font>",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0wtWnZHY1pfTDJsbEwtZlNva2owU3Q0dVY4VjZhR1hrSzZlbW55US16VmZ1aURRYUQyZU8wbC1xdkhsZ3p5OEdoTzdkckJ1cnpDdzNyRXFJRUdhMjhFWmd4Y2JtMUdRUFlETHNNa0IyeGJ0X0J5cklHUXczOUZXWEJISE9FYkI2NXFBd3h0MXltcjA?oc=5\" target=\"_blank\">FAA border drone ban lawsuit: what the petition seeks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NeoTeo</font>",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0wtWnZHY1pfTDJsbEwtZlNva2owU3Q0dVY4VjZhR1hrSzZlbW55US16VmZ1aURRYUQyZU8wbC1xdkhsZ3p5OEdoTzdkckJ1cnpDdzNyRXFJRUdhMjhFWmd4Y2JtMUdRUFlETHNNa0IyeGJ0X0J5cklHUXczOUZXWEJISE9FYkI2NXFBd3h0MXltcjA?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0wtWnZHY1pfTDJsbEwtZlNva2owU3Q0dVY4VjZhR1hrSzZlbW55US16VmZ1aURRYUQyZU8wbC1xdkhsZ3p5OEdoTzdkckJ1cnpDdzNyRXFJRUdhMjhFWmd4Y2JtMUdRUFlETHNNa0IyeGJ0X0J5cklHUXczOUZXWEJISE9FYkI2NXFBd3h0MXltcjA?oc=5",
+      "publishedAt": "2026-12-30T09:58:22.000Z",
+      "source": "NeoTeo",
+      "_feedRegion": "us",
+      "_feedName": "FAA",
+      "_scoring": {
+        "score": 54,
+        "categories": [
+          "規制・政策",
+          "市場・資金"
+        ],
+        "breakdown": {
+          "required": true,
+          "regulation": {
+            "matches": 1,
+            "catScore": 32
+          },
+          "market": {
+            "matches": 1,
+            "catScore": 20
+          },
+          "sourceTrust": {
+            "domain": "news.google.com",
+            "multiplier": 0.8
+          },
+          "freshness": 2,
           "titleBonus": 10
         },
         "pass": true
